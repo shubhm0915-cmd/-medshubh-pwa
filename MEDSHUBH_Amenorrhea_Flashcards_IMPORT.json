@@ -1,0 +1,530 @@
+{
+  "format": "MEDSHUBH_PERSONAL_FLASHCARDS_V1",
+  "decks": [
+    {
+      "id": "amenorrhea_master",
+      "name": "OBG — Amenorrhea Master Flashcards"
+    }
+  ],
+  "cards": [
+    {
+      "id": "amenorrhea_01",
+      "deck": "amenorrhea_master",
+      "front": "Amenorrhea — definition",
+      "back": "Absence of menstruation.\n\nWhy / exam logic: Primary: no menarche by 15 y with normal secondary sexual characteristics, or by 13 y if secondary sexual characteristics are absent. Secondary: absence ≥3 months after regular cycles or ≥6 months after irregular cycles.",
+      "tags": [
+        "OBG",
+        "Amenorrhea",
+        "definition",
+        "primary",
+        "secondary"
+      ]
+    },
+    {
+      "id": "amenorrhea_02",
+      "deck": "amenorrhea_master",
+      "front": "Primary amenorrhea — first step",
+      "back": "In primary amenorrhea, what two findings guide the diagnostic algorithm?\n\nWhy / exam logic: Assess secondary sexual characteristics (especially breast development) and whether the uterus is present on pelvic imaging.",
+      "tags": [
+        "OBG",
+        "Amenorrhea",
+        "algorithm"
+      ]
+    },
+    {
+      "id": "amenorrhea_03",
+      "deck": "amenorrhea_master",
+      "front": "Primary amenorrhea — absent uterus + normal breasts",
+      "back": "Most important two diagnoses?\n\nWhy / exam logic: MRKH (46,XX; ovaries normal; pubic hair normal) and complete androgen insensitivity syndrome (46,XY; testes; sparse/absent pubic hair).",
+      "tags": [
+        "OBG",
+        "Amenorrhea",
+        "primary",
+        "MRKH",
+        "CAIS"
+      ]
+    },
+    {
+      "id": "amenorrhea_04",
+      "deck": "amenorrhea_master",
+      "front": "MRKH syndrome",
+      "back": "Classic phenotype and karyotype?\n\nWhy / exam logic: 46,XX; congenital absence/underdevelopment of uterus and upper vagina; normal ovaries, breasts and pubic/axillary hair. Consider renal and skeletal anomalies.",
+      "tags": [
+        "OBG",
+        "Amenorrhea",
+        "MRKH"
+      ]
+    },
+    {
+      "id": "amenorrhea_05",
+      "deck": "amenorrhea_master",
+      "front": "Complete androgen insensitivity syndrome (CAIS)",
+      "back": "Why does a 46,XY patient with CAIS have breasts but no uterus and sparse pubic hair?\n\nWhy / exam logic: Testes produce AMH → uterus absent. Testosterone is aromatized to estrogen → breast development. Androgen receptor resistance → sparse pubic/axillary hair. Karyotype 46,XY.",
+      "tags": [
+        "OBG",
+        "Amenorrhea",
+        "CAIS",
+        "DSD"
+      ]
+    },
+    {
+      "id": "amenorrhea_06",
+      "deck": "amenorrhea_master",
+      "front": "MRKH vs CAIS",
+      "back": "Best bedside clue differentiating MRKH from CAIS when uterus is absent and breasts are normal?\n\nWhy / exam logic: Pubic/axillary hair: normal in MRKH; sparse or absent in CAIS. Confirm with karyotype and hormone evaluation.",
+      "tags": [
+        "OBG",
+        "Amenorrhea",
+        "MRKH",
+        "CAIS"
+      ]
+    },
+    {
+      "id": "amenorrhea_07",
+      "deck": "amenorrhea_master",
+      "front": "Primary amenorrhea — uterus present, breasts absent",
+      "back": "What broad hormonal pattern should be assessed?\n\nWhy / exam logic: Low estrogen. High FSH suggests ovarian/gonadal failure (hypergonadotropic); low or inappropriately normal FSH/LH suggests hypothalamic-pituitary dysfunction (hypogonadotropic).",
+      "tags": [
+        "OBG",
+        "Amenorrhea",
+        "primary",
+        "hormones"
+      ]
+    },
+    {
+      "id": "amenorrhea_08",
+      "deck": "amenorrhea_master",
+      "front": "Turner syndrome",
+      "back": "Amenorrhea + short stature/webbed neck + streak ovaries: expected karyotype and gonadotropins?\n\nWhy / exam logic: Classically 45,X (may be mosaic); streak gonads, low estrogen and elevated FSH/LH (hypergonadotropic hypogonadism).",
+      "tags": [
+        "OBG",
+        "Amenorrhea",
+        "Turner"
+      ]
+    },
+    {
+      "id": "amenorrhea_09",
+      "deck": "amenorrhea_master",
+      "front": "Pure gonadal dysgenesis",
+      "back": "What is the hormonal pattern?\n\nWhy / exam logic: Failure of gonadal steroid production → low estrogen with elevated FSH (and often LH). Karyotype may be 46,XX or 46,XY depending on condition.",
+      "tags": [
+        "OBG",
+        "Amenorrhea",
+        "gonadal-dysgenesis"
+      ]
+    },
+    {
+      "id": "amenorrhea_10",
+      "deck": "amenorrhea_master",
+      "front": "Kallmann syndrome",
+      "back": "Classic association and hormonal pattern?\n\nWhy / exam logic: Congenital GnRH deficiency with anosmia/hyposmia; low/inappropriately normal FSH and LH with low sex steroids (hypogonadotropic hypogonadism).",
+      "tags": [
+        "OBG",
+        "Amenorrhea",
+        "Kallmann"
+      ]
+    },
+    {
+      "id": "amenorrhea_11",
+      "deck": "amenorrhea_master",
+      "front": "Outflow tract obstruction",
+      "back": "Primary amenorrhea + normal breasts + cyclical pelvic pain suggests what?\n\nWhy / exam logic: Outflow tract obstruction (e.g., imperforate hymen or transverse vaginal septum); retained menstrual blood may cause hematocolpos/hematometra.",
+      "tags": [
+        "OBG",
+        "Amenorrhea",
+        "obstruction"
+      ]
+    },
+    {
+      "id": "amenorrhea_12",
+      "deck": "amenorrhea_master",
+      "front": "Imperforate hymen",
+      "back": "Classic clinical clue and treatment?\n\nWhy / exam logic: Primary amenorrhea, cyclical pain, bulging bluish hymen ± hematocolpos. Treat with hymenotomy/hymenectomy when indicated.",
+      "tags": [
+        "OBG",
+        "Amenorrhea",
+        "imperforate-hymen"
+      ]
+    },
+    {
+      "id": "amenorrhea_13",
+      "deck": "amenorrhea_master",
+      "front": "Secondary amenorrhea — first investigation",
+      "back": "What must be excluded first?\n\nWhy / exam logic: Pregnancy: urine or serum β-hCG, regardless of reported contraception or presumed cause.",
+      "tags": [
+        "OBG",
+        "Amenorrhea",
+        "secondary",
+        "pregnancy"
+      ]
+    },
+    {
+      "id": "amenorrhea_14",
+      "deck": "amenorrhea_master",
+      "front": "Secondary amenorrhea — initial workup",
+      "back": "After pregnancy is excluded, what tests commonly guide evaluation?\n\nWhy / exam logic: TSH, prolactin, FSH ± estradiol; add androgen testing if hyperandrogenism and pelvic ultrasound when indicated. Interpret with history and examination.",
+      "tags": [
+        "OBG",
+        "Amenorrhea",
+        "workup"
+      ]
+    },
+    {
+      "id": "amenorrhea_15",
+      "deck": "amenorrhea_master",
+      "front": "PCOS — Rotterdam criteria",
+      "back": "How many criteria are required?\n\nWhy / exam logic: Any 2 of 3 after excluding mimics: oligo-/anovulation; clinical or biochemical hyperandrogenism; polycystic ovarian morphology on ultrasound. All 3 are not required.",
+      "tags": [
+        "OBG",
+        "Amenorrhea",
+        "PCOS"
+      ]
+    },
+    {
+      "id": "amenorrhea_16",
+      "deck": "amenorrhea_master",
+      "front": "PCOS — common exam phenotype",
+      "back": "Amenorrhea/oligomenorrhea + hirsutism + acne: likely mechanism?\n\nWhy / exam logic: Chronic oligo-anovulation with androgen excess; insulin resistance may contribute. Obesity is common but not essential.",
+      "tags": [
+        "OBG",
+        "Amenorrhea",
+        "PCOS"
+      ]
+    },
+    {
+      "id": "amenorrhea_17",
+      "deck": "amenorrhea_master",
+      "front": "PCOS — infertility treatment",
+      "back": "First-line ovulation induction in anovulatory infertility due to PCOS?\n\nWhy / exam logic: Letrozole is generally first-line when ovulation induction is indicated, after fertility assessment and relevant contraindication review.",
+      "tags": [
+        "OBG",
+        "Amenorrhea",
+        "PCOS",
+        "infertility"
+      ]
+    },
+    {
+      "id": "amenorrhea_18",
+      "deck": "amenorrhea_master",
+      "front": "PCOS — endometrium",
+      "back": "Why does prolonged untreated anovulation matter?\n\nWhy / exam logic: Unopposed estrogen can cause endometrial hyperplasia; provide endometrial protection when cycles are infrequent (e.g., cyclic progestin or appropriate combined hormonal contraception depending on goals/contraindications).",
+      "tags": [
+        "OBG",
+        "Amenorrhea",
+        "PCOS",
+        "endometrium"
+      ]
+    },
+    {
+      "id": "amenorrhea_19",
+      "deck": "amenorrhea_master",
+      "front": "Hyperprolactinemia — mechanism",
+      "back": "How does raised prolactin cause amenorrhea?\n\nWhy / exam logic: Suppresses pulsatile hypothalamic GnRH → reduced gonadotropin drive → anovulation/low estrogen.",
+      "tags": [
+        "OBG",
+        "Amenorrhea",
+        "prolactin"
+      ]
+    },
+    {
+      "id": "amenorrhea_20",
+      "deck": "amenorrhea_master",
+      "front": "Hyperprolactinemia — causes",
+      "back": "Name common drug causes and endocrine association.\n\nWhy / exam logic: Dopamine antagonists such as risperidone and metoclopramide; primary hypothyroidism can raise prolactin via increased TRH.",
+      "tags": [
+        "OBG",
+        "Amenorrhea",
+        "prolactin",
+        "drugs"
+      ]
+    },
+    {
+      "id": "amenorrhea_21",
+      "deck": "amenorrhea_master",
+      "front": "Prolactinoma — treatment",
+      "back": "Preferred dopamine agonist in most prolactinomas?\n\nWhy / exam logic: Cabergoline is generally preferred; bromocriptine is an alternative. Evaluate persistent unexplained prolactin elevation and obtain pituitary MRI when indicated.",
+      "tags": [
+        "OBG",
+        "Amenorrhea",
+        "prolactinoma"
+      ]
+    },
+    {
+      "id": "amenorrhea_22",
+      "deck": "amenorrhea_master",
+      "front": "Prolactin regulation",
+      "back": "What do dopamine and TRH do to prolactin?\n\nWhy / exam logic: Dopamine tonically inhibits prolactin; TRH can stimulate prolactin secretion.",
+      "tags": [
+        "OBG",
+        "Amenorrhea",
+        "prolactin",
+        "buzzword"
+      ]
+    },
+    {
+      "id": "amenorrhea_23",
+      "deck": "amenorrhea_master",
+      "front": "Functional hypothalamic amenorrhea",
+      "back": "Typical triggers and labs?\n\nWhy / exam logic: Low energy availability, weight loss, excessive exercise or stress → reduced GnRH pulsatility; low/inappropriately normal FSH/LH and low estradiol.",
+      "tags": [
+        "OBG",
+        "Amenorrhea",
+        "hypothalamic"
+      ]
+    },
+    {
+      "id": "amenorrhea_24",
+      "deck": "amenorrhea_master",
+      "front": "Functional hypothalamic amenorrhea — management",
+      "back": "Core treatment?\n\nWhy / exam logic: Restore energy balance with adequate nutrition/weight restoration, modify excessive exercise and address psychological stress/eating disorder; assess bone health when prolonged.",
+      "tags": [
+        "OBG",
+        "Amenorrhea",
+        "hypothalamic"
+      ]
+    },
+    {
+      "id": "amenorrhea_25",
+      "deck": "amenorrhea_master",
+      "front": "Premature ovarian insufficiency (POI)",
+      "back": "Definition and classic hormone pattern?\n\nWhy / exam logic: Ovarian insufficiency before age 40 with irregular/absent menses and elevated FSH (confirm according to current diagnostic criteria); estradiol is often low. May have intermittent ovarian activity.",
+      "tags": [
+        "OBG",
+        "Amenorrhea",
+        "POI"
+      ]
+    },
+    {
+      "id": "amenorrhea_26",
+      "deck": "amenorrhea_master",
+      "front": "POI — symptoms and management",
+      "back": "Typical symptoms and general management principle?\n\nWhy / exam logic: Estrogen-deficiency symptoms such as hot flashes and vaginal dryness. In absence of contraindication, hormone therapy is generally recommended until the usual age of menopause for bone and general health; individualise fertility counselling.",
+      "tags": [
+        "OBG",
+        "Amenorrhea",
+        "POI"
+      ]
+    },
+    {
+      "id": "amenorrhea_27",
+      "deck": "amenorrhea_master",
+      "front": "Asherman syndrome",
+      "back": "Classic history, pathology and presentation?\n\nWhy / exam logic: Intrauterine adhesions after endometrial trauma (classically postpartum/post-abortal curettage); secondary amenorrhea, hypomenorrhea or infertility.",
+      "tags": [
+        "OBG",
+        "Amenorrhea",
+        "Asherman"
+      ]
+    },
+    {
+      "id": "amenorrhea_28",
+      "deck": "amenorrhea_master",
+      "front": "Asherman syndrome — diagnosis",
+      "back": "Gold-standard diagnostic procedure?\n\nWhy / exam logic: Hysteroscopy directly visualises intrauterine adhesions and allows treatment; HSG/sonohysterography may suggest adhesions.",
+      "tags": [
+        "OBG",
+        "Amenorrhea",
+        "Asherman"
+      ]
+    },
+    {
+      "id": "amenorrhea_29",
+      "deck": "amenorrhea_master",
+      "front": "Asherman syndrome — treatment",
+      "back": "Usual treatment?\n\nWhy / exam logic: Hysteroscopic adhesiolysis, with measures to reduce re-adhesion and follow-up tailored to severity.",
+      "tags": [
+        "OBG",
+        "Amenorrhea",
+        "Asherman"
+      ]
+    },
+    {
+      "id": "amenorrhea_30",
+      "deck": "amenorrhea_master",
+      "front": "Progesterone withdrawal test — bleeding",
+      "back": "What does withdrawal bleeding classically indicate?\n\nWhy / exam logic: Endometrium has been estrogen-primed and the outflow tract is patent; chronic anovulation is one possible explanation. It does not by itself diagnose PCOS.",
+      "tags": [
+        "OBG",
+        "Amenorrhea",
+        "progesterone-test"
+      ]
+    },
+    {
+      "id": "amenorrhea_31",
+      "deck": "amenorrhea_master",
+      "front": "Progesterone withdrawal test — no bleeding",
+      "back": "What are the main possibilities?\n\nWhy / exam logic: Insufficient estrogenisation OR endometrial/outflow tract problem. Further evaluation is needed; do not diagnose one cause from this test alone.",
+      "tags": [
+        "OBG",
+        "Amenorrhea",
+        "progesterone-test"
+      ]
+    },
+    {
+      "id": "amenorrhea_32",
+      "deck": "amenorrhea_master",
+      "front": "Estrogen-progestin challenge",
+      "back": "If no bleeding after progesterone alone but bleeding after estrogen + progestin, what is suggested?\n\nWhy / exam logic: Insufficient endogenous estrogen with a responsive endometrium and patent outflow tract.",
+      "tags": [
+        "OBG",
+        "Amenorrhea",
+        "challenge-test"
+      ]
+    },
+    {
+      "id": "amenorrhea_33",
+      "deck": "amenorrhea_master",
+      "front": "Estrogen-progestin challenge — no bleeding",
+      "back": "If there is still no bleeding after estrogen + progestin, what should be considered?\n\nWhy / exam logic: Outflow tract obstruction or damaged/nonresponsive endometrium (e.g., Asherman syndrome); investigate anatomically.",
+      "tags": [
+        "OBG",
+        "Amenorrhea",
+        "challenge-test"
+      ]
+    },
+    {
+      "id": "amenorrhea_34",
+      "deck": "amenorrhea_master",
+      "front": "FSH high + estradiol low",
+      "back": "Which level of the reproductive axis is most likely failing?\n\nWhy / exam logic: Ovarian/gonadal level: hypergonadotropic hypogonadism (e.g., POI or gonadal dysgenesis).",
+      "tags": [
+        "OBG",
+        "Amenorrhea",
+        "hormone-pattern"
+      ]
+    },
+    {
+      "id": "amenorrhea_35",
+      "deck": "amenorrhea_master",
+      "front": "FSH/LH low or inappropriately normal + estradiol low",
+      "back": "Which level is most likely involved?\n\nWhy / exam logic: Hypothalamic-pituitary axis: hypogonadotropic hypogonadism (e.g., functional hypothalamic amenorrhea or Kallmann syndrome).",
+      "tags": [
+        "OBG",
+        "Amenorrhea",
+        "hormone-pattern"
+      ]
+    },
+    {
+      "id": "amenorrhea_36",
+      "deck": "amenorrhea_master",
+      "front": "Amenorrhea + galactorrhea",
+      "back": "Most important endocrine cause to investigate?\n\nWhy / exam logic: Hyperprolactinemia; review pregnancy, medications, thyroid function and prolactin level.",
+      "tags": [
+        "OBG",
+        "Amenorrhea",
+        "clinical-clue"
+      ]
+    },
+    {
+      "id": "amenorrhea_37",
+      "deck": "amenorrhea_master",
+      "front": "Amenorrhea + hot flashes in a 30-year-old",
+      "back": "Important diagnosis?\n\nWhy / exam logic: Premature ovarian insufficiency; check FSH/estradiol and evaluate appropriately.",
+      "tags": [
+        "OBG",
+        "Amenorrhea",
+        "clinical-clue"
+      ]
+    },
+    {
+      "id": "amenorrhea_38",
+      "deck": "amenorrhea_master",
+      "front": "Amenorrhea after D&C",
+      "back": "Classic diagnosis?\n\nWhy / exam logic: Asherman syndrome (intrauterine adhesions), especially with reduced/absent flow and infertility.",
+      "tags": [
+        "OBG",
+        "Amenorrhea",
+        "clinical-clue"
+      ]
+    },
+    {
+      "id": "amenorrhea_39",
+      "deck": "amenorrhea_master",
+      "front": "Athlete + weight loss + amenorrhea",
+      "back": "Classic diagnosis and mechanism?\n\nWhy / exam logic: Functional hypothalamic amenorrhea due to low energy availability suppressing GnRH pulsatility.",
+      "tags": [
+        "OBG",
+        "Amenorrhea",
+        "clinical-clue"
+      ]
+    },
+    {
+      "id": "amenorrhea_40",
+      "deck": "amenorrhea_master",
+      "front": "Primary amenorrhea + absent uterus + normal hair",
+      "back": "Most likely diagnosis?\n\nWhy / exam logic: MRKH syndrome (46,XX), assuming normal ovarian function and typical phenotype.",
+      "tags": [
+        "OBG",
+        "Amenorrhea",
+        "clinical-clue"
+      ]
+    },
+    {
+      "id": "amenorrhea_41",
+      "deck": "amenorrhea_master",
+      "front": "Primary amenorrhea + absent uterus + absent/sparse hair",
+      "back": "Most likely diagnosis?\n\nWhy / exam logic: Complete androgen insensitivity syndrome (46,XY); confirm with karyotype and hormone profile.",
+      "tags": [
+        "OBG",
+        "Amenorrhea",
+        "clinical-clue"
+      ]
+    },
+    {
+      "id": "amenorrhea_42",
+      "deck": "amenorrhea_master",
+      "front": "Amenorrhea — exam algorithm",
+      "back": "Give the shortest safe approach to secondary amenorrhea.\n\nWhy / exam logic: 1) β-hCG first. 2) Prolactin and TSH. 3) FSH ± estradiol to localise ovarian vs central cause. 4) Assess androgen excess, medications, energy balance and pelvic anatomy; use ultrasound/MRI as indicated.",
+      "tags": [
+        "OBG",
+        "Amenorrhea",
+        "algorithm"
+      ]
+    },
+    {
+      "id": "amenorrhea_43",
+      "deck": "amenorrhea_master",
+      "front": "Amenorrhea — important caution",
+      "back": "Can a single LH:FSH ratio diagnose PCOS?\n\nWhy / exam logic: No. LH:FSH ratio is neither required nor sufficiently reliable for diagnosing PCOS. Use accepted diagnostic criteria and exclude mimics.",
+      "tags": [
+        "OBG",
+        "Amenorrhea",
+        "PCOS",
+        "exam-trap"
+      ]
+    },
+    {
+      "id": "amenorrhea_44",
+      "deck": "amenorrhea_master",
+      "front": "Amenorrhea — endometrial protection",
+      "back": "Why can chronic anovulation cause endometrial hyperplasia?\n\nWhy / exam logic: Without regular progesterone exposure, estrogen-driven endometrial proliferation may continue unopposed; ensure appropriate progestogen/endometrial protection.",
+      "tags": [
+        "OBG",
+        "Amenorrhea",
+        "exam-trap"
+      ]
+    },
+    {
+      "id": "amenorrhea_45",
+      "deck": "amenorrhea_master",
+      "front": "Amenorrhea — no breast development",
+      "back": "What does absent breast development usually imply?\n\nWhy / exam logic: Insufficient estrogen exposure; distinguish ovarian failure (high FSH) from hypothalamic-pituitary deficiency (low/inappropriately normal FSH/LH).",
+      "tags": [
+        "OBG",
+        "Amenorrhea",
+        "puberty"
+      ]
+    },
+    {
+      "id": "amenorrhea_46",
+      "deck": "amenorrhea_master",
+      "front": "Amenorrhea — normal breast development",
+      "back": "What does normal breast development tell you?\n\nWhy / exam logic: There has been meaningful estrogen exposure. In primary amenorrhea, assess uterus/outflow tract and consider MRKH, CAIS or obstruction depending on anatomy and hair pattern.",
+      "tags": [
+        "OBG",
+        "Amenorrhea",
+        "puberty"
+      ]
+    }
+  ]
+}
