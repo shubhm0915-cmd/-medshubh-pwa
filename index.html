@@ -1259,9 +1259,10 @@ async function medAIAsk(){
  const requestHistory=[...medAIHistory,userTurn];
  btn.disabled=true;btn.textContent='Reading & explaining…';aiEl('aiStatus').textContent='AI is processing your uploaded material. Keep this page open.';medAIAddMessage('user',prompt);
  try{
-  const body={model:'gemini-3.5-flash-lite',store:false,system_instruction:medAIBuildSystem(),input:requestHistory,generation_config:{max_output_tokens:8192,thinking_level:'medium'}};
-  const res=await fetch('https://generativelanguage.googleapis.com/v1beta/interactions',{method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':key,'Api-Revision':'2026-05-20'},body:JSON.stringify(body)});
-  const data=await res.json();
+  const body={model:'models/gemini-3.5-flash-lite',store:false,system_instruction:medAIBuildSystem(),input:requestHistory,generation_config:{max_output_tokens:8192,thinking_level:'medium'}};
+  // Gemini Interactions API uses the v1 endpoint. Avoid the undocumented Api-Revision header.
+  const res=await fetch('https://generativelanguage.googleapis.com/v1/interactions',{method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':key},body:JSON.stringify(body)});
+  let data={};try{data=await res.json();}catch(parseErr){throw Error('Gemini returned a non-JSON response (HTTP '+res.status+'). Check API access and try again.');}
   if(!res.ok)throw Error(data.error?.message||'AI request failed ('+res.status+').');
   if(data.status==='failed')throw Error(data.errors?.map(e=>e.message).join('; ')||'Gemini could not process this request.');
   const steps=Array.isArray(data.steps)?data.steps:[];
@@ -1269,7 +1270,7 @@ async function medAIAsk(){
   if(!answer)throw Error('Gemini returned no text. Try a smaller image/file or ask a more specific question.');
   medAIHistory.push(userTurn,...steps);
   medAIAddMessage('assistant',answer);aiEl('aiStatus').textContent='Explanation ready. Ask a follow-up or change the language/style and continue.';aiEl('aiPrompt').value='';
- }catch(err){aiEl('aiStatus').textContent='Could not complete: '+err.message;}
+ }catch(err){const msg=err&&err.message?err.message:String(err);aiEl('aiStatus').textContent='Could not complete: '+(msg==='Failed to fetch'||msg==='Load failed'?'Network/API connection failed. Check internet, confirm the API key is active, and retry. If this continues, the browser may be blocking the request (CORS).':msg);}
  finally{btn.disabled=false;btn.textContent='✨ Explain my material';}
 }
 </script>
