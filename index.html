@@ -1233,7 +1233,7 @@ document.addEventListener('keydown',e=>{if(!document.getElementById('pphLectureM
 <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.8.0/mammoth.browser.min.js"></script>
 <script>
-// V58 AI Study Assistant. Student supplies their own provider key; no shared secret is embedded.
+// V59 AI Study Assistant. Gemini Interactions API + Gemini 3.5 Flash-Lite. Student supplies their own key; no shared secret is embedded.
 let medAIFiles=[],medAIHistory=[];
 const aiEl=id=>document.getElementById(id);
 if(window.pdfjsLib){pdfjsLib.GlobalWorkerOptions.workerSrc='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';}
@@ -1244,7 +1244,34 @@ function medAIResetFiles(){medAIFiles=[];renderMedAIFiles();}
 function medAIClearChat(){medAIHistory=[];aiEl('aiChat').innerHTML='';aiEl('aiStatus').textContent='Chat cleared. Your selected files are still available.';}
 function medAIAddMessage(role,content){const d=document.createElement('div');d.className='ai-msg '+role;d.textContent=content;aiEl('aiChat').appendChild(d);d.scrollIntoView({behavior:'smooth',block:'nearest'});}
 function medAIBuildSystem(){return `You are MEDSHUBH AI, a careful medical teaching assistant for MBBS students, interns, residents and doctors. Teach from the user's uploaded material and answer their exact instruction.\nLanguage: ${aiEl('aiLanguage').value}.\nLevel: ${aiEl('aiLevel').value}.\nDepth: ${aiEl('aiDepth').value}.\nTeaching style: ${aiEl('aiStyle').value}.\nAdditional instruction: ${aiEl('aiCustom').value||'None'}.\nRules: explain clearly and systematically; do not invent facts or citations; distinguish what the uploaded file says from added clarification; flag outdated/uncertain recommendations; for clinical management mention that current local guidelines and clinician judgement take precedence. When exam relevant, add high-yield buzzwords and common traps. If asked to explain a document, structure it into headings, concepts, mechanism/pathophysiology, clinical relevance, investigations/management where relevant, and rapid revision. Do not skip sections if user asks for complete coverage. Never claim to have read content that was not extracted.`;}
-async function medAIAsk(){const prompt=aiEl('aiPrompt').value.trim(),key=aiEl('aiKey').value.trim(),btn=aiEl('aiSend');if(!prompt){aiEl('aiStatus').textContent='Please type what you want me to explain.';return;}if(!key){aiEl('aiStatus').textContent='Add your Gemini API key to enable AI explanations.';return;}if(!medAIFiles.length){aiEl('aiStatus').textContent='Upload at least one document or image first.';return;}const textFiles=medAIFiles.filter(f=>f.text).map(f=>`FILE: ${f.name}\n${f.text}`).join('\n\n--- FILE BREAK ---\n\n');if(textFiles.length>95000){aiEl('aiStatus').textContent='Your extracted documents are very large. Upload fewer pages/files at a time (recommended under 95,000 characters).';return;}const images=medAIFiles.filter(f=>f.base64);const userParts=[];if(textFiles)userParts.push({text:'Uploaded source material (use as primary context):\n'+textFiles});for(const f of images)userParts.push({inline_data:{mime_type:f.mime,data:f.base64}});userParts.push({text:'User instruction: '+prompt});const contents=[...medAIHistory,{role:'user',parts:userParts}];btn.disabled=true;btn.textContent='Reading & explaining…';aiEl('aiStatus').textContent='AI is processing your uploaded material. Keep this page open.';medAIAddMessage('user',prompt);try{const body={system_instruction:{parts:[{text:medAIBuildSystem()}]},contents,generationConfig:{temperature:0.35,maxOutputTokens:8192}};const res=await fetch('https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key='+encodeURIComponent(key),{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});const data=await res.json();if(!res.ok)throw Error(data.error?.message||'AI request failed ('+res.status+').');const answer=(data.candidates?.[0]?.content?.parts||[]).map(p=>p.text||'').join('\n').trim();if(!answer)throw Error('No text response returned. Please retry with a smaller prompt or file.');medAIHistory.push({role:'user',parts:userParts},{role:'model',parts:[{text:answer}]});if(medAIHistory.length>12)medAIHistory=medAIHistory.slice(-12);medAIAddMessage('assistant',answer);aiEl('aiStatus').textContent='Explanation ready. Ask a follow-up or change the language/style and continue.';aiEl('aiPrompt').value='';}catch(err){aiEl('aiStatus').textContent='Could not complete: '+err.message;}finally{btn.disabled=false;btn.textContent='✨ Explain my material';}}
+async function medAIAsk(){
+ const prompt=aiEl('aiPrompt').value.trim(),key=aiEl('aiKey').value.trim(),btn=aiEl('aiSend');
+ if(!prompt){aiEl('aiStatus').textContent='Please type what you want me to explain.';return;}
+ if(!key){aiEl('aiStatus').textContent='Add your Gemini API key to enable AI explanations.';return;}
+ if(!medAIFiles.length){aiEl('aiStatus').textContent='Upload at least one document or image first.';return;}
+ const textFiles=medAIFiles.filter(f=>f.text).map(f=>`FILE: ${f.name}\n${f.text}`).join('\n\n--- FILE BREAK ---\n\n');
+ if(textFiles.length>95000){aiEl('aiStatus').textContent='Your extracted documents are very large. Upload fewer pages/files at a time (recommended under 95,000 characters).';return;}
+ const inputContent=[];
+ if(textFiles)inputContent.push({type:'text',text:'Uploaded source material (use as primary context):\n'+textFiles});
+ for(const f of medAIFiles.filter(x=>x.base64))inputContent.push({type:'image',data:f.base64,mime_type:f.mime||'image/jpeg'});
+ inputContent.push({type:'text',text:'User instruction: '+prompt});
+ const userTurn={type:'user_input',content:inputContent};
+ const requestHistory=[...medAIHistory,userTurn];
+ btn.disabled=true;btn.textContent='Reading & explaining…';aiEl('aiStatus').textContent='AI is processing your uploaded material. Keep this page open.';medAIAddMessage('user',prompt);
+ try{
+  const body={model:'gemini-3.5-flash-lite',store:false,system_instruction:medAIBuildSystem(),input:requestHistory,generation_config:{max_output_tokens:8192,thinking_level:'medium'}};
+  const res=await fetch('https://generativelanguage.googleapis.com/v1beta/interactions',{method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':key,'Api-Revision':'2026-05-20'},body:JSON.stringify(body)});
+  const data=await res.json();
+  if(!res.ok)throw Error(data.error?.message||'AI request failed ('+res.status+').');
+  if(data.status==='failed')throw Error(data.errors?.map(e=>e.message).join('; ')||'Gemini could not process this request.');
+  const steps=Array.isArray(data.steps)?data.steps:[];
+  const answer=steps.filter(step=>step.type==='model_output').flatMap(step=>Array.isArray(step.content)?step.content:[]).filter(part=>part.type==='text'&&part.text).map(part=>part.text).join('\n').trim();
+  if(!answer)throw Error('Gemini returned no text. Try a smaller image/file or ask a more specific question.');
+  medAIHistory.push(userTurn,...steps);
+  medAIAddMessage('assistant',answer);aiEl('aiStatus').textContent='Explanation ready. Ask a follow-up or change the language/style and continue.';aiEl('aiPrompt').value='';
+ }catch(err){aiEl('aiStatus').textContent='Could not complete: '+err.message;}
+ finally{btn.disabled=false;btn.textContent='✨ Explain my material';}
+}
 </script>
 
 </body></html>
