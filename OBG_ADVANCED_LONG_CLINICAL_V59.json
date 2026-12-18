@@ -1,0 +1,867 @@
+{
+  "version": "V59",
+  "type": "advanced_long_clinical_obg",
+  "count": 31,
+  "topic_count": 26,
+  "note": "All entries are original long-form clinical practice questions built around high-yield PYQ/PYT concepts. They are not verbatim official NBEMS questions or verified recalled PYQs. Verify management details against current local guidelines and institutional protocols.",
+  "topics": {
+    "Hypertensive disorders": [
+      {
+        "q": "A 27-year-old primigravida at 33+4 weeks presents with severe headache and flashing lights. BP is 168/114 mmHg, urine protein/creatinine ratio is elevated, platelets 96,000/mm³, AST 112 U/L and LDH 780 U/L. Fetal CTG is reassuring. After urgent control of severe BP and magnesium sulphate loading, what is the most appropriate plan?",
+        "o": [
+          "Plan delivery after maternal stabilisation; route according to obstetric factors",
+          "Continue pregnancy to 37 weeks because CTG is reassuring",
+          "Give magnesium sulphate and discharge for home BP monitoring",
+          "Perform caesarean immediately before stabilisation"
+        ],
+        "a": 0,
+        "e": "This is pre-eclampsia with severe features and evolving HELLP. Maternal stabilisation is first; delivery is definitive management. A reassuring CTG does not remove maternal indication. Caesarean is not automatically required; induction/vaginal birth may be appropriate depending on cervix and urgency.",
+        "b": "HELLP: haemolysis + elevated liver enzymes + low platelets; severe pre-eclampsia ≥34 weeks generally deliver after stabilisation.",
+        "topic": "Hypertensive disorders",
+        "src": "MEDSHUBH original advanced clinical practice question; PYQ/PYT-concept oriented, not a verbatim or verified recalled PYQ.",
+        "optionExplanations": [
+          "Correct. This is pre-eclampsia with severe features and evolving HELLP. Maternal stabilisation is first; delivery is definitive management. A reassuring CTG does not remove maternal indication. Caesarean is not automatically required; induction/vaginal birth may be appropriate depending on cervix and urgency.",
+          "Incorrect. This option does not fit the clinical pattern or the immediate management priority.",
+          "Incorrect. This is not the best answer for the stated presentation and clinical context.",
+          "Incorrect. This is not the appropriate diagnosis or management in this scenario."
+        ],
+        "optionBuzzwords": [
+          "Correct: HELLP: haemolysis + elevated liver enzymes + low platelets; severe pre-eclampsia ≥34 weeks generally deliver after stabilisation.",
+          "Distractor: does not match the key clinical clues.",
+          "Distractor: not the appropriate next step in this scenario.",
+          "Distractor: unrelated or unsafe in the given context."
+        ]
+      },
+      {
+        "q": "A 24-year-old woman with severe pre-eclampsia is receiving magnesium sulphate. Two hours later she becomes drowsy, respiratory rate is 8/min and deep tendon reflexes are absent. Urine output over the previous 4 hours is 60 mL. What is the immediate antidote?",
+        "o": [
+          "Calcium gluconate IV",
+          "Additional magnesium sulphate bolus",
+          "Phenytoin IV",
+          "Labetalol IV"
+        ],
+        "a": 0,
+        "e": "Loss of deep tendon reflexes followed by respiratory depression suggests magnesium toxicity. Stop magnesium, support airway/breathing and administer IV calcium gluconate; monitor renal function and urine output.",
+        "b": "Magnesium toxicity: absent DTRs → respiratory depression; antidote calcium gluconate.",
+        "topic": "Hypertensive disorders",
+        "src": "MEDSHUBH original advanced clinical practice question; PYQ/PYT-concept oriented, not a verbatim or verified recalled PYQ.",
+        "optionExplanations": [
+          "Correct. Loss of deep tendon reflexes followed by respiratory depression suggests magnesium toxicity. Stop magnesium, support airway/breathing and administer IV calcium gluconate; monitor renal function and urine output.",
+          "Incorrect. This option does not fit the clinical pattern or the immediate management priority.",
+          "Incorrect. This is not the best answer for the stated presentation and clinical context.",
+          "Incorrect. This is not the appropriate diagnosis or management in this scenario."
+        ],
+        "optionBuzzwords": [
+          "Correct: Magnesium toxicity: absent DTRs → respiratory depression; antidote calcium gluconate.",
+          "Distractor: does not match the key clinical clues.",
+          "Distractor: not the appropriate next step in this scenario.",
+          "Distractor: unrelated or unsafe in the given context."
+        ]
+      }
+    ],
+    "Postpartum haemorrhage": [
+      {
+        "q": "A woman develops 1,200 mL postpartum bleeding immediately after vaginal delivery. The uterus is enlarged and boggy. Placenta appears complete; no genital tract tear is seen. She is tachycardic but normotensive. After calling for help, uterine massage and oxytocin are initiated. Bleeding continues. Which additional first-line uterotonic is appropriate if there is no asthma or hypertension?",
+        "o": [
+          "Carboprost",
+          "Methylergometrine",
+          "Misoprostol is contraindicated",
+          "Mifepristone"
+        ],
+        "a": 0,
+        "e": "Uterine atony is the commonest cause of PPH. If bleeding persists despite massage and oxytocin, add another uterotonic. Carboprost is useful unless asthma is present; ergometrine is avoided in hypertension. Continue resuscitation, quantify loss and escalate promptly.",
+        "b": "4 Ts: Tone, Trauma, Tissue, Thrombin; atony + boggy uterus; avoid carboprost in asthma and ergometrine in hypertension.",
+        "topic": "Postpartum haemorrhage",
+        "src": "MEDSHUBH original advanced clinical practice question; PYQ/PYT-concept oriented, not a verbatim or verified recalled PYQ.",
+        "optionExplanations": [
+          "Correct. Uterine atony is the commonest cause of PPH. If bleeding persists despite massage and oxytocin, add another uterotonic. Carboprost is useful unless asthma is present; ergometrine is avoided in hypertension. Continue resuscitation, quantify loss and escalate promptly.",
+          "Incorrect. This option does not fit the clinical pattern or the immediate management priority.",
+          "Incorrect. This is not the best answer for the stated presentation and clinical context.",
+          "Incorrect. This is not the appropriate diagnosis or management in this scenario."
+        ],
+        "optionBuzzwords": [
+          "Correct: 4 Ts: Tone, Trauma, Tissue, Thrombin; atony + boggy uterus; avoid carboprost in asthma and ergometrine in hypertension.",
+          "Distractor: does not match the key clinical clues.",
+          "Distractor: not the appropriate next step in this scenario.",
+          "Distractor: unrelated or unsafe in the given context."
+        ]
+      },
+      {
+        "q": "A patient has persistent PPH despite uterotonics and uterine balloon tamponade. She is haemodynamically deteriorating, and laparotomy is undertaken. The uterus is atonic but fertility preservation is desired and the patient is stable enough for a surgical compression procedure. Which operation is classically used?",
+        "o": [
+          "B-Lynch uterine compression suture",
+          "Wertheim hysterectomy",
+          "Manchester operation",
+          "Shirodkar cerclage"
+        ],
+        "a": 0,
+        "e": "B-Lynch is a uterine compression suture used for refractory atonic PPH when conservative surgical management is appropriate. Hysterectomy remains life-saving when bleeding cannot be controlled; fertility wishes must never delay definitive haemorrhage control.",
+        "b": "B-Lynch = brace/compression suture for atonic PPH.",
+        "topic": "Postpartum haemorrhage",
+        "src": "MEDSHUBH original advanced clinical practice question; PYQ/PYT-concept oriented, not a verbatim or verified recalled PYQ.",
+        "optionExplanations": [
+          "Correct. B-Lynch is a uterine compression suture used for refractory atonic PPH when conservative surgical management is appropriate. Hysterectomy remains life-saving when bleeding cannot be controlled; fertility wishes must never delay definitive haemorrhage control.",
+          "Incorrect. This option does not fit the clinical pattern or the immediate management priority.",
+          "Incorrect. This is not the best answer for the stated presentation and clinical context.",
+          "Incorrect. This is not the appropriate diagnosis or management in this scenario."
+        ],
+        "optionBuzzwords": [
+          "Correct: B-Lynch = brace/compression suture for atonic PPH.",
+          "Distractor: does not match the key clinical clues.",
+          "Distractor: not the appropriate next step in this scenario.",
+          "Distractor: unrelated or unsafe in the given context."
+        ]
+      }
+    ],
+    "Antepartum haemorrhage": [
+      {
+        "q": "A 32-week pregnant woman presents with painless, bright-red vaginal bleeding. She is haemodynamically stable, uterus is soft and non-tender, and fetal heart rate is normal. Placenta is reported to cover the internal os on a previous scan. What is the safest next step to establish placental location?",
+        "o": [
+          "Transvaginal ultrasound",
+          "Digital vaginal examination",
+          "Amniotomy",
+          "Immediate induction of labour"
+        ],
+        "a": 0,
+        "e": "Placenta previa is suggested by painless bleeding and a soft uterus. Transvaginal ultrasound is safe and more accurate for defining the placental edge. Digital vaginal examination must be avoided until previa is excluded.",
+        "b": "Placenta previa: painless bleeding, soft uterus; TVS is safe; no digital PV examination.",
+        "topic": "Antepartum haemorrhage",
+        "src": "MEDSHUBH original advanced clinical practice question; PYQ/PYT-concept oriented, not a verbatim or verified recalled PYQ.",
+        "optionExplanations": [
+          "Correct. Placenta previa is suggested by painless bleeding and a soft uterus. Transvaginal ultrasound is safe and more accurate for defining the placental edge. Digital vaginal examination must be avoided until previa is excluded.",
+          "Incorrect. This option does not fit the clinical pattern or the immediate management priority.",
+          "Incorrect. This is not the best answer for the stated presentation and clinical context.",
+          "Incorrect. This is not the appropriate diagnosis or management in this scenario."
+        ],
+        "optionBuzzwords": [
+          "Correct: Placenta previa: painless bleeding, soft uterus; TVS is safe; no digital PV examination.",
+          "Distractor: does not match the key clinical clues.",
+          "Distractor: not the appropriate next step in this scenario.",
+          "Distractor: unrelated or unsafe in the given context."
+        ]
+      },
+      {
+        "q": "A 35-week woman arrives with severe abdominal pain, vaginal bleeding, a tense tender uterus and fetal bradycardia. She is pale and hypotensive. Ultrasound does not show a retroplacental clot. What is the most likely diagnosis?",
+        "o": [
+          "Abruptio placentae",
+          "Placenta previa",
+          "Vasa previa",
+          "Cervical ectropion"
+        ],
+        "a": 0,
+        "e": "Painful bleeding, uterine tenderness/hypertonus and fetal compromise strongly suggest placental abruption. Ultrasound can be normal because diagnosis is primarily clinical; maternal resuscitation and urgent delivery are required according to maternal/fetal status.",
+        "b": "Abruption: painful bleeding + tender/hypertonic uterus; ultrasound may be negative.",
+        "topic": "Antepartum haemorrhage",
+        "src": "MEDSHUBH original advanced clinical practice question; PYQ/PYT-concept oriented, not a verbatim or verified recalled PYQ.",
+        "optionExplanations": [
+          "Correct. Painful bleeding, uterine tenderness/hypertonus and fetal compromise strongly suggest placental abruption. Ultrasound can be normal because diagnosis is primarily clinical; maternal resuscitation and urgent delivery are required according to maternal/fetal status.",
+          "Incorrect. This option does not fit the clinical pattern or the immediate management priority.",
+          "Incorrect. This is not the best answer for the stated presentation and clinical context.",
+          "Incorrect. This is not the appropriate diagnosis or management in this scenario."
+        ],
+        "optionBuzzwords": [
+          "Correct: Abruption: painful bleeding + tender/hypertonic uterus; ultrasound may be negative.",
+          "Distractor: does not match the key clinical clues.",
+          "Distractor: not the appropriate next step in this scenario.",
+          "Distractor: unrelated or unsafe in the given context."
+        ]
+      }
+    ],
+    "Labour and CTG": [
+      {
+        "q": "A nulliparous woman at 6 cm cervical dilatation has ruptured membranes. After an initial period of progress, there is no cervical change for 4 hours despite adequate uterine contractions documented by an intrauterine pressure catheter. Fetal status is reassuring. What is the best interpretation?",
+        "o": [
+          "Active-phase arrest",
+          "Latent-phase prolongation",
+          "Second-stage arrest",
+          "Normal latent labour"
+        ],
+        "a": 0,
+        "e": "Active-phase arrest is diagnosed at ≥6 cm with ruptured membranes and no cervical change despite 4 hours of adequate uterine activity (or 6 hours inadequate activity with oxytocin). Assess for obstruction and proceed according to maternal-fetal condition.",
+        "b": "Active phase starts at 6 cm; arrest requires ruptured membranes and adequate time/contractions.",
+        "topic": "Labour and CTG",
+        "src": "MEDSHUBH original advanced clinical practice question; PYQ/PYT-concept oriented, not a verbatim or verified recalled PYQ.",
+        "optionExplanations": [
+          "Correct. Active-phase arrest is diagnosed at ≥6 cm with ruptured membranes and no cervical change despite 4 hours of adequate uterine activity (or 6 hours inadequate activity with oxytocin). Assess for obstruction and proceed according to maternal-fetal condition.",
+          "Incorrect. This option does not fit the clinical pattern or the immediate management priority.",
+          "Incorrect. This is not the best answer for the stated presentation and clinical context.",
+          "Incorrect. This is not the appropriate diagnosis or management in this scenario."
+        ],
+        "optionBuzzwords": [
+          "Correct: Active phase starts at 6 cm; arrest requires ruptured membranes and adequate time/contractions.",
+          "Distractor: does not match the key clinical clues.",
+          "Distractor: not the appropriate next step in this scenario.",
+          "Distractor: unrelated or unsafe in the given context."
+        ]
+      },
+      {
+        "q": "A labouring woman receiving oxytocin has recurrent late decelerations with reduced variability. The baseline is 170/min. There is no maternal hypotension. What is the most appropriate immediate response?",
+        "o": [
+          "Stop oxytocin, reposition, correct reversible causes and urgently reassess fetal status",
+          "Increase oxytocin to shorten labour",
+          "Wait 60 minutes because late decelerations are physiological",
+          "Give maternal diuretic"
+        ],
+        "a": 0,
+        "e": "Recurrent late decelerations with tachycardia and reduced variability indicate possible fetal hypoxia. Stop uterotonic stimulation, reposition laterally, assess maternal observations and uterine activity, correct reversible causes and expedite birth if the trace remains pathological.",
+        "b": "Late deceleration = uteroplacental insufficiency; stop oxytocin and intrauterine resuscitation.",
+        "topic": "Labour and CTG",
+        "src": "MEDSHUBH original advanced clinical practice question; PYQ/PYT-concept oriented, not a verbatim or verified recalled PYQ.",
+        "optionExplanations": [
+          "Correct. Recurrent late decelerations with tachycardia and reduced variability indicate possible fetal hypoxia. Stop uterotonic stimulation, reposition laterally, assess maternal observations and uterine activity, correct reversible causes and expedite birth if the trace remains pathological.",
+          "Incorrect. This option does not fit the clinical pattern or the immediate management priority.",
+          "Incorrect. This is not the best answer for the stated presentation and clinical context.",
+          "Incorrect. This is not the appropriate diagnosis or management in this scenario."
+        ],
+        "optionBuzzwords": [
+          "Correct: Late deceleration = uteroplacental insufficiency; stop oxytocin and intrauterine resuscitation.",
+          "Distractor: does not match the key clinical clues.",
+          "Distractor: not the appropriate next step in this scenario.",
+          "Distractor: unrelated or unsafe in the given context."
+        ]
+      }
+    ],
+    "PROM/PPROM": [
+      {
+        "q": "A 29-week pregnant woman reports a gush of fluid followed by continuous leakage. She is afebrile, has no uterine tenderness, CTG is reassuring and sterile speculum examination shows pooling. No labour is present. What is the preferred broad management approach?",
+        "o": [
+          "Expectant management with corticosteroids, latency antibiotics and maternal-fetal surveillance if no contraindication",
+          "Immediate delivery in every case",
+          "Digital vaginal examinations every 2 hours",
+          "Tocolysis until 37 weeks regardless of infection"
+        ],
+        "a": 0,
+        "e": "PPROM at 29 weeks without infection, abruption, labour or fetal compromise is generally managed expectantly in hospital with antenatal corticosteroids, latency antibiotics and close surveillance. Deliver for chorioamnionitis, fetal compromise, abruption or other indication.",
+        "b": "PPROM <34 weeks: expectant care if stable; steroids + antibiotics; deliver for infection/compromise.",
+        "topic": "PROM/PPROM",
+        "src": "MEDSHUBH original advanced clinical practice question; PYQ/PYT-concept oriented, not a verbatim or verified recalled PYQ.",
+        "optionExplanations": [
+          "Correct. PPROM at 29 weeks without infection, abruption, labour or fetal compromise is generally managed expectantly in hospital with antenatal corticosteroids, latency antibiotics and close surveillance. Deliver for chorioamnionitis, fetal compromise, abruption or other indication.",
+          "Incorrect. This option does not fit the clinical pattern or the immediate management priority.",
+          "Incorrect. This is not the best answer for the stated presentation and clinical context.",
+          "Incorrect. This is not the appropriate diagnosis or management in this scenario."
+        ],
+        "optionBuzzwords": [
+          "Correct: PPROM <34 weeks: expectant care if stable; steroids + antibiotics; deliver for infection/compromise.",
+          "Distractor: does not match the key clinical clues.",
+          "Distractor: not the appropriate next step in this scenario.",
+          "Distractor: unrelated or unsafe in the given context."
+        ]
+      }
+    ],
+    "Fetal growth restriction": [
+      {
+        "q": "A 30-week fetus has estimated fetal weight at the 2nd percentile. Umbilical artery Doppler shows absent end-diastolic flow. Ductus venosus a-wave is still forward and CTG is reassuring. Which statement best describes this finding?",
+        "o": [
+          "Severe placental insufficiency requiring intensive surveillance and gestation-specific delivery planning",
+          "Constitutionally small fetus with normal placental function",
+          "A normal Doppler variant requiring no follow-up",
+          "Evidence of fetal anaemia"
+        ],
+        "a": 0,
+        "e": "EFW below the 3rd percentile with absent end-diastolic flow indicates severe FGR/placental insufficiency. It requires specialist surveillance, serial Dopplers/CTG and planned delivery based on gestation and deterioration; it is not simply constitutional smallness.",
+        "b": "FGR: UA absent/reversed EDF = high-risk placental disease; DV and CTG help time delivery.",
+        "topic": "Fetal growth restriction",
+        "src": "MEDSHUBH original advanced clinical practice question; PYQ/PYT-concept oriented, not a verbatim or verified recalled PYQ.",
+        "optionExplanations": [
+          "Correct. EFW below the 3rd percentile with absent end-diastolic flow indicates severe FGR/placental insufficiency. It requires specialist surveillance, serial Dopplers/CTG and planned delivery based on gestation and deterioration; it is not simply constitutional smallness.",
+          "Incorrect. This option does not fit the clinical pattern or the immediate management priority.",
+          "Incorrect. This is not the best answer for the stated presentation and clinical context.",
+          "Incorrect. This is not the appropriate diagnosis or management in this scenario."
+        ],
+        "optionBuzzwords": [
+          "Correct: FGR: UA absent/reversed EDF = high-risk placental disease; DV and CTG help time delivery.",
+          "Distractor: does not match the key clinical clues.",
+          "Distractor: not the appropriate next step in this scenario.",
+          "Distractor: unrelated or unsafe in the given context."
+        ]
+      }
+    ],
+    "Multiple pregnancy": [
+      {
+        "q": "A woman with a monochorionic diamniotic twin pregnancy at 21 weeks has one twin with oligohydramnios and a small, stuck bladder; the cotwin has polyhydramnios and a distended bladder. Which diagnosis is most likely?",
+        "o": [
+          "Twin-to-twin transfusion syndrome",
+          "Twin anaemia-polycythaemia sequence",
+          "Selective fetal growth restriction alone",
+          "Conjoined twins"
+        ],
+        "a": 0,
+        "e": "The donor twin becomes hypovolaemic with oliguria and oligohydramnios; the recipient develops hypervolaemia, polyuria and polyhydramnios. This classic discordant fluid pattern in monochorionic twins suggests TTTS.",
+        "b": "TTTS: monochorionic twins + donor oligohydramnios/stuck twin + recipient polyhydramnios.",
+        "topic": "Multiple pregnancy",
+        "src": "MEDSHUBH original advanced clinical practice question; PYQ/PYT-concept oriented, not a verbatim or verified recalled PYQ.",
+        "optionExplanations": [
+          "Correct. The donor twin becomes hypovolaemic with oliguria and oligohydramnios; the recipient develops hypervolaemia, polyuria and polyhydramnios. This classic discordant fluid pattern in monochorionic twins suggests TTTS.",
+          "Incorrect. This option does not fit the clinical pattern or the immediate management priority.",
+          "Incorrect. This is not the best answer for the stated presentation and clinical context.",
+          "Incorrect. This is not the appropriate diagnosis or management in this scenario."
+        ],
+        "optionBuzzwords": [
+          "Correct: TTTS: monochorionic twins + donor oligohydramnios/stuck twin + recipient polyhydramnios.",
+          "Distractor: does not match the key clinical clues.",
+          "Distractor: not the appropriate next step in this scenario.",
+          "Distractor: unrelated or unsafe in the given context."
+        ]
+      }
+    ],
+    "Rh isoimmunisation": [
+      {
+        "q": "An Rh-negative, unsensitised pregnant woman at 28 weeks has a negative antibody screen. She has had no bleeding or invasive procedure. What is the appropriate preventive strategy?",
+        "o": [
+          "Administer routine antenatal anti-D immunoglobulin and repeat postpartum prophylaxis if the newborn is Rh-positive",
+          "Wait until anti-D antibodies become detectable",
+          "Give anti-D only if the mother develops anaemia",
+          "Give anti-D to the newborn"
+        ],
+        "a": 0,
+        "e": "An unsensitised Rh-negative woman should receive routine antenatal anti-D prophylaxis according to local protocol, with an additional dose after sensitising events and postpartum if the baby is Rh-positive. Anti-D prevents sensitisation; it does not treat established alloimmunisation.",
+        "b": "Rh-negative unsensitised: antenatal anti-D + after sensitising event + postpartum if baby Rh-positive.",
+        "topic": "Rh isoimmunisation",
+        "src": "MEDSHUBH original advanced clinical practice question; PYQ/PYT-concept oriented, not a verbatim or verified recalled PYQ.",
+        "optionExplanations": [
+          "Correct. An unsensitised Rh-negative woman should receive routine antenatal anti-D prophylaxis according to local protocol, with an additional dose after sensitising events and postpartum if the baby is Rh-positive. Anti-D prevents sensitisation; it does not treat established alloimmunisation.",
+          "Incorrect. This option does not fit the clinical pattern or the immediate management priority.",
+          "Incorrect. This is not the best answer for the stated presentation and clinical context.",
+          "Incorrect. This is not the appropriate diagnosis or management in this scenario."
+        ],
+        "optionBuzzwords": [
+          "Correct: Rh-negative unsensitised: antenatal anti-D + after sensitising event + postpartum if baby Rh-positive.",
+          "Distractor: does not match the key clinical clues.",
+          "Distractor: not the appropriate next step in this scenario.",
+          "Distractor: unrelated or unsafe in the given context."
+        ]
+      }
+    ],
+    "Gestational diabetes": [
+      {
+        "q": "A woman with gestational diabetes at 30 weeks has fasting and postprandial glucose values persistently above target despite dietary modification and exercise. Fetal growth is appropriate. What is the preferred pharmacological treatment in standard exam teaching?",
+        "o": [
+          "Insulin",
+          "ACE inhibitor",
+          "Warfarin",
+          "High-dose corticosteroid"
+        ],
+        "a": 0,
+        "e": "When lifestyle measures do not achieve glycaemic targets, insulin is the established pharmacological treatment in pregnancy and can be titrated to glucose pattern. Oral agents may be used in some guidelines/settings, but insulin remains the classic preferred exam answer.",
+        "b": "GDM uncontrolled on MNT: insulin; monitor fasting and post-meal glucose.",
+        "topic": "Gestational diabetes",
+        "src": "MEDSHUBH original advanced clinical practice question; PYQ/PYT-concept oriented, not a verbatim or verified recalled PYQ.",
+        "optionExplanations": [
+          "Correct. When lifestyle measures do not achieve glycaemic targets, insulin is the established pharmacological treatment in pregnancy and can be titrated to glucose pattern. Oral agents may be used in some guidelines/settings, but insulin remains the classic preferred exam answer.",
+          "Incorrect. This option does not fit the clinical pattern or the immediate management priority.",
+          "Incorrect. This is not the best answer for the stated presentation and clinical context.",
+          "Incorrect. This is not the appropriate diagnosis or management in this scenario."
+        ],
+        "optionBuzzwords": [
+          "Correct: GDM uncontrolled on MNT: insulin; monitor fasting and post-meal glucose.",
+          "Distractor: does not match the key clinical clues.",
+          "Distractor: not the appropriate next step in this scenario.",
+          "Distractor: unrelated or unsafe in the given context."
+        ]
+      }
+    ],
+    "Ectopic pregnancy": [
+      {
+        "q": "A 26-year-old woman with 6 weeks amenorrhoea presents with unilateral pelvic pain and spotting. She is stable. Serum beta-hCG is 2,400 IU/L; transvaginal ultrasound shows no intrauterine gestational sac and a 2.5-cm adnexal mass without cardiac activity. There is minimal free fluid. What is the most appropriate next step if she meets eligibility criteria and reliable follow-up is assured?",
+        "o": [
+          "Offer methotrexate after excluding contraindications and counselling",
+          "Immediate laparotomy in all cases",
+          "Give misoprostol for presumed missed abortion",
+          "Repeat urine pregnancy test after 3 months"
+        ],
+        "a": 0,
+        "e": "A stable patient with an unruptured small ectopic mass, no embryonic cardiac activity and reliable follow-up may be eligible for medical management with methotrexate after appropriate assessment, baseline investigations and counselling. Surgery is indicated for instability, rupture or unsuitable medical criteria.",
+        "b": "Stable unruptured ectopic + selected criteria = methotrexate; instability/rupture = surgery.",
+        "topic": "Ectopic pregnancy",
+        "src": "MEDSHUBH original advanced clinical practice question; PYQ/PYT-concept oriented, not a verbatim or verified recalled PYQ.",
+        "optionExplanations": [
+          "Correct. A stable patient with an unruptured small ectopic mass, no embryonic cardiac activity and reliable follow-up may be eligible for medical management with methotrexate after appropriate assessment, baseline investigations and counselling. Surgery is indicated for instability, rupture or unsuitable medical criteria.",
+          "Incorrect. This option does not fit the clinical pattern or the immediate management priority.",
+          "Incorrect. This is not the best answer for the stated presentation and clinical context.",
+          "Incorrect. This is not the appropriate diagnosis or management in this scenario."
+        ],
+        "optionBuzzwords": [
+          "Correct: Stable unruptured ectopic + selected criteria = methotrexate; instability/rupture = surgery.",
+          "Distractor: does not match the key clinical clues.",
+          "Distractor: not the appropriate next step in this scenario.",
+          "Distractor: unrelated or unsafe in the given context."
+        ]
+      },
+      {
+        "q": "A woman with 7 weeks amenorrhoea collapses with shoulder-tip pain. BP is 78/46 mmHg, pulse 132/min and ultrasound shows an empty uterus with substantial free intraperitoneal fluid. What is the immediate management priority?",
+        "o": [
+          "Resuscitation and urgent operative management for ruptured ectopic pregnancy",
+          "Methotrexate and outpatient follow-up",
+          "Serial beta-hCG for 48 hours before treatment",
+          "Endometrial biopsy"
+        ],
+        "a": 0,
+        "e": "This is ruptured ectopic pregnancy with haemorrhagic shock. Initiate ABC resuscitation, large-bore IV access, blood products and urgent surgical control; do not delay for serial testing or medical therapy.",
+        "b": "Ruptured ectopic + shock/hemoperitoneum = resuscitate + emergency surgery.",
+        "topic": "Ectopic pregnancy",
+        "src": "MEDSHUBH original advanced clinical practice question; PYQ/PYT-concept oriented, not a verbatim or verified recalled PYQ.",
+        "optionExplanations": [
+          "Correct. This is ruptured ectopic pregnancy with haemorrhagic shock. Initiate ABC resuscitation, large-bore IV access, blood products and urgent surgical control; do not delay for serial testing or medical therapy.",
+          "Incorrect. This option does not fit the clinical pattern or the immediate management priority.",
+          "Incorrect. This is not the best answer for the stated presentation and clinical context.",
+          "Incorrect. This is not the appropriate diagnosis or management in this scenario."
+        ],
+        "optionBuzzwords": [
+          "Correct: Ruptured ectopic + shock/hemoperitoneum = resuscitate + emergency surgery.",
+          "Distractor: does not match the key clinical clues.",
+          "Distractor: not the appropriate next step in this scenario.",
+          "Distractor: unrelated or unsafe in the given context."
+        ]
+      }
+    ],
+    "Abortion": [
+      {
+        "q": "A woman at 10 weeks presents with heavy bleeding and cramping. The cervix is open, products of conception are visible at the os, and ultrasound shows retained intrauterine tissue. She is stable and has no fever. Which diagnosis best fits?",
+        "o": [
+          "Incomplete abortion",
+          "Threatened abortion",
+          "Missed abortion",
+          "Complete abortion"
+        ],
+        "a": 0,
+        "e": "Incomplete abortion is characterised by partial expulsion of products with retained tissue, bleeding and an open cervix. Management depends on stability, bleeding, infection and patient preference; options include expectant, medical or surgical management where appropriate.",
+        "b": "Incomplete = some products expelled, some retained; open os + bleeding.",
+        "topic": "Abortion",
+        "src": "MEDSHUBH original advanced clinical practice question; PYQ/PYT-concept oriented, not a verbatim or verified recalled PYQ.",
+        "optionExplanations": [
+          "Correct. Incomplete abortion is characterised by partial expulsion of products with retained tissue, bleeding and an open cervix. Management depends on stability, bleeding, infection and patient preference; options include expectant, medical or surgical management where appropriate.",
+          "Incorrect. This option does not fit the clinical pattern or the immediate management priority.",
+          "Incorrect. This is not the best answer for the stated presentation and clinical context.",
+          "Incorrect. This is not the appropriate diagnosis or management in this scenario."
+        ],
+        "optionBuzzwords": [
+          "Correct: Incomplete = some products expelled, some retained; open os + bleeding.",
+          "Distractor: does not match the key clinical clues.",
+          "Distractor: not the appropriate next step in this scenario.",
+          "Distractor: unrelated or unsafe in the given context."
+        ]
+      }
+    ],
+    "Infertility": [
+      {
+        "q": "A 29-year-old woman has 18 months of infertility. Her cycles are regular every 28 days. Partner semen analysis is normal. Hysterosalpingography shows bilateral tubal occlusion. Which factor is most directly implicated?",
+        "o": [
+          "Tubal factor infertility",
+          "Anovulation",
+          "Luteal phase defect",
+          "Male factor infertility"
+        ],
+        "a": 0,
+        "e": "Bilateral tubal occlusion on HSG indicates tubal factor infertility. Further evaluation may include confirmation when clinically indicated and discussion of assisted reproduction depending on site/extent and other factors.",
+        "b": "HSG bilateral block = tubal factor; normal regular cycles suggest ovulation is likely.",
+        "topic": "Infertility",
+        "src": "MEDSHUBH original advanced clinical practice question; PYQ/PYT-concept oriented, not a verbatim or verified recalled PYQ.",
+        "optionExplanations": [
+          "Correct. Bilateral tubal occlusion on HSG indicates tubal factor infertility. Further evaluation may include confirmation when clinically indicated and discussion of assisted reproduction depending on site/extent and other factors.",
+          "Incorrect. This option does not fit the clinical pattern or the immediate management priority.",
+          "Incorrect. This is not the best answer for the stated presentation and clinical context.",
+          "Incorrect. This is not the appropriate diagnosis or management in this scenario."
+        ],
+        "optionBuzzwords": [
+          "Correct: HSG bilateral block = tubal factor; normal regular cycles suggest ovulation is likely.",
+          "Distractor: does not match the key clinical clues.",
+          "Distractor: not the appropriate next step in this scenario.",
+          "Distractor: unrelated or unsafe in the given context."
+        ]
+      }
+    ],
+    "PCOS": [
+      {
+        "q": "A 23-year-old woman has oligomenorrhoea, acne and hirsutism. Ultrasound shows polycystic ovarian morphology. Pregnancy test is negative; TSH and prolactin are normal. She is not seeking pregnancy and has no contraindication to combined hormonal contraception. What is the most appropriate first-line treatment for cycle regulation and hyperandrogenic symptoms?",
+        "o": [
+          "Combined oral contraceptive pill",
+          "Clomiphene citrate",
+          "Immediate ovarian drilling",
+          "High-dose gonadotropins"
+        ],
+        "a": 0,
+        "e": "In PCOS without current fertility goals, lifestyle intervention plus combined oral contraceptive is commonly first-line for menstrual irregularity and androgen symptoms. Ovulation induction is reserved for infertility goals.",
+        "b": "PCOS not seeking pregnancy: lifestyle + COC for cycle control/hyperandrogenism.",
+        "topic": "PCOS",
+        "src": "MEDSHUBH original advanced clinical practice question; PYQ/PYT-concept oriented, not a verbatim or verified recalled PYQ.",
+        "optionExplanations": [
+          "Correct. In PCOS without current fertility goals, lifestyle intervention plus combined oral contraceptive is commonly first-line for menstrual irregularity and androgen symptoms. Ovulation induction is reserved for infertility goals.",
+          "Incorrect. This option does not fit the clinical pattern or the immediate management priority.",
+          "Incorrect. This is not the best answer for the stated presentation and clinical context.",
+          "Incorrect. This is not the appropriate diagnosis or management in this scenario."
+        ],
+        "optionBuzzwords": [
+          "Correct: PCOS not seeking pregnancy: lifestyle + COC for cycle control/hyperandrogenism.",
+          "Distractor: does not match the key clinical clues.",
+          "Distractor: not the appropriate next step in this scenario.",
+          "Distractor: unrelated or unsafe in the given context."
+        ]
+      }
+    ],
+    "Endometriosis": [
+      {
+        "q": "A 31-year-old woman reports progressive secondary dysmenorrhoea, deep dyspareunia and infertility. Examination reveals a fixed retroverted uterus and tender nodularity in the uterosacral ligaments. Which diagnosis is most likely?",
+        "o": [
+          "Deep infiltrating endometriosis",
+          "Adenomyosis",
+          "Cervical polyp",
+          "Functional ovarian cyst"
+        ],
+        "a": 0,
+        "e": "Progressive dysmenorrhoea, deep dyspareunia, infertility, fixed retroverted uterus and uterosacral nodularity are classic for endometriosis, especially deep disease.",
+        "b": "Endometriosis: secondary dysmenorrhoea + deep dyspareunia + infertility + uterosacral nodules.",
+        "topic": "Endometriosis",
+        "src": "MEDSHUBH original advanced clinical practice question; PYQ/PYT-concept oriented, not a verbatim or verified recalled PYQ.",
+        "optionExplanations": [
+          "Correct. Progressive dysmenorrhoea, deep dyspareunia, infertility, fixed retroverted uterus and uterosacral nodularity are classic for endometriosis, especially deep disease.",
+          "Incorrect. This option does not fit the clinical pattern or the immediate management priority.",
+          "Incorrect. This is not the best answer for the stated presentation and clinical context.",
+          "Incorrect. This is not the appropriate diagnosis or management in this scenario."
+        ],
+        "optionBuzzwords": [
+          "Correct: Endometriosis: secondary dysmenorrhoea + deep dyspareunia + infertility + uterosacral nodules.",
+          "Distractor: does not match the key clinical clues.",
+          "Distractor: not the appropriate next step in this scenario.",
+          "Distractor: unrelated or unsafe in the given context."
+        ]
+      }
+    ],
+    "Fibroid": [
+      {
+        "q": "A 36-year-old woman has heavy menstrual bleeding and infertility. Ultrasound reveals a 2.5-cm submucosal fibroid distorting the endometrial cavity. She wishes to conceive. Which management is most appropriate?",
+        "o": [
+          "Hysteroscopic myomectomy",
+          "Hysterectomy",
+          "Endometrial ablation",
+          "Long-term GnRH agonist as definitive fertility treatment"
+        ],
+        "a": 0,
+        "e": "A cavity-distorting submucosal fibroid is associated with heavy bleeding and impaired fertility. Hysteroscopic myomectomy is fertility-preserving and directly treats the intracavitary lesion.",
+        "b": "Submucosal/cavity-distorting fibroid + fertility desire = hysteroscopic myomectomy.",
+        "topic": "Fibroid",
+        "src": "MEDSHUBH original advanced clinical practice question; PYQ/PYT-concept oriented, not a verbatim or verified recalled PYQ.",
+        "optionExplanations": [
+          "Correct. A cavity-distorting submucosal fibroid is associated with heavy bleeding and impaired fertility. Hysteroscopic myomectomy is fertility-preserving and directly treats the intracavitary lesion.",
+          "Incorrect. This option does not fit the clinical pattern or the immediate management priority.",
+          "Incorrect. This is not the best answer for the stated presentation and clinical context.",
+          "Incorrect. This is not the appropriate diagnosis or management in this scenario."
+        ],
+        "optionBuzzwords": [
+          "Correct: Submucosal/cavity-distorting fibroid + fertility desire = hysteroscopic myomectomy.",
+          "Distractor: does not match the key clinical clues.",
+          "Distractor: not the appropriate next step in this scenario.",
+          "Distractor: unrelated or unsafe in the given context."
+        ]
+      }
+    ],
+    "Cervical cancer": [
+      {
+        "q": "A 42-year-old woman presents with postcoital bleeding. Speculum examination reveals an irregular friable cervical lesion. Cervical cytology is abnormal. What is the next step to establish the diagnosis?",
+        "o": [
+          "Colposcopy-directed biopsy",
+          "Repeat cytology after 5 years",
+          "Empirical antibiotics only",
+          "CA-125 measurement"
+        ],
+        "a": 0,
+        "e": "A visible suspicious cervical lesion requires histological diagnosis. Colposcopy-directed biopsy confirms invasive disease; cytology is a screening test and cannot replace tissue diagnosis in a visible lesion.",
+        "b": "Visible friable cervical lesion = biopsy for histology; cytology is screening, not diagnosis.",
+        "topic": "Cervical cancer",
+        "src": "MEDSHUBH original advanced clinical practice question; PYQ/PYT-concept oriented, not a verbatim or verified recalled PYQ.",
+        "optionExplanations": [
+          "Correct. A visible suspicious cervical lesion requires histological diagnosis. Colposcopy-directed biopsy confirms invasive disease; cytology is a screening test and cannot replace tissue diagnosis in a visible lesion.",
+          "Incorrect. This option does not fit the clinical pattern or the immediate management priority.",
+          "Incorrect. This is not the best answer for the stated presentation and clinical context.",
+          "Incorrect. This is not the appropriate diagnosis or management in this scenario."
+        ],
+        "optionBuzzwords": [
+          "Correct: Visible friable cervical lesion = biopsy for histology; cytology is screening, not diagnosis.",
+          "Distractor: does not match the key clinical clues.",
+          "Distractor: not the appropriate next step in this scenario.",
+          "Distractor: unrelated or unsafe in the given context."
+        ]
+      }
+    ],
+    "Ovarian tumour": [
+      {
+        "q": "A 19-year-old woman presents with rapidly progressive abdominal distension and a unilateral ovarian mass. Serum AFP is markedly elevated; beta-hCG is normal. Histology is expected to show Schiller-Duval bodies. Which tumour is most likely?",
+        "o": [
+          "Yolk sac tumour",
+          "Dysgerminoma",
+          "Mature cystic teratoma",
+          "Granulosa cell tumour"
+        ],
+        "a": 0,
+        "e": "Yolk sac (endodermal sinus) tumour occurs in young patients, secretes AFP and classically shows Schiller-Duval bodies. It is a malignant germ-cell tumour.",
+        "b": "Yolk sac tumour = young age + AFP + Schiller-Duval bodies.",
+        "topic": "Ovarian tumour",
+        "src": "MEDSHUBH original advanced clinical practice question; PYQ/PYT-concept oriented, not a verbatim or verified recalled PYQ.",
+        "optionExplanations": [
+          "Correct. Yolk sac (endodermal sinus) tumour occurs in young patients, secretes AFP and classically shows Schiller-Duval bodies. It is a malignant germ-cell tumour.",
+          "Incorrect. This option does not fit the clinical pattern or the immediate management priority.",
+          "Incorrect. This is not the best answer for the stated presentation and clinical context.",
+          "Incorrect. This is not the appropriate diagnosis or management in this scenario."
+        ],
+        "optionBuzzwords": [
+          "Correct: Yolk sac tumour = young age + AFP + Schiller-Duval bodies.",
+          "Distractor: does not match the key clinical clues.",
+          "Distractor: not the appropriate next step in this scenario.",
+          "Distractor: unrelated or unsafe in the given context."
+        ]
+      }
+    ],
+    "Contraception": [
+      {
+        "q": "A 38-year-old woman who smokes 20 cigarettes daily requests contraception. She has migraine with aura and no desire for pregnancy. Which method should be avoided because of unacceptable vascular risk?",
+        "o": [
+          "Combined hormonal contraception containing estrogen",
+          "Copper intrauterine device",
+          "Levonorgestrel intrauterine system",
+          "Progestin-only pill"
+        ],
+        "a": 0,
+        "e": "Smoking at age ≥35 and migraine with aura are major contraindications to estrogen-containing combined hormonal contraception because of thrombotic and stroke risk. Offer a suitable non-estrogen method after counselling.",
+        "b": "Migraine with aura / smoker ≥35: avoid estrogen-containing contraception.",
+        "topic": "Contraception",
+        "src": "MEDSHUBH original advanced clinical practice question; PYQ/PYT-concept oriented, not a verbatim or verified recalled PYQ.",
+        "optionExplanations": [
+          "Correct. Smoking at age ≥35 and migraine with aura are major contraindications to estrogen-containing combined hormonal contraception because of thrombotic and stroke risk. Offer a suitable non-estrogen method after counselling.",
+          "Incorrect. This option does not fit the clinical pattern or the immediate management priority.",
+          "Incorrect. This is not the best answer for the stated presentation and clinical context.",
+          "Incorrect. This is not the appropriate diagnosis or management in this scenario."
+        ],
+        "optionBuzzwords": [
+          "Correct: Migraine with aura / smoker ≥35: avoid estrogen-containing contraception.",
+          "Distractor: does not match the key clinical clues.",
+          "Distractor: not the appropriate next step in this scenario.",
+          "Distractor: unrelated or unsafe in the given context."
+        ]
+      }
+    ],
+    "Urogynaecology": [
+      {
+        "q": "A 64-year-old multiparous woman reports a vaginal bulge that worsens on standing and straining. Examination shows descent of the anterior vaginal wall with the bladder base. She has stress urinary leakage. Which compartment is involved?",
+        "o": [
+          "Anterior compartment prolapse (cystocele)",
+          "Posterior compartment prolapse (rectocele)",
+          "Apical uterine prolapse only",
+          "Enterocele"
+        ],
+        "a": 0,
+        "e": "Anterior vaginal wall descent involving the bladder is cystocele/anterior compartment prolapse and may coexist with stress urinary incontinence. Assess symptoms, support and patient preference for conservative or surgical treatment.",
+        "b": "Cystocele = anterior wall/bladder; rectocele = posterior wall/rectum.",
+        "topic": "Urogynaecology",
+        "src": "MEDSHUBH original advanced clinical practice question; PYQ/PYT-concept oriented, not a verbatim or verified recalled PYQ.",
+        "optionExplanations": [
+          "Correct. Anterior vaginal wall descent involving the bladder is cystocele/anterior compartment prolapse and may coexist with stress urinary incontinence. Assess symptoms, support and patient preference for conservative or surgical treatment.",
+          "Incorrect. This option does not fit the clinical pattern or the immediate management priority.",
+          "Incorrect. This is not the best answer for the stated presentation and clinical context.",
+          "Incorrect. This is not the appropriate diagnosis or management in this scenario."
+        ],
+        "optionBuzzwords": [
+          "Correct: Cystocele = anterior wall/bladder; rectocele = posterior wall/rectum.",
+          "Distractor: does not match the key clinical clues.",
+          "Distractor: not the appropriate next step in this scenario.",
+          "Distractor: unrelated or unsafe in the given context."
+        ]
+      }
+    ],
+    "Menopause": [
+      {
+        "q": "A 51-year-old woman has severe vasomotor symptoms affecting sleep. She has an intact uterus, no breast cancer history, no unexplained bleeding and no major contraindication to menopausal hormone therapy. If systemic estrogen is prescribed, what must be added for endometrial protection?",
+        "o": [
+          "A progestogen",
+          "A second estrogen preparation",
+          "Aromatase inhibitor",
+          "Tamoxifen"
+        ],
+        "a": 0,
+        "e": "Systemic estrogen in a woman with an intact uterus requires adequate progestogen to prevent estrogen-induced endometrial hyperplasia and cancer. Regimen depends on menopausal status and bleeding pattern.",
+        "b": "Intact uterus + systemic estrogen = add progestogen.",
+        "topic": "Menopause",
+        "src": "MEDSHUBH original advanced clinical practice question; PYQ/PYT-concept oriented, not a verbatim or verified recalled PYQ.",
+        "optionExplanations": [
+          "Correct. Systemic estrogen in a woman with an intact uterus requires adequate progestogen to prevent estrogen-induced endometrial hyperplasia and cancer. Regimen depends on menopausal status and bleeding pattern.",
+          "Incorrect. This option does not fit the clinical pattern or the immediate management priority.",
+          "Incorrect. This is not the best answer for the stated presentation and clinical context.",
+          "Incorrect. This is not the appropriate diagnosis or management in this scenario."
+        ],
+        "optionBuzzwords": [
+          "Correct: Intact uterus + systemic estrogen = add progestogen.",
+          "Distractor: does not match the key clinical clues.",
+          "Distractor: not the appropriate next step in this scenario.",
+          "Distractor: unrelated or unsafe in the given context."
+        ]
+      }
+    ],
+    "Obstetric sepsis": [
+      {
+        "q": "A woman on day 3 after caesarean delivery develops fever 39.2°C, tachycardia, uterine tenderness, foul-smelling lochia and hypotension. What is the most appropriate initial approach?",
+        "o": [
+          "Sepsis resuscitation, obtain cultures without delaying broad-spectrum IV antibiotics, and assess source control",
+          "Wait for culture results before antibiotics",
+          "Give oral antibiotics and discharge",
+          "Treat only with antipyretics"
+        ],
+        "a": 0,
+        "e": "Postpartum endometritis with sepsis is an emergency. Initiate sepsis bundle: ABCs, IV access, lactate and cultures if they do not delay treatment, prompt broad-spectrum IV antibiotics, fluids and source-control assessment.",
+        "b": "Postpartum fever + uterine tenderness + foul lochia = endometritis; sepsis bundle immediately.",
+        "topic": "Obstetric sepsis",
+        "src": "MEDSHUBH original advanced clinical practice question; PYQ/PYT-concept oriented, not a verbatim or verified recalled PYQ.",
+        "optionExplanations": [
+          "Correct. Postpartum endometritis with sepsis is an emergency. Initiate sepsis bundle: ABCs, IV access, lactate and cultures if they do not delay treatment, prompt broad-spectrum IV antibiotics, fluids and source-control assessment.",
+          "Incorrect. This option does not fit the clinical pattern or the immediate management priority.",
+          "Incorrect. This is not the best answer for the stated presentation and clinical context.",
+          "Incorrect. This is not the appropriate diagnosis or management in this scenario."
+        ],
+        "optionBuzzwords": [
+          "Correct: Postpartum fever + uterine tenderness + foul lochia = endometritis; sepsis bundle immediately.",
+          "Distractor: does not match the key clinical clues.",
+          "Distractor: not the appropriate next step in this scenario.",
+          "Distractor: unrelated or unsafe in the given context."
+        ]
+      }
+    ],
+    "Shoulder dystocia": [
+      {
+        "q": "During vaginal delivery, the fetal head delivers but retracts against the perineum (turtle sign). Gentle traction fails to deliver the shoulders. What is the first manoeuvre?",
+        "o": [
+          "McRoberts manoeuvre with suprapubic pressure",
+          "Fundal pressure",
+          "Zavanelli manoeuvre as first step",
+          "Forceful downward traction on the head"
+        ],
+        "a": 0,
+        "e": "Shoulder dystocia is an obstetric emergency. Call for help, avoid fundal pressure and excessive traction; first-line manoeuvres include McRoberts with suprapubic pressure. Escalate through internal rotational manoeuvres/posterior arm delivery if needed.",
+        "b": "Turtle sign = shoulder dystocia; McRoberts + suprapubic pressure; never fundal pressure.",
+        "topic": "Shoulder dystocia",
+        "src": "MEDSHUBH original advanced clinical practice question; PYQ/PYT-concept oriented, not a verbatim or verified recalled PYQ.",
+        "optionExplanations": [
+          "Correct. Shoulder dystocia is an obstetric emergency. Call for help, avoid fundal pressure and excessive traction; first-line manoeuvres include McRoberts with suprapubic pressure. Escalate through internal rotational manoeuvres/posterior arm delivery if needed.",
+          "Incorrect. This option does not fit the clinical pattern or the immediate management priority.",
+          "Incorrect. This is not the best answer for the stated presentation and clinical context.",
+          "Incorrect. This is not the appropriate diagnosis or management in this scenario."
+        ],
+        "optionBuzzwords": [
+          "Correct: Turtle sign = shoulder dystocia; McRoberts + suprapubic pressure; never fundal pressure.",
+          "Distractor: does not match the key clinical clues.",
+          "Distractor: not the appropriate next step in this scenario.",
+          "Distractor: unrelated or unsafe in the given context."
+        ]
+      }
+    ],
+    "Amniotic fluid embolism": [
+      {
+        "q": "Immediately after delivery, a woman develops sudden dyspnoea, hypoxia, hypotension and then diffuse bleeding with laboratory evidence of DIC. Which diagnosis best explains this sequence?",
+        "o": [
+          "Amniotic fluid embolism",
+          "Pulmonary tuberculosis",
+          "Simple vasovagal syncope",
+          "Isolated uterine atony"
+        ],
+        "a": 0,
+        "e": "Amniotic fluid embolism is a rare catastrophic syndrome characterised by abrupt cardiorespiratory collapse followed by coagulopathy/DIC. Management is supportive critical care, haemodynamic/respiratory support and aggressive treatment of coagulopathy.",
+        "b": "AFE: sudden hypoxia + hypotension/cardiac arrest + DIC.",
+        "topic": "Amniotic fluid embolism",
+        "src": "MEDSHUBH original advanced clinical practice question; PYQ/PYT-concept oriented, not a verbatim or verified recalled PYQ.",
+        "optionExplanations": [
+          "Correct. Amniotic fluid embolism is a rare catastrophic syndrome characterised by abrupt cardiorespiratory collapse followed by coagulopathy/DIC. Management is supportive critical care, haemodynamic/respiratory support and aggressive treatment of coagulopathy.",
+          "Incorrect. This option does not fit the clinical pattern or the immediate management priority.",
+          "Incorrect. This is not the best answer for the stated presentation and clinical context.",
+          "Incorrect. This is not the appropriate diagnosis or management in this scenario."
+        ],
+        "optionBuzzwords": [
+          "Correct: AFE: sudden hypoxia + hypotension/cardiac arrest + DIC.",
+          "Distractor: does not match the key clinical clues.",
+          "Distractor: not the appropriate next step in this scenario.",
+          "Distractor: unrelated or unsafe in the given context."
+        ]
+      }
+    ],
+    "Gestational trophoblastic disease": [
+      {
+        "q": "A 24-year-old woman presents with vaginal bleeding at 12 weeks. Uterus is larger than dates, beta-hCG is markedly elevated and ultrasound shows diffuse echogenic material with multiple small cystic spaces and no fetus. What is the most likely diagnosis?",
+        "o": [
+          "Complete hydatidiform mole",
+          "Partial mole",
+          "Missed abortion",
+          "Placenta accreta"
+        ],
+        "a": 0,
+        "e": "Complete mole typically has very high hCG, uterus larger than dates and a diffuse vesicular/snowstorm appearance without fetal tissue. Confirm with evacuation histopathology and arrange serial hCG surveillance.",
+        "b": "Complete mole = very high hCG + snowstorm + no fetus; follow serial hCG.",
+        "topic": "Gestational trophoblastic disease",
+        "src": "MEDSHUBH original advanced clinical practice question; PYQ/PYT-concept oriented, not a verbatim or verified recalled PYQ.",
+        "optionExplanations": [
+          "Correct. Complete mole typically has very high hCG, uterus larger than dates and a diffuse vesicular/snowstorm appearance without fetal tissue. Confirm with evacuation histopathology and arrange serial hCG surveillance.",
+          "Incorrect. This option does not fit the clinical pattern or the immediate management priority.",
+          "Incorrect. This is not the best answer for the stated presentation and clinical context.",
+          "Incorrect. This is not the appropriate diagnosis or management in this scenario."
+        ],
+        "optionBuzzwords": [
+          "Correct: Complete mole = very high hCG + snowstorm + no fetus; follow serial hCG.",
+          "Distractor: does not match the key clinical clues.",
+          "Distractor: not the appropriate next step in this scenario.",
+          "Distractor: unrelated or unsafe in the given context."
+        ]
+      }
+    ],
+    "Anaemia in pregnancy": [
+      {
+        "q": "A 28-week pregnant woman has fatigue, pallor, Hb 8.2 g/dL, MCV 68 fL, low ferritin and increased TIBC. She is haemodynamically stable and has no active bleeding. What is the most likely diagnosis?",
+        "o": [
+          "Iron deficiency anaemia",
+          "Thalassaemia trait",
+          "Megaloblastic anaemia",
+          "Anaemia of chronic inflammation"
+        ],
+        "a": 0,
+        "e": "Microcytosis with low ferritin and raised TIBC is typical of iron deficiency. Treat with iron replacement and investigate the cause; route depends on severity, tolerance, gestation and response.",
+        "b": "IDA: low MCV + low ferritin + high TIBC.",
+        "topic": "Anaemia in pregnancy",
+        "src": "MEDSHUBH original advanced clinical practice question; PYQ/PYT-concept oriented, not a verbatim or verified recalled PYQ.",
+        "optionExplanations": [
+          "Correct. Microcytosis with low ferritin and raised TIBC is typical of iron deficiency. Treat with iron replacement and investigate the cause; route depends on severity, tolerance, gestation and response.",
+          "Incorrect. This option does not fit the clinical pattern or the immediate management priority.",
+          "Incorrect. This is not the best answer for the stated presentation and clinical context.",
+          "Incorrect. This is not the appropriate diagnosis or management in this scenario."
+        ],
+        "optionBuzzwords": [
+          "Correct: IDA: low MCV + low ferritin + high TIBC.",
+          "Distractor: does not match the key clinical clues.",
+          "Distractor: not the appropriate next step in this scenario.",
+          "Distractor: unrelated or unsafe in the given context."
+        ]
+      }
+    ],
+    "Postpartum contraception": [
+      {
+        "q": "A breastfeeding woman at 6 weeks postpartum wants highly effective reversible contraception. She has no puerperal sepsis and no contraindication to an intrauterine method. Which option is suitable?",
+        "o": [
+          "Levonorgestrel intrauterine system",
+          "Combined estrogen-progestin pill as the only acceptable choice",
+          "No contraception until menstruation returns",
+          "Emergency contraception every week"
+        ],
+        "a": 0,
+        "e": "An LNG-IUS is a highly effective long-acting reversible method and is compatible with breastfeeding when inserted at an appropriate postpartum interval. Counsel on bleeding changes and insertion eligibility.",
+        "b": "LARC: LNG-IUS compatible with breastfeeding; fertility can return before first menses.",
+        "topic": "Postpartum contraception",
+        "src": "MEDSHUBH original advanced clinical practice question; PYQ/PYT-concept oriented, not a verbatim or verified recalled PYQ.",
+        "optionExplanations": [
+          "Correct. An LNG-IUS is a highly effective long-acting reversible method and is compatible with breastfeeding when inserted at an appropriate postpartum interval. Counsel on bleeding changes and insertion eligibility.",
+          "Incorrect. This option does not fit the clinical pattern or the immediate management priority.",
+          "Incorrect. This is not the best answer for the stated presentation and clinical context.",
+          "Incorrect. This is not the appropriate diagnosis or management in this scenario."
+        ],
+        "optionBuzzwords": [
+          "Correct: LARC: LNG-IUS compatible with breastfeeding; fertility can return before first menses.",
+          "Distractor: does not match the key clinical clues.",
+          "Distractor: not the appropriate next step in this scenario.",
+          "Distractor: unrelated or unsafe in the given context."
+        ]
+      }
+    ]
+  }
+}
