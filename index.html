@@ -1304,4 +1304,88 @@ const oldNav=window.medNav;window.medNav=function(tab){if(tab==='study'){documen
 studyRenderAll();document.addEventListener('visibilitychange',()=>{if(!document.hidden)studyCheckReminders()});
 })();
 </script>
+<script>
+/* MEDSHUBH V61: safe topic metadata + single-active-main-screen controller */
+(function(){
+  'use strict';
+  const topicRules = [
+    [/preeclampsia|eclampsia|hellp|gestational hypertension|hypertension in pregnancy/i,'Hypertensive disorders','Preeclampsia / Eclampsia'],
+    [/gestational diabetes|diabetes in pregnancy|ogtt|glucose challenge/i,'Medical disorders in pregnancy','Diabetes mellitus'],
+    [/partograph|partogram|cervical dilatation|active phase of labour/i,'Labour','Partograph / Progress of labour'],
+    [/fetal surveillance|non.?stress test|biophysical profile|ctg|cardiotocograph/i,'Fetal surveillance','CTG / NST / BPP'],
+    [/placenta previa|placental abruption|abruptio placentae/i,'Antepartum haemorrhage','Placenta previa / Abruption'],
+    [/ectopic pregnancy/i,'Early pregnancy complications','Ectopic pregnancy'],
+    [/molar pregnancy|hydatidiform mole|gestational trophoblastic/i,'Gestational trophoblastic disease','Molar pregnancy'],
+    [/contracept|intrauterine device|copper.?t|ocp|oral contraceptive/i,'Family planning','Contraception'],
+    [/amenorrhea|amenorrhoea|pcos|polycystic ovarian/i,'Gynaecology','Amenorrhea / PCOS'],
+    [/fibroid|leiomyoma|adenomyosis|endometriosis/i,'Gynaecology','Benign uterine disorders'],
+    [/cervical cancer|carcinoma cervix|pap smear|hpv/i,'Gynaecological oncology','Cervical cancer / Screening'],
+    [/menopause|postmenopausal/i,'Gynaecology','Menopause'],
+    [/neonat|newborn|primitive reflex|atnr|stnr|parachute reflex|apgar/i,'Neonatology','Newborn examination / Reflexes'],
+    [/developmental milestone|milestone|gross motor|fine motor/i,'Growth & development','Developmental milestones'],
+    [/vaccin|immuni[sz]ation/i,'Preventive pediatrics','Immunization'],
+    [/acute coronary|myocardial infarction|angina|st elevation|ecg/i,'Cardiology','Ischemic heart disease / ECG'],
+    [/heart failure|cardiac failure/i,'Cardiology','Heart failure'],
+    [/asthma|copd|pneumonia|pleural/i,'Respiratory medicine','Airway / Lung disorders'],
+    [/diabetes mellitus|ketoacidosis|dka|hypoglyc/i,'Endocrinology','Diabetes / Acute complications'],
+    [/thyroid|hyperthyroid|hypothyroid/i,'Endocrinology','Thyroid disorders'],
+    [/stroke|seizure|epilep|meningitis|parkinson/i,'Neurology','CNS disorders'],
+    [/fracture|dislocation|osteomyelitis|bone tumor/i,'Orthopedics','Trauma / Bone disorders'],
+    [/burn|wound|hernia|appendicitis|cholecyst/i,'General surgery','Common surgical conditions'],
+    [/renal failure|acute kidney|nephrotic|nephritic|glomerulo/i,'Nephrology','Renal disorders'],
+    [/anemia|haemoglobin|hemoglobin|leukemia|lymphoma/i,'Hematology','Anemia / Hematologic disorders'],
+    [/acid.?base|abg|metabolic acidosis|respiratory acidosis/i,'Critical care','Acid-base disorders'],
+    [/pharmacokinetic|mechanism of action|drug of choice|antidote/i,'Pharmacology','Drug mechanisms / Antidotes'],
+    [/gram.?positive|gram.?negative|culture|organism|bacteria|virus|fungus/i,'Microbiology','Infectious agents'],
+    [/histolog|epithelium|biopsy|microscop/i,'Pathology','Histopathology'],
+    [/nerve|plexus|artery|vein|muscle|foramen|anatomical/i,'Anatomy','Regional / Clinical anatomy'],
+    [/vitamin|deficiency|nutrition/i,'Biochemistry','Vitamins / Metabolism']
+  ];
+  function classify(q, subject, kind){
+    if(!q || typeof q!=='object') return;
+    const stem=String(q.q||'');
+    let match=topicRules.find(r=>r[0].test(stem));
+    const topic=q.topic || (match?match[1]:(subject||'General'));
+    const subtopic=q.subtopic || (match?match[2]:'Unclassified — review needed');
+    if(!q.topic) q.topic=topic;
+    if(!q.subtopic) q.subtopic=subtopic;
+    if(!q.questionType) q.questionType=kind;
+    q.v61Classification={subject:subject||'General',topic,subtopic,type:kind};
+  }
+  function walk(obj, kind, prefix){
+    if(!obj) return 0; let n=0;
+    if(Array.isArray(obj)){
+      obj.forEach(q=>{ if(q&&typeof q==='object'&&q.q){classify(q,prefix,kind);n++;} else if(q&&typeof q==='object') n+=walk(q,kind,prefix); });
+    } else if(typeof obj==='object'){
+      Object.keys(obj).forEach(k=>{const v=obj[k]; if(Array.isArray(v)) n+=walk(v,kind,k); else if(v&&typeof v==='object') n+=walk(v,kind,k);});
+    }
+    return n;
+  }
+  const audit={};
+  try { if(typeof bank!=='undefined') audit.pytOriginal=walk(bank,'PYT-based original'); } catch(e){}
+  try { if(typeof iniBank!=='undefined') audit.iniCetOriginal=walk(iniBank,'INI-CET-style original'); } catch(e){}
+  try { if(typeof clinicalBank!=='undefined') audit.clinicalOriginal=walk(clinicalBank,'Original clinical'); } catch(e){}
+  try { if(typeof imageBank!=='undefined') audit.imageOriginal=walk(imageBank,'Original image-based'); } catch(e){}
+  try { if(typeof pyqBank!=='undefined') audit.pyqRecall=walk(pyqBank,'PYQ recall'); } catch(e){}
+  try { if(typeof obgTopicBank!=='undefined') audit.obgExpectedPyt=walk(obgTopicBank,'Expected PYT original'); } catch(e){}
+  try { if(typeof obgClinicalExpansion!=='undefined') audit.obgClinicalExpansion=walk(obgClinicalExpansion,'Original OBG clinical'); } catch(e){}
+  try { if(typeof obgImageExpansion!=='undefined') audit.obgImageExpansion=walk(obgImageExpansion,'Original OBG image'); } catch(e){}
+  window.MEDSHUBH_V61_AUDIT={counts:audit,total:Object.values(audit).reduce((a,b)=>a+b,0),generatedAt:'2026-12-19'};
+  // Preserve the existing screen-specific functions; centralize only main-tab transitions.
+  const prior=window.medNav;
+  const mainIds=['examPicker','studyHub','pearlsLibrary','pearlsArea','practice','videosHome','medicalStation','studyCommandCentre','dashboard','wrongNotebook','pyqArchive','pytArea','simSetup','simExam','simResult','flashcardArea','specialArea','chapterArea','obgTopicArea','obgClinicalArea','obgImageArea','obgPearlArea','obgCockpit','obgSubjectHome','obgBuzzwordCards','obgImageFlashcardPanel','obgClinicalFlashcardPanel','obgAdvancedArea'];
+  window.medNav=function(tab){
+    mainIds.forEach(id=>{const el=document.getElementById(id);if(el)el.classList.add('hide');});
+    document.body.classList.remove('exam-focus');
+    if(typeof prior==='function') prior(tab);
+    document.querySelectorAll('#bottomNav button').forEach(b=>b.classList.toggle('active',b.dataset.tab===tab));
+    // Re-hide inactive content after legacy handlers have run; keep only the selected tab's root visible.
+    const allowed={home:['examPicker','studyHub'],qbank:['studyHub','pyqArchive','pytArea'],test:['studyHub','simSetup','simExam','simResult'],study:['studyCommandCentre'],videos:['videosHome'],medical:['medicalStation']};
+    const keep=new Set(allowed[tab]||[]);
+    mainIds.forEach(id=>{const el=document.getElementById(id);if(el&&!keep.has(id))el.classList.add('hide');});
+    window.scrollTo({top:0,behavior:'smooth'});
+  };
+})();
+
+</script>
 </body></html>
