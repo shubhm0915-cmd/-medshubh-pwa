@@ -281,11 +281,12 @@ body{padding-bottom:88px}
  </div>
  <div class="card"><h3>Reminder settings</h3><p class="small muted">Dashboard reminders are always available. Browser notifications can alert you when MEDSHUBH is open and checks for due tasks. Background alerts while the app is fully closed need a push service.</p><div class="row"><label class="small"><input id="scReminderDashboard" type="checkbox" checked onchange="studySaveSettings()"> Dashboard reminders</label><label class="small"><input id="scReminderBrowser" type="checkbox" checked onchange="studySaveSettings()"> Browser notifications</label></div><div id="scReminderStatus" class="small muted">Notification permission not requested.</div></div>
 </section></main>
-<nav id="bottomNav" aria-label="Main navigation" style="grid-template-columns:repeat(6,1fr)">
+<nav id="bottomNav" aria-label="Main navigation" style="grid-template-columns:repeat(7,1fr)">
 <button class="active" data-tab="home" onclick="medNav('home')"><span class="nav-icon">⌂</span><span class="nav-label">Home</span></button>
 <button data-tab="qbank" onclick="medNav('qbank')"><span class="nav-icon">▤</span><span class="nav-label">Q Bank</span></button>
 <button data-tab="test" onclick="medNav('test')"><span class="nav-icon">▣</span><span class="nav-label">Test</span></button>
 <button data-tab="study" onclick="medNav('study')"><span class="nav-icon">◷</span><span class="nav-label">Study Plan</span></button>
+<button data-tab="pearls" onclick="medNav('pearls')"><span class="nav-icon">✦</span><span class="nav-label">Pearls</span></button>
 <button data-tab="videos" onclick="medNav('videos')"><span class="nav-icon">▷</span><span class="nav-label">Videos</span></button>
 <button data-tab="medical" onclick="medNav('medical')"><span class="nav-icon">⌕</span><span class="nav-label">Medical Search</span></button>
 </nav>
@@ -674,13 +675,14 @@ function saveIncorrectQuestion(q,sub,type,userAnswer,examName){
 // V56: app-style bottom navigation. Existing learning tools and question banks remain intact.
 function medNav(tab){
   document.querySelectorAll('#bottomNav button').forEach(b=>b.classList.toggle('active',b.dataset.tab===tab));
-  const ids=['examPicker','studyHub','pearlsLibrary','pearlsArea','practice','videosHome','medicalStation'];
+  const ids=['examPicker','studyHub','pearlsLibrary','pearlsArea','practice','videosHome','medicalStation','v64MasterPanel'];
   ids.forEach(id=>{const el=document.getElementById(id);if(el)el.classList.add('hide');});
   ['simSetup','simExam','simResult'].forEach(id=>{const el=document.getElementById(id);if(el)el.classList.add('hide');});
   document.body.classList.remove('exam-focus');
   if(tab==='home'){document.getElementById('examPicker').classList.remove('hide');if(exam)document.getElementById('studyHub').classList.remove('hide');}
   if(tab==='qbank'){if(!exam){document.getElementById('examPicker').classList.remove('hide');}else{document.getElementById('studyHub').classList.remove('hide');showMode('PYT');}}
   if(tab==='test'){if(!exam){document.getElementById('examPicker').classList.remove('hide');}else{document.getElementById('studyHub').classList.remove('hide');openSimulator();}}
+  if(tab==='pearls'){if(window.openV65Pearls)window.openV65Pearls();}
   if(tab==='videos'){document.getElementById('videosHome').classList.remove('hide');}
   if(tab==='medical'){document.getElementById('medicalStation').classList.remove('hide');}
   window.scrollTo({top:0,behavior:'smooth'});
@@ -700,13 +702,14 @@ function renderWrongNotebook(){
 // V56: app-style bottom navigation. Existing learning tools and question banks remain intact.
 function medNav(tab){
   document.querySelectorAll('#bottomNav button').forEach(b=>b.classList.toggle('active',b.dataset.tab===tab));
-  const ids=['examPicker','studyHub','pearlsLibrary','pearlsArea','practice','videosHome','medicalStation'];
+  const ids=['examPicker','studyHub','pearlsLibrary','pearlsArea','practice','videosHome','medicalStation','v64MasterPanel'];
   ids.forEach(id=>{const el=document.getElementById(id);if(el)el.classList.add('hide');});
   ['simSetup','simExam','simResult'].forEach(id=>{const el=document.getElementById(id);if(el)el.classList.add('hide');});
   document.body.classList.remove('exam-focus');
   if(tab==='home'){document.getElementById('examPicker').classList.remove('hide');if(exam)document.getElementById('studyHub').classList.remove('hide');}
   if(tab==='qbank'){if(!exam){document.getElementById('examPicker').classList.remove('hide');}else{document.getElementById('studyHub').classList.remove('hide');showMode('PYT');}}
   if(tab==='test'){if(!exam){document.getElementById('examPicker').classList.remove('hide');}else{document.getElementById('studyHub').classList.remove('hide');openSimulator();}}
+  if(tab==='pearls'){if(window.openV65Pearls)window.openV65Pearls();}
   if(tab==='videos'){document.getElementById('videosHome').classList.remove('hide');}
   if(tab==='medical'){document.getElementById('medicalStation').classList.remove('hide');}
   window.scrollTo({top:0,behavior:'smooth'});
@@ -1165,13 +1168,14 @@ function rateFlashcard(level){let c=flashDeck[flashIndex];if(!c)return;let mins=
 // V56: app-style bottom navigation. Existing learning tools and question banks remain intact.
 function medNav(tab){
   document.querySelectorAll('#bottomNav button').forEach(b=>b.classList.toggle('active',b.dataset.tab===tab));
-  const ids=['examPicker','studyHub','pearlsLibrary','pearlsArea','practice','videosHome','medicalStation'];
+  const ids=['examPicker','studyHub','pearlsLibrary','pearlsArea','practice','videosHome','medicalStation','v64MasterPanel'];
   ids.forEach(id=>{const el=document.getElementById(id);if(el)el.classList.add('hide');});
   ['simSetup','simExam','simResult'].forEach(id=>{const el=document.getElementById(id);if(el)el.classList.add('hide');});
   document.body.classList.remove('exam-focus');
   if(tab==='home'){document.getElementById('examPicker').classList.remove('hide');if(exam)document.getElementById('studyHub').classList.remove('hide');}
   if(tab==='qbank'){if(!exam){document.getElementById('examPicker').classList.remove('hide');}else{document.getElementById('studyHub').classList.remove('hide');showMode('PYT');}}
   if(tab==='test'){if(!exam){document.getElementById('examPicker').classList.remove('hide');}else{document.getElementById('studyHub').classList.remove('hide');openSimulator();}}
+  if(tab==='pearls'){if(window.openV65Pearls)window.openV65Pearls();}
   if(tab==='videos'){document.getElementById('videosHome').classList.remove('hide');}
   if(tab==='medical'){document.getElementById('medicalStation').classList.remove('hide');}
   window.scrollTo({top:0,behavior:'smooth'});
