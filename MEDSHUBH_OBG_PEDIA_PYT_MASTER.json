@@ -1,279 +1,569 @@
 {
-  "version": "V64",
-  "title": "MEDSHUBH OBG + Pediatrics PYT Master Pack",
-  "source_basis": "FMGE Boosters Previous Year High Yield Topics, June 2026 edition. Topic coverage follows its subject-wise lists. Questions are original PYT-style practice, not official or verified recalled PYQs.",
+  "version": "V66",
+  "title": "MEDSHUBH OBG + Pediatrics — Dedicated Pearls and PYT Practice",
+  "source_basis": "Topic priorities mapped to the supplied FMGE Boosters June 2026 ranked topic list. All newly authored questions are original PYT-based practice, not verbatim recalled PYQs.",
   "subjects": {
     "OBG": {
       "pearls": [
         {
           "topic": "Contraception",
           "pearl": "Combined OCPs suppress ovulation; avoid in active/past VTE, migraine with aura, severe hypertension and smokers aged ≥35.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Contraception",
           "pearl": "Emergency contraception: levonorgestrel works best early; ulipristal is effective up to 120 h; copper IUD is the most effective option within 5 days.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Contraception",
           "pearl": "Tubectomy: Pomeroy is a common postpartum technique; vasectomy is not immediately effective—confirm semen clearance.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Uterine development",
           "pearl": "Müllerian ducts form tubes, uterus, cervix and upper vagina; the lower vagina develops from sinovaginal bulbs.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "IMPORTANT",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Uterine development",
           "pearl": "Failure of Müllerian fusion → didelphys/bicornuate patterns; failure of septal resorption → septate uterus.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "IMPORTANT",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Uterine development",
           "pearl": "Septate uterus is associated with miscarriage; hysteroscopic septal resection may be considered in selected patients.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "IMPORTANT",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Hypertensive disorders",
           "pearl": "Gestational HTN: new BP ≥140/90 after 20 weeks without proteinuria or severe features.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Hypertensive disorders",
           "pearl": "Preeclampsia: hypertension after 20 weeks plus proteinuria OR maternal end-organ/uteroplacental dysfunction.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Hypertensive disorders",
           "pearl": "Eclampsia = seizure; magnesium sulphate prevents/treats seizures. Severe BP requires urgent antihypertensive treatment; delivery is definitive.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "GDM",
           "pearl": "Screening strategy and thresholds vary by guideline; know the exam-specified DIPSI/75-g OGTT protocol.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "GDM",
           "pearl": "Maternal risks: preeclampsia, operative delivery; fetal/neonatal: macrosomia, shoulder dystocia, neonatal hypoglycaemia.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "GDM",
           "pearl": "After delivery, reassess glucose at 4–12 weeks with 75-g OGTT; lifelong diabetes screening is needed.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Cycle and cervix",
           "pearl": "LH surge triggers ovulation; progesterone dominates the luteal phase and raises basal body temperature.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Cycle and cervix",
           "pearl": "Transformation zone is the key site for cervical intraepithelial neoplasia; sample it adequately in screening.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Cycle and cervix",
           "pearl": "Mittelschmerz = mid-cycle ovulatory pain; secretory endometrium indicates progesterone effect.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Amenorrhoea and PCOS",
           "pearl": "Primary amenorrhoea: no menarche by 15 years with normal secondary sexual development, or by 13 without it (common exam definition).",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Amenorrhoea and PCOS",
           "pearl": "First exclude pregnancy in secondary amenorrhoea; then assess TSH, prolactin, FSH and targeted androgen evaluation.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Amenorrhoea and PCOS",
           "pearl": "PCOS diagnosis uses Rotterdam: 2 of 3—oligo/anovulation, hyperandrogenism, polycystic ovarian morphology—after exclusion of mimics.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Gynaecological oncology",
           "pearl": "Cervical cancer: persistent high-risk HPV, especially 16/18; screening and vaccination reduce risk.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Gynaecological oncology",
           "pearl": "Endometrial cancer classically presents with postmenopausal bleeding; endometrial sampling is a key diagnostic step.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Gynaecological oncology",
           "pearl": "Ovarian epithelial cancer often presents late; CA-125 is not a population screening test.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Genital infections",
           "pearl": "BV: thin grey discharge, fishy odour, clue cells, pH >4.5; treat symptomatic cases with metronidazole.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Genital infections",
           "pearl": "Candida: intense itch, curdy discharge, normal vaginal pH; pseudohyphae on KOH.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Genital infections",
           "pearl": "Trichomonas: frothy discharge, strawberry cervix, motile organisms; treat patient and sexual partners.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "AUB and uterine pathology",
           "pearl": "PALM-COEIN classifies AUB: structural PALM and non-structural COEIN causes.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "IMPORTANT",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "AUB and uterine pathology",
           "pearl": "Fibroid = benign smooth-muscle tumour; adenomyosis = endometrial glands/stroma within myometrium.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "IMPORTANT",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "AUB and uterine pathology",
           "pearl": "Endometriosis: ectopic endometrial-like tissue, dysmenorrhoea, dyspareunia and infertility; endometrioma may show ground-glass echoes.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "IMPORTANT",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Prolapse",
           "pearl": "Uterine support: level I uterosacral-cardinal complex; pelvic floor and levator ani provide dynamic support.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "IMPORTANT",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Prolapse",
           "pearl": "Anterior compartment prolapse = cystocele; posterior = rectocele; apical = uterine/vault prolapse.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "IMPORTANT",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Prolapse",
           "pearl": "Treatment depends on symptoms, age, fertility wishes and fitness: pelvic-floor training/pessary or surgery.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "IMPORTANT",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Fetal surveillance",
           "pearl": "NST: reactive generally means ≥2 qualifying accelerations in 20 min (gestational-age criteria apply).",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Fetal surveillance",
           "pearl": "BPP combines NST, fetal breathing, movement, tone and amniotic fluid; score interpretation must use gestational context.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Fetal surveillance",
           "pearl": "Umbilical artery Doppler is important in fetal growth restriction; absent/reversed end-diastolic flow is concerning.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Abortion",
           "pearl": "For exam definitions, spontaneous abortion is pregnancy loss before the locally specified viability threshold; always note the question’s convention.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Abortion",
           "pearl": "Threatened: bleeding, closed os, viable pregnancy; inevitable: open os; incomplete: retained products; missed: nonviable pregnancy retained.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Abortion",
           "pearl": "Ectopic pregnancy must be excluded in early pregnancy bleeding/pain; assess haemodynamic stability first.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Prenatal screening",
           "pearl": "NT is measured at 11–13+6 weeks; combined first-trimester screening uses NT plus serum markers.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Prenatal screening",
           "pearl": "NIPT is a screening test, not diagnostic; a high-risk result needs counselling and confirmatory CVS/amniocentesis.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Prenatal screening",
           "pearl": "CVS is usually performed earlier than amniocentesis; know timing, indication and procedure-related risks.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "APH",
           "pearl": "Placenta previa: classically painless bleeding; abruptio placentae: painful bleeding, tender/tense uterus; bleeding may be concealed.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "APH",
           "pearl": "Do not perform digital vaginal examination until placenta previa is excluded by imaging.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "APH",
           "pearl": "Maternal resuscitation and fetal assessment come first; delivery timing/route depend on stability, gestation and fetal status.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "PPH and labour",
           "pearl": "4 Ts of PPH: Tone, Trauma, Tissue, Thrombin; uterine atony is the commonest cause.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "PPH and labour",
           "pearl": "Active management of third stage reduces PPH risk; uterotonics are central, with contraindications considered.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "PPH and labour",
           "pearl": "Labour stages: first cervical dilatation, second birth, third placental delivery; interpret partograph with current local guidance.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Rh and ectopic",
           "pearl": "Anti-D prevents sensitisation in eligible Rh-negative, unsensitised patients; dose/timing follow gestation and local protocol.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Rh and ectopic",
           "pearl": "Ectopic: commonest site is ampulla; unstable/ruptured cases need urgent resuscitation and surgery.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Rh and ectopic",
           "pearl": "Methotrexate is for carefully selected stable patients with reliable follow-up; serial β-hCG is essential.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Preterm/PROM",
           "pearl": "PROM = rupture before labour; PPROM occurs before 37 weeks. Assess infection, labour, fetal status and gestational age.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Preterm/PROM",
           "pearl": "Antenatal corticosteroids improve neonatal outcomes when preterm birth is likely within the recommended window.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Preterm/PROM",
           "pearl": "Tocolysis is not a treatment for infection or maternal/fetal compromise; avoid delaying indicated delivery.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Puerperium and newborn",
           "pearl": "Lochia progresses rubra → serosa → alba; fever, uterine tenderness or foul lochia suggests infection.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "IMPORTANT",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Puerperium and newborn",
           "pearl": "Colostrum is rich in protein and immunoglobulins; early exclusive breastfeeding is recommended.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "IMPORTANT",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Puerperium and newborn",
           "pearl": "Postpartum contraception should account for lactation, VTE risk and patient preference.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "IMPORTANT",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
+        },
+        {
+          "topic": "Contraception",
+          "pearl": "Copper IUD emergency contraception: most effective option when inserted within 5 days; also provides ongoing contraception.",
+          "tag": "PYT-linked concept pearl",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
+        },
+        {
+          "topic": "Contraception",
+          "pearl": "Combined hormonal contraception is contraindicated in migraine with aura and active/past VTE; remember the estrogen-related thrombotic risk.",
+          "tag": "PYT-linked concept pearl",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
+        },
+        {
+          "topic": "Hypertensive disorders",
+          "pearl": "Preeclampsia = new hypertension after 20 weeks with proteinuria OR maternal end-organ dysfunction; proteinuria is not mandatory when organ dysfunction is present.",
+          "tag": "PYT-linked concept pearl",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
+        },
+        {
+          "topic": "Hypertensive disorders",
+          "pearl": "Severe features include severe-range BP, thrombocytopenia, renal/liver dysfunction, pulmonary oedema or persistent neurological symptoms.",
+          "tag": "PYT-linked concept pearl",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
+        },
+        {
+          "topic": "GDM",
+          "pearl": "GDM screening is generally performed at 24–28 weeks; earlier testing is considered when risk is high or overt diabetes is suspected.",
+          "tag": "PYT-linked concept pearl",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
+        },
+        {
+          "topic": "Cycle and cervix",
+          "pearl": "LH surge triggers ovulation; progesterone from corpus luteum converts proliferative endometrium into secretory endometrium.",
+          "tag": "PYT-linked concept pearl",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
+        },
+        {
+          "topic": "Amenorrhoea and PCOS",
+          "pearl": "Primary amenorrhoea: no menses by 15 years with normal secondary sexual characteristics, or by 13 years without them; assess context and guideline definitions.",
+          "tag": "PYT-linked concept pearl",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
+        },
+        {
+          "topic": "Amenorrhoea and PCOS",
+          "pearl": "PCOS diagnosis uses 2 of 3 Rotterdam features after excluding mimics: oligo/anovulation, hyperandrogenism, polycystic ovarian morphology.",
+          "tag": "PYT-linked concept pearl",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
+        },
+        {
+          "topic": "Gynaecological oncology",
+          "pearl": "Transformation zone is the key site for cervical intraepithelial neoplasia; adequate sampling must include the squamocolumnar junction when possible.",
+          "tag": "PYT-linked concept pearl",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
+        },
+        {
+          "topic": "Gynaecological oncology",
+          "pearl": "Cervical cancer screening is not the same as diagnostic evaluation: a symptomatic cervix needs examination/biopsy even if a screening test was previously normal.",
+          "tag": "PYT-linked concept pearl",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
+        },
+        {
+          "topic": "Genital infections",
+          "pearl": "Bacterial vaginosis: thin homogeneous discharge, fishy odour, clue cells, vaginal pH >4.5; usually lacks marked vulvovaginal inflammation.",
+          "tag": "PYT-linked concept pearl",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
+        },
+        {
+          "topic": "Genital infections",
+          "pearl": "Candida: intense itch, thick curdy discharge, normal vaginal pH; budding yeast/pseudohyphae on microscopy.",
+          "tag": "PYT-linked concept pearl",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
+        },
+        {
+          "topic": "Genital infections",
+          "pearl": "Trichomoniasis: motile trichomonads, frothy discharge and strawberry cervix; treat patient and sexual partner(s).",
+          "tag": "PYT-linked concept pearl",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
+        },
+        {
+          "topic": "AUB and uterine pathology",
+          "pearl": "Adenomyosis classically causes a uniformly enlarged, tender/boggy uterus; fibroid causes an irregularly enlarged uterus.",
+          "tag": "PYT-linked concept pearl",
+          "priority": "IMPORTANT",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
+        },
+        {
+          "topic": "Prolapse",
+          "pearl": "Uterine support: cardinal (transverse cervical) and uterosacral ligaments support the cervix/upper vagina; levator ani provides dynamic pelvic floor support.",
+          "tag": "PYT-linked concept pearl",
+          "priority": "IMPORTANT",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
+        },
+        {
+          "topic": "Fetal surveillance",
+          "pearl": "A reactive NST at ≥32 weeks usually requires 2 accelerations of ≥15 bpm lasting ≥15 seconds in 20 minutes; before 32 weeks use 10 × 10 criteria.",
+          "tag": "PYT-linked concept pearl",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
+        },
+        {
+          "topic": "Abortion",
+          "pearl": "Incomplete abortion = retained products with ongoing bleeding; missed abortion = nonviable pregnancy retained in uterus with closed cervix.",
+          "tag": "PYT-linked concept pearl",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
+        },
+        {
+          "topic": "Prenatal screening",
+          "pearl": "NIPT is a screening test for common aneuploidies, not a diagnostic test; a positive result requires confirmatory diagnostic testing.",
+          "tag": "PYT-linked concept pearl",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
+        },
+        {
+          "topic": "APH",
+          "pearl": "Placenta praevia classically causes painless bright-red bleeding; avoid digital vaginal examination until praevia is excluded.",
+          "tag": "PYT-linked concept pearl",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
+        },
+        {
+          "topic": "APH",
+          "pearl": "Abruptio placentae is commonly painful with uterine tenderness/hypertonus; concealed haemorrhage can make visible blood loss underestimate severity.",
+          "tag": "PYT-linked concept pearl",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
+        },
+        {
+          "topic": "PPH and labour",
+          "pearl": "PPH causes: 4 Ts — Tone, Trauma, Tissue, Thrombin. Start resuscitation and uterine massage while rapidly identifying the cause.",
+          "tag": "PYT-linked concept pearl",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
+        },
+        {
+          "topic": "PPH and labour",
+          "pearl": "Active management of third stage includes prophylactic uterotonic; oxytocin is the preferred first-line uterotonic in most settings.",
+          "tag": "PYT-linked concept pearl",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
+        },
+        {
+          "topic": "Rh and ectopic",
+          "pearl": "Anti-D immunoglobulin prevents maternal sensitisation; it does not reverse established alloimmunisation.",
+          "tag": "PYT-linked concept pearl",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
+        },
+        {
+          "topic": "Rh and ectopic",
+          "pearl": "Ectopic pregnancy: assess haemodynamic stability first; unstable patient with suspected rupture needs urgent operative management, not serial outpatient testing.",
+          "tag": "PYT-linked concept pearl",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
+        },
+        {
+          "topic": "Preterm/PROM",
+          "pearl": "Antenatal corticosteroids improve neonatal respiratory outcomes when preterm birth is likely within the recommended gestational window; do not delay indicated delivery.",
+          "tag": "PYT-linked concept pearl",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
+        },
+        {
+          "topic": "Preterm/PROM",
+          "pearl": "PPROM means rupture of membranes before labour and before 37 weeks; assess infection, fetal status and gestational age before choosing expectant management or delivery.",
+          "tag": "PYT-linked concept pearl",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         }
       ],
       "questions": [
@@ -282,7 +572,7 @@
           "o": [
             "NIH: any one feature",
             "Rotterdam: 2 of 3 criteria",
-            "必 all 3 Rotterdam criteria",
+            " all 3 Rotterdam criteria",
             "Only ultrasound morphology"
           ],
           "a": 1,
@@ -292,12 +582,13 @@
           "difficulty": "Moderate–Hard",
           "optionExplanations": [
             "Correct: Rotterdam requires 2 of 3: oligo/anovulation, clinical/biochemical hyperandrogenism, polycystic ovarian morphology.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern."
+            "Rotterdam requires 2 of 3: oligo/anovulation, clinical/biochemical hyperandrogenism, polycystic ovarian morphology.",
+            "Not the best answer in this vignette: 必 all 3 Rotterdam criteria does not match the key clue and decision point. The stem supports Rotterdam: 2 of 3 criteria.",
+            "Not the best answer in this vignette: Only ultrasound morphology does not match the key clue and decision point. The stem supports Rotterdam: 2 of 3 criteria."
           ],
           "basis": "Original PYT-style question based on recurring topic in FMGE Boosters June 2026 topic map; not a verbatim or verified recalled PYQ.",
-          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026."
+          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026.",
+          "priority": "HIGH-YIELD"
         },
         {
           "q": "A 24-year-old has secondary amenorrhoea for 4 months. What is the first investigation?",
@@ -314,12 +605,13 @@
           "difficulty": "Moderate–Hard",
           "optionExplanations": [
             "Correct: Always exclude pregnancy first in reproductive-age amenorrhoea.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern."
+            "Always exclude pregnancy first in reproductive-age amenorrhoea.",
+            "Not the best answer in this vignette: MRI pituitary does not match the key clue and decision point. The stem supports Pregnancy test.",
+            "Not the best answer in this vignette: Endometrial biopsy does not match the key clue and decision point. The stem supports Pregnancy test."
           ],
           "basis": "Original PYT-style question based on recurring topic in FMGE Boosters June 2026 topic map; not a verbatim or verified recalled PYQ.",
-          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026."
+          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026.",
+          "priority": "HIGH-YIELD"
         },
         {
           "q": "A woman has thin grey discharge, fishy odour, vaginal pH 5.2 and clue cells. Diagnosis?",
@@ -336,12 +628,13 @@
           "difficulty": "Moderate–Hard",
           "optionExplanations": [
             "Correct: Amsel features support BV: discharge, pH >4.5, clue cells and positive whiff test.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern."
+            "Amsel features support BV: discharge, pH >4.5, clue cells and positive whiff test.",
+            "Not the best answer in this vignette: Trichomoniasis does not match the key clue and decision point. The stem supports Bacterial vaginosis.",
+            "Not the best answer in this vignette: Gonorrhoea does not match the key clue and decision point. The stem supports Bacterial vaginosis."
           ],
           "basis": "Original PYT-style question based on recurring topic in FMGE Boosters June 2026 topic map; not a verbatim or verified recalled PYQ.",
-          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026."
+          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026.",
+          "priority": "IMPORTANT"
         },
         {
           "q": "A 36-year-old has postcoital bleeding and an irregular friable cervical lesion. Best next step to establish diagnosis?",
@@ -358,12 +651,13 @@
           "difficulty": "Moderate–Hard",
           "optionExplanations": [
             "Correct: A suspicious visible cervical lesion needs tissue diagnosis; cytology is screening, not a substitute for biopsy.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern."
+            "A suspicious visible cervical lesion needs tissue diagnosis; cytology is screening, not a substitute for biopsy.",
+            "Not the best answer in this vignette: CA-125 does not match the key clue and decision point. The stem supports Colposcopy-directed biopsy.",
+            "Not the best answer in this vignette: Endometrial ablation does not match the key clue and decision point. The stem supports Colposcopy-directed biopsy."
           ],
           "basis": "Original PYT-style question based on recurring topic in FMGE Boosters June 2026 topic map; not a verbatim or verified recalled PYQ.",
-          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026."
+          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026.",
+          "priority": "IMPORTANT"
         },
         {
           "q": "A woman with postmenopausal bleeding has a thickened endometrium on TVUS. Key diagnostic test?",
@@ -380,12 +674,13 @@
           "difficulty": "Moderate–Hard",
           "optionExplanations": [
             "Correct: Endometrial sampling establishes histology in suspected endometrial pathology.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern."
+            "Endometrial sampling establishes histology in suspected endometrial pathology.",
+            "Not the best answer in this vignette: Serum progesterone does not match the key clue and decision point. The stem supports Endometrial sampling.",
+            "Not the best answer in this vignette: Hysterosalpingography does not match the key clue and decision point. The stem supports Endometrial sampling."
           ],
           "basis": "Original PYT-style question based on recurring topic in FMGE Boosters June 2026 topic map; not a verbatim or verified recalled PYQ.",
-          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026."
+          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026.",
+          "priority": "IMPORTANT"
         },
         {
           "q": "A 32-week pregnant patient has BP 166/112 mmHg and severe headache. What is the immediate priority?",
@@ -402,12 +697,13 @@
           "difficulty": "Moderate–Hard",
           "optionExplanations": [
             "Correct: Severe-range BP is an emergency; treat promptly, assess end-organ/fetal status and plan delivery according to condition.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern."
+            "Severe-range BP is an emergency; treat promptly, assess end-organ/fetal status and plan delivery according to condition.",
+            "Not the best answer in this vignette: Discharge after oral fluids does not match the key clue and decision point. The stem supports Urgent BP control and maternal stabilisation.",
+            "Not the best answer in this vignette: Perform digital vaginal examination does not match the key clue and decision point. The stem supports Urgent BP control and maternal stabilisation."
           ],
           "basis": "Original PYT-style question based on recurring topic in FMGE Boosters June 2026 topic map; not a verbatim or verified recalled PYQ.",
-          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026."
+          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026.",
+          "priority": "IMPORTANT"
         },
         {
           "q": "A woman with eclampsia has a recurrent seizure after the initial magnesium loading dose; reflexes and respiration are normal. Next step?",
@@ -424,12 +720,13 @@
           "difficulty": "Moderate–Hard",
           "optionExplanations": [
             "Correct: Recurrent eclamptic seizure is treated with an additional magnesium dose per protocol while reassessing airway and toxicity.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern."
+            "Recurrent eclamptic seizure is treated with an additional magnesium dose per protocol while reassessing airway and toxicity.",
+            "Not the best answer in this vignette: Start oxytocin during seizure does not match the key clue and decision point. The stem supports Give additional magnesium as recommended for recurrent seizure.",
+            "Not the best answer in this vignette: Give oral nifedipine only does not match the key clue and decision point. The stem supports Give additional magnesium as recommended for recurrent seizure."
           ],
           "basis": "Original PYT-style question based on recurring topic in FMGE Boosters June 2026 topic map; not a verbatim or verified recalled PYQ.",
-          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026."
+          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026.",
+          "priority": "HIGH-YIELD"
         },
         {
           "q": "A GDM patient has persistent elevated glucose despite diet and activity measures. Preferred pharmacological therapy in many standard protocols?",
@@ -445,13 +742,14 @@
           "topic": "GDM",
           "difficulty": "Moderate–Hard",
           "optionExplanations": [
-            "Correct: Insulin is the established pharmacological option when lifestyle measures fail; local protocols may discuss metformin.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern."
+            "Insulin is the established pharmacological option when lifestyle measures fail; local protocols may discuss metformin.",
+            "Not the best answer in this vignette: ACE inhibitor does not match the key clue and decision point. The stem supports Insulin.",
+            "Not the best answer in this vignette: Statin does not match the key clue and decision point. The stem supports Insulin.",
+            "Not the best answer in this vignette: Warfarin does not match the key clue and decision point. The stem supports Insulin."
           ],
           "basis": "Original PYT-style question based on recurring topic in FMGE Boosters June 2026 topic map; not a verbatim or verified recalled PYQ.",
-          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026."
+          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026.",
+          "priority": "IMPORTANT"
         },
         {
           "q": "A pregnant woman has painless bright-red bleeding at 32 weeks. Which examination should be avoided until previa is excluded?",
@@ -468,12 +766,13 @@
           "difficulty": "Moderate–Hard",
           "optionExplanations": [
             "Correct: Digital vaginal examination can precipitate severe haemorrhage in placenta previa.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern."
+            "Digital vaginal examination can precipitate severe haemorrhage in placenta previa.",
+            "Not the best answer in this vignette: Ultrasound does not match the key clue and decision point. The stem supports Digital vaginal examination.",
+            "Not the best answer in this vignette: Maternal vitals does not match the key clue and decision point. The stem supports Digital vaginal examination."
           ],
           "basis": "Original PYT-style question based on recurring topic in FMGE Boosters June 2026 topic map; not a verbatim or verified recalled PYQ.",
-          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026."
+          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026.",
+          "priority": "IMPORTANT"
         },
         {
           "q": "After delivery, a patient has heavy bleeding and a boggy uterus. First-line immediate action alongside resuscitation?",
@@ -489,13 +788,14 @@
           "topic": "PPH",
           "difficulty": "Moderate–Hard",
           "optionExplanations": [
-            "Correct: Atony is the commonest PPH cause; uterine massage and uterotonics are key while resuscitating and evaluating 4Ts.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern."
+            "Atony is the commonest PPH cause; uterine massage and uterotonics are key while resuscitating and evaluating 4Ts.",
+            "Not the best answer in this vignette: Wait for coagulation profile does not match the key clue and decision point. The stem supports Uterine massage and uterotonic.",
+            "Not the best answer in this vignette: Hysterectomy immediately in all cases does not match the key clue and decision point. The stem supports Uterine massage and uterotonic.",
+            "Not the best answer in this vignette: Give tocolytic does not match the key clue and decision point. The stem supports Uterine massage and uterotonic."
           ],
           "basis": "Original PYT-style question based on recurring topic in FMGE Boosters June 2026 topic map; not a verbatim or verified recalled PYQ.",
-          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026."
+          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026.",
+          "priority": "HIGH-YIELD"
         },
         {
           "q": "A stable woman has a small unruptured ectopic pregnancy, low β-hCG and reliable follow-up. Which treatment may be suitable after eligibility assessment?",
@@ -511,13 +811,14 @@
           "topic": "Ectopic pregnancy",
           "difficulty": "Moderate–Hard",
           "optionExplanations": [
-            "Correct: Methotrexate is used in selected stable patients with no contraindications and reliable serial β-hCG follow-up.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern."
+            "Methotrexate is used in selected stable patients with no contraindications and reliable serial β-hCG follow-up.",
+            "Not the best answer in this vignette: Oxytocin does not match the key clue and decision point. The stem supports Methotrexate.",
+            "Not the best answer in this vignette: Misoprostol alone does not match the key clue and decision point. The stem supports Methotrexate.",
+            "Not the best answer in this vignette: Expectant care regardless of status does not match the key clue and decision point. The stem supports Methotrexate."
           ],
           "basis": "Original PYT-style question based on recurring topic in FMGE Boosters June 2026 topic map; not a verbatim or verified recalled PYQ.",
-          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026."
+          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026.",
+          "priority": "IMPORTANT"
         },
         {
           "q": "A pregnant Rh-negative unsensitised woman asks why anti-D is given. Main purpose?",
@@ -534,12 +835,13 @@
           "difficulty": "Moderate–Hard",
           "optionExplanations": [
             "Correct: Anti-D immunoglobulin prevents formation of maternal anti-D after exposure to Rh-positive fetal cells.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern."
+            "Anti-D immunoglobulin prevents formation of maternal anti-D after exposure to Rh-positive fetal cells.",
+            "Not the best answer in this vignette: Induce labour does not match the key clue and decision point. The stem supports Prevent maternal Rh sensitisation.",
+            "Not the best answer in this vignette: Treat ABO incompatibility does not match the key clue and decision point. The stem supports Prevent maternal Rh sensitisation."
           ],
           "basis": "Original PYT-style question based on recurring topic in FMGE Boosters June 2026 topic map; not a verbatim or verified recalled PYQ.",
-          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026."
+          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026.",
+          "priority": "HIGH-YIELD"
         },
         {
           "q": "A woman at 35 weeks has painful bleeding, uterine tenderness and fetal distress. Most likely diagnosis?",
@@ -556,12 +858,13 @@
           "difficulty": "Moderate–Hard",
           "optionExplanations": [
             "Correct: Painful bleeding with tender/tense uterus and fetal compromise suggests abruption; bleeding may be concealed.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern."
+            "Painful bleeding with tender/tense uterus and fetal compromise suggests abruption; bleeding may be concealed.",
+            "Not the best answer in this vignette: Cervical ectropion does not match the key clue and decision point. The stem supports Abruptio placentae.",
+            "Not the best answer in this vignette: Vasa previa without rupture does not match the key clue and decision point. The stem supports Abruptio placentae."
           ],
           "basis": "Original PYT-style question based on recurring topic in FMGE Boosters June 2026 topic map; not a verbatim or verified recalled PYQ.",
-          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026."
+          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026.",
+          "priority": "HIGH-YIELD"
         },
         {
           "q": "A patient with PROM is febrile, uterine tender and has fetal tachycardia. Best principle?",
@@ -578,12 +881,13 @@
           "difficulty": "Moderate–Hard",
           "optionExplanations": [
             "Correct: Maternal/fetal infection is a contraindication to expectant prolongation; start appropriate antibiotics and plan delivery.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern."
+            "Maternal/fetal infection is a contraindication to expectant prolongation; start appropriate antibiotics and plan delivery.",
+            "Not the best answer in this vignette: Discharge with reassurance does not match the key clue and decision point. The stem supports Suspect intra-amniotic infection and expedite management/delivery.",
+            "Not the best answer in this vignette: Give steroids only and ignore infection does not match the key clue and decision point. The stem supports Suspect intra-amniotic infection and expedite management/delivery."
           ],
           "basis": "Original PYT-style question based on recurring topic in FMGE Boosters June 2026 topic map; not a verbatim or verified recalled PYQ.",
-          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026."
+          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026.",
+          "priority": "HIGH-YIELD"
         },
         {
           "q": "A woman has progressive dysmenorrhoea, deep dyspareunia and infertility; TVUS shows an ovarian cyst with homogeneous ground-glass echoes. Diagnosis?",
@@ -600,12 +904,13 @@
           "difficulty": "Moderate–Hard",
           "optionExplanations": [
             "Correct: Ground-glass echoes are classic for endometrioma in the right clinical context.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern."
+            "Ground-glass echoes are classic for endometrioma in the right clinical context.",
+            "Not the best answer in this vignette: Simple follicular cyst does not match the key clue and decision point. The stem supports Endometrioma.",
+            "Not the best answer in this vignette: Serous cystadenoma does not match the key clue and decision point. The stem supports Endometrioma."
           ],
           "basis": "Original PYT-style question based on recurring topic in FMGE Boosters June 2026 topic map; not a verbatim or verified recalled PYQ.",
-          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026."
+          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026.",
+          "priority": "HIGH-YIELD"
         },
         {
           "q": "A woman has heavy menstrual bleeding and a uniformly enlarged tender uterus. Histology shows endometrial glands within myometrium. Diagnosis?",
@@ -622,12 +927,13 @@
           "difficulty": "Moderate–Hard",
           "optionExplanations": [
             "Correct: Adenomyosis is endometrial glands/stroma within myometrium and often causes dysmenorrhoea/HMB.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern."
+            "Adenomyosis is endometrial glands/stroma within myometrium and often causes dysmenorrhoea/HMB.",
+            "Not the best answer in this vignette: Endometrial polyp does not match the key clue and decision point. The stem supports Adenomyosis.",
+            "Not the best answer in this vignette: Cervical fibroid does not match the key clue and decision point. The stem supports Adenomyosis."
           ],
           "basis": "Original PYT-style question based on recurring topic in FMGE Boosters June 2026 topic map; not a verbatim or verified recalled PYQ.",
-          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026."
+          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026.",
+          "priority": "IMPORTANT"
         },
         {
           "q": "A labouring woman has a prolonged second stage and fetal bradycardia. Which principle guides operative delivery choice?",
@@ -644,12 +950,13 @@
           "difficulty": "Moderate–Hard",
           "optionExplanations": [
             "Correct: Operative vaginal birth requires prerequisites including full dilatation, ruptured membranes, known position, engaged head and skilled operator; otherwise caesarean may be needed.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern."
+            "Operative vaginal birth requires prerequisites including full dilatation, ruptured membranes, known position, engaged head and skilled operator; otherwise caesarean may be needed.",
+            "Not the best answer in this vignette: Wait until fetal heart normalises does not match the key clue and decision point. The stem supports Assess station, position, prerequisites and urgency.",
+            "Not the best answer in this vignette: Use forceps without checking position does not match the key clue and decision point. The stem supports Assess station, position, prerequisites and urgency."
           ],
           "basis": "Original PYT-style question based on recurring topic in FMGE Boosters June 2026 topic map; not a verbatim or verified recalled PYQ.",
-          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026."
+          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026.",
+          "priority": "HIGH-YIELD"
         },
         {
           "q": "A postpartum woman has fever, uterine tenderness and foul-smelling lochia. Likely diagnosis?",
@@ -665,13 +972,14 @@
           "topic": "Puerperium",
           "difficulty": "Moderate–Hard",
           "optionExplanations": [
-            "Correct: Postpartum fever with uterine tenderness and foul lochia suggests endometritis; evaluate and treat promptly.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern."
+            "Postpartum fever with uterine tenderness and foul lochia suggests endometritis; evaluate and treat promptly.",
+            "Not the best answer in this vignette: Normal lochia alba does not match the key clue and decision point. The stem supports Puerperal endometritis.",
+            "Not the best answer in this vignette: Mastitis only does not match the key clue and decision point. The stem supports Puerperal endometritis.",
+            "Not the best answer in this vignette: Ovarian torsion does not match the key clue and decision point. The stem supports Puerperal endometritis."
           ],
           "basis": "Original PYT-style question based on recurring topic in FMGE Boosters June 2026 topic map; not a verbatim or verified recalled PYQ.",
-          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026."
+          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026.",
+          "priority": "IMPORTANT"
         },
         {
           "q": "A 12-week scan shows increased nuchal translucency. Which statement is correct?",
@@ -688,12 +996,13 @@
           "difficulty": "Moderate–Hard",
           "optionExplanations": [
             "Correct: Increased NT is a screening marker associated with aneuploidy and structural/cardiac anomalies; it is not diagnostic.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern."
+            "Increased NT is a screening marker associated with aneuploidy and structural/cardiac anomalies; it is not diagnostic.",
+            "Not the best answer in this vignette: It replaces all aneuploidy screening does not match the key clue and decision point. The stem supports It is a screening marker requiring further risk assessment.",
+            "Not the best answer in this vignette: It confirms a neural tube defect does not match the key clue and decision point. The stem supports It is a screening marker requiring further risk assessment."
           ],
           "basis": "Original PYT-style question based on recurring topic in FMGE Boosters June 2026 topic map; not a verbatim or verified recalled PYQ.",
-          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026."
+          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026.",
+          "priority": "HIGH-YIELD"
         },
         {
           "q": "A woman with uterine prolapse wants non-surgical management. Appropriate option?",
@@ -709,13 +1018,290 @@
           "topic": "Prolapse",
           "difficulty": "Moderate–Hard",
           "optionExplanations": [
-            "Correct: Pessary and pelvic-floor training are options based on symptoms, stage and patient preference.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern."
+            "Pessary and pelvic-floor training are options based on symptoms, stage and patient preference.",
+            "Not the best answer in this vignette: Immediate hysterectomy mandatory does not match the key clue and decision point. The stem supports Pessary and pelvic-floor muscle training.",
+            "Not the best answer in this vignette: Chemotherapy does not match the key clue and decision point. The stem supports Pessary and pelvic-floor muscle training.",
+            "Not the best answer in this vignette: Endometrial ablation does not match the key clue and decision point. The stem supports Pessary and pelvic-floor muscle training."
           ],
           "basis": "Original PYT-style question based on recurring topic in FMGE Boosters June 2026 topic map; not a verbatim or verified recalled PYQ.",
-          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026."
+          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026.",
+          "priority": "IMPORTANT"
+        },
+        {
+          "q": "A 32-week pregnant patient has BP 168/112 mmHg, severe headache and platelets 88,000/µL. The most appropriate immediate approach is:",
+          "o": [
+            "Outpatient oral iron and review in 1 week",
+            "Stabilise mother, control severe BP, give magnesium sulfate and plan delivery after assessment",
+            "Wait for 24-hour urine protein before treatment",
+            "Give ACE inhibitor and discharge"
+          ],
+          "a": 1,
+          "e": "Severe preeclampsia features include severe-range BP, neurological symptoms and thrombocytopenia. Stabilise, prevent eclampsia, control BP and determine timing/mode of delivery.",
+          "b": "Correct: maternal stabilisation, antihypertensive therapy and magnesium sulfate are priorities; delivery is definitive treatment after stabilisation.",
+          "topic": "Hypertension in pregnancy",
+          "difficulty": "Hard • Clinical",
+          "optionExplanations": [
+            "Incorrect: outpatient review is unsafe with severe features.",
+            "Severe preeclampsia features include severe-range BP, neurological symptoms and thrombocytopenia. Stabilise, prevent eclampsia, control BP and determine timing/mode of delivery.",
+            "Incorrect: treatment must not wait for protein quantification when severe features are present.",
+            "Incorrect: ACE inhibitors are contraindicated in pregnancy."
+          ],
+          "basis": "Original PYT-based practice; prioritised from FMGE Boosters June 2026 topic list. Not a verbatim or verified recalled PYQ.",
+          "priority": "HIGH-YIELD",
+          "src": "MEDSHUBH V65 original question; topic priority from supplied FMGE Boosters June 2026 list."
+        },
+        {
+          "q": "A woman with 7 weeks amenorrhoea has unilateral pelvic pain, spotting, hypotension and free fluid on ultrasound. Best next step?",
+          "o": [
+            "Serial beta-hCG in 48 hours",
+            "Methotrexate as outpatient",
+            "Emergency resuscitation and urgent surgical management for ruptured ectopic",
+            "Repeat ultrasound after one week"
+          ],
+          "a": 2,
+          "e": "Haemodynamic instability with suspected ruptured ectopic pregnancy is a surgical emergency.",
+          "b": "Correct: resuscitate and proceed to urgent operative management.",
+          "topic": "Ectopic pregnancy",
+          "difficulty": "Hard • Clinical",
+          "optionExplanations": [
+            "Incorrect: serial testing is for stable patients with pregnancy of unknown location.",
+            "Incorrect: methotrexate is for selected stable, unruptured cases.",
+            "Haemodynamic instability with suspected ruptured ectopic pregnancy is a surgical emergency.",
+            "Incorrect: delay risks catastrophic haemorrhage."
+          ],
+          "basis": "Original PYT-based practice; prioritised from FMGE Boosters June 2026 topic list. Not a verbatim or verified recalled PYQ.",
+          "priority": "HIGH-YIELD",
+          "src": "MEDSHUBH V65 original question; topic priority from supplied FMGE Boosters June 2026 list."
+        },
+        {
+          "q": "A primigravida at 35 weeks has painless fresh vaginal bleeding. Placenta praevia is suspected. Which examination is contraindicated until location is confirmed?",
+          "o": [
+            "Abdominal palpation",
+            "Ultrasound",
+            "Digital vaginal examination",
+            "Maternal vital signs"
+          ],
+          "a": 2,
+          "e": "Digital vaginal examination can provoke severe haemorrhage in placenta praevia.",
+          "b": "Correct: avoid digital vaginal examination until praevia is excluded.",
+          "topic": "APH",
+          "difficulty": "Hard • Clinical",
+          "optionExplanations": [
+            "Incorrect: abdominal assessment is appropriate.",
+            "Incorrect: ultrasound is used to locate placenta.",
+            "Digital vaginal examination can provoke severe haemorrhage in placenta praevia.",
+            "Incorrect: vitals are essential."
+          ],
+          "basis": "Original PYT-based practice; prioritised from FMGE Boosters June 2026 topic list. Not a verbatim or verified recalled PYQ.",
+          "priority": "HIGH-YIELD",
+          "src": "MEDSHUBH V65 original question; topic priority from supplied FMGE Boosters June 2026 list."
+        },
+        {
+          "q": "A woman has thin grey discharge, fishy odour, pH 5.2 and clue cells. Most likely diagnosis?",
+          "o": [
+            "Vulvovaginal candidiasis",
+            "Bacterial vaginosis",
+            "Trichomoniasis",
+            "Gonococcal cervicitis"
+          ],
+          "a": 1,
+          "e": "Amsel features support bacterial vaginosis.",
+          "b": "Correct: clue cells, fishy odour and pH >4.5 suggest BV.",
+          "topic": "Genital infections",
+          "difficulty": "Hard • Clinical",
+          "optionExplanations": [
+            "Incorrect: Candida usually has itch, curdy discharge and normal pH.",
+            "Amsel features support bacterial vaginosis.",
+            "Incorrect: trichomoniasis classically has motile organisms and frothy discharge.",
+            "Incorrect: gonorrhoea causes cervicitis, not clue cells."
+          ],
+          "basis": "Original PYT-based practice; prioritised from FMGE Boosters June 2026 topic list. Not a verbatim or verified recalled PYQ.",
+          "priority": "HIGH-YIELD",
+          "src": "MEDSHUBH V65 original question; topic priority from supplied FMGE Boosters June 2026 list."
+        },
+        {
+          "q": "At 30 weeks, NST shows two accelerations of 15 bpm lasting 15 seconds within 20 minutes. Interpretation?",
+          "o": [
+            "Reactive NST",
+            "Non-reactive NST",
+            "Sinusoidal pattern",
+            "Category III CTG"
+          ],
+          "a": 0,
+          "e": "At ≥32 weeks the usual criterion is 15 × 15; before 32 weeks use 10 × 10. At 30 weeks, 10 × 10 is the conventional criterion, so this trace is reactive if accelerations meet that threshold.",
+          "b": "Correct: the observed 15 × 15 accelerations exceed the 10 × 10 criterion used before 32 weeks.",
+          "topic": "Fetal surveillance",
+          "difficulty": "Hard • Clinical",
+          "optionExplanations": [
+            "At ≥32 weeks the usual criterion is 15 × 15; before 32 weeks use 10 × 10. At 30 weeks, 10 × 10 is the conventional criterion, so this trace is reactive if accelerations meet that threshold.",
+            "Incorrect: the criteria are met.",
+            "Incorrect: sinusoidal is a distinct smooth regular waveform.",
+            "Incorrect: CTG category is not assigned from NST acceleration criteria."
+          ],
+          "basis": "Original PYT-based practice; prioritised from FMGE Boosters June 2026 topic list. Not a verbatim or verified recalled PYQ.",
+          "priority": "HIGH-YIELD",
+          "src": "MEDSHUBH V65 original question; topic priority from supplied FMGE Boosters June 2026 list."
+        },
+        {
+          "q": "A woman with heavy bleeding immediately after delivery has a boggy enlarged uterus. First-line action?",
+          "o": [
+            "Uterine massage and oxytocin while activating PPH response",
+            "Hysterectomy immediately",
+            "Wait for coagulation profile",
+            "Start magnesium sulfate"
+          ],
+          "a": 0,
+          "e": "Boggy uterus suggests atony (Tone), the commonest cause of PPH.",
+          "b": "Correct: uterine massage, oxytocin and resuscitation are immediate measures.",
+          "topic": "PPH and labour",
+          "difficulty": "Hard • Clinical",
+          "optionExplanations": [
+            "Boggy uterus suggests atony (Tone), the commonest cause of PPH.",
+            "Incorrect: hysterectomy is an escalation for refractory/life-threatening bleeding.",
+            "Incorrect: do not delay treatment for labs.",
+            "Incorrect: magnesium sulfate is for seizure prophylaxis in preeclampsia."
+          ],
+          "basis": "Original PYT-based practice; prioritised from FMGE Boosters June 2026 topic list. Not a verbatim or verified recalled PYQ.",
+          "priority": "HIGH-YIELD",
+          "src": "MEDSHUBH V65 original question; topic priority from supplied FMGE Boosters June 2026 list."
+        },
+        {
+          "q": "A woman with PCOS wants pregnancy. Which mechanism best explains letrozole use for ovulation induction?",
+          "o": [
+            "Permanent pituitary suppression",
+            "Aromatase inhibition lowers estrogen feedback and increases FSH",
+            "Direct LH receptor blockade",
+            "Increases prolactin"
+          ],
+          "a": 1,
+          "e": "Letrozole inhibits aromatase, transiently lowering estrogen feedback and increasing gonadotropin drive.",
+          "b": "Correct: reduced estrogen feedback increases FSH recruitment of follicles.",
+          "topic": "Amenorrhoea and PCOS",
+          "difficulty": "Hard • Clinical",
+          "optionExplanations": [
+            "Incorrect: it does not permanently suppress pituitary function.",
+            "Letrozole inhibits aromatase, transiently lowering estrogen feedback and increasing gonadotropin drive.",
+            "Incorrect: it is not an LH receptor antagonist.",
+            "Incorrect: raised prolactin impairs ovulation."
+          ],
+          "basis": "Original PYT-based practice; prioritised from FMGE Boosters June 2026 topic list. Not a verbatim or verified recalled PYQ.",
+          "priority": "HIGH-YIELD",
+          "src": "MEDSHUBH V65 original question; topic priority from supplied FMGE Boosters June 2026 list."
+        },
+        {
+          "q": "A 10-week pregnancy has a positive NIPT for trisomy 21. Best counselling?",
+          "o": [
+            "NIPT confirms fetal trisomy 21",
+            "Repeat NIPT at 20 weeks; no further testing needed",
+            "Offer diagnostic confirmation by CVS or amniocentesis after counselling",
+            "Terminate pregnancy based only on screening result"
+          ],
+          "a": 2,
+          "e": "NIPT is a screening test; positive results need diagnostic confirmation.",
+          "b": "Correct: offer CVS/amnio as appropriate after counselling.",
+          "topic": "Prenatal screening",
+          "difficulty": "Hard • Clinical",
+          "optionExplanations": [
+            "Incorrect: screening is not diagnostic.",
+            "Incorrect: repeating screening does not establish diagnosis.",
+            "NIPT is a screening test; positive results need diagnostic confirmation.",
+            "Incorrect: irreversible decisions must not rely on screening alone."
+          ],
+          "basis": "Original PYT-based practice; prioritised from FMGE Boosters June 2026 topic list. Not a verbatim or verified recalled PYQ.",
+          "priority": "HIGH-YIELD",
+          "src": "MEDSHUBH V65 original question; topic priority from supplied FMGE Boosters June 2026 list."
+        },
+        {
+          "q": "A 39-year-old has heavy regular menses and a uniformly enlarged tender uterus. Most likely diagnosis?",
+          "o": [
+            "Submucosal fibroid",
+            "Adenomyosis",
+            "Endometrial polyp",
+            "Cervical ectropion"
+          ],
+          "a": 1,
+          "e": "Adenomyosis commonly causes heavy painful menses and a uniformly enlarged boggy/tender uterus.",
+          "b": "Correct: classic adenomyosis pattern.",
+          "topic": "AUB and uterine pathology",
+          "difficulty": "Hard • Clinical",
+          "optionExplanations": [
+            "Incorrect: fibroids often cause an irregularly enlarged uterus.",
+            "Adenomyosis commonly causes heavy painful menses and a uniformly enlarged boggy/tender uterus.",
+            "Incorrect: polyp causes intermenstrual/heavy bleeding but not uniformly enlarged tender uterus.",
+            "Incorrect: ectropion causes contact bleeding/discharge."
+          ],
+          "basis": "Original PYT-based practice; prioritised from FMGE Boosters June 2026 topic list. Not a verbatim or verified recalled PYQ.",
+          "priority": "HIGH-YIELD",
+          "src": "MEDSHUBH V65 original question; topic priority from supplied FMGE Boosters June 2026 list."
+        },
+        {
+          "q": "An Rh-negative unsensitised pregnant woman delivers an Rh-positive infant. What is the purpose of postpartum anti-D?",
+          "o": [
+            "Treat fetal anaemia directly",
+            "Prevent maternal Rh sensitisation",
+            "Reverse established maternal antibodies",
+            "Treat ABO incompatibility"
+          ],
+          "a": 1,
+          "e": "Anti-D prevents sensitisation by clearing fetal Rh-positive cells from maternal circulation.",
+          "b": "Correct: prophylaxis prevents formation of maternal anti-D.",
+          "topic": "Rh and ectopic",
+          "difficulty": "Hard • Clinical",
+          "optionExplanations": [
+            "Incorrect: fetal anaemia is managed separately.",
+            "Anti-D prevents sensitisation by clearing fetal Rh-positive cells from maternal circulation.",
+            "Incorrect: it does not reverse established alloimmunisation.",
+            "Incorrect: it is specific to RhD prevention, not ABO incompatibility."
+          ],
+          "basis": "Original PYT-based practice; prioritised from FMGE Boosters June 2026 topic list. Not a verbatim or verified recalled PYQ.",
+          "priority": "HIGH-YIELD",
+          "src": "MEDSHUBH V65 original question; topic priority from supplied FMGE Boosters June 2026 list."
+        },
+        {
+          "q": "A woman at 31 weeks has PPROM, no fever, reassuring fetal status and no labour. Which principle guides management?",
+          "o": [
+            "Immediate delivery in every case",
+            "Assess gestational age, infection and fetal status; consider expectant management with appropriate prophylaxis",
+            "Digital vaginal examinations every 2 hours",
+            "Ignore infection markers if membranes have ruptured"
+          ],
+          "a": 1,
+          "e": "Stable PPROM before 34 weeks may be managed expectantly under protocol with monitoring and indicated medications; deliver for infection, compromise or other indications.",
+          "b": "Correct: balance prematurity against infection and fetal/maternal risk.",
+          "topic": "Preterm/PROM",
+          "difficulty": "Hard • Clinical",
+          "optionExplanations": [
+            "Incorrect: delivery timing is gestation- and condition-dependent.",
+            "Stable PPROM before 34 weeks may be managed expectantly under protocol with monitoring and indicated medications; deliver for infection, compromise or other indications.",
+            "Incorrect: minimise digital exams to reduce infection.",
+            "Incorrect: monitor for intra-amniotic infection."
+          ],
+          "basis": "Original PYT-based practice; prioritised from FMGE Boosters June 2026 topic list. Not a verbatim or verified recalled PYQ.",
+          "priority": "HIGH-YIELD",
+          "src": "MEDSHUBH V65 original question; topic priority from supplied FMGE Boosters June 2026 list."
+        },
+        {
+          "q": "A woman has primary amenorrhoea, normal breast development, absent uterus on ultrasound and 46,XX karyotype. Most likely?",
+          "o": [
+            "Müllerian agenesis",
+            "Complete androgen insensitivity",
+            "Turner syndrome",
+            "Imperforate hymen"
+          ],
+          "a": 0,
+          "e": "Müllerian agenesis: 46,XX, normal ovarian function/secondary sexual characteristics, absent or rudimentary uterus.",
+          "b": "Correct: classic pattern.",
+          "topic": "Amenorrhoea and PCOS",
+          "difficulty": "Hard • Clinical",
+          "optionExplanations": [
+            "Müllerian agenesis: 46,XX, normal ovarian function/secondary sexual characteristics, absent or rudimentary uterus.",
+            "Incorrect: CAIS is 46,XY with androgen resistance and typically sparse pubic hair.",
+            "Incorrect: Turner usually has streak ovaries and poor secondary sexual development.",
+            "Incorrect: uterus is present and haematocolpos may occur."
+          ],
+          "basis": "Original PYT-based practice; prioritised from FMGE Boosters June 2026 topic list. Not a verbatim or verified recalled PYQ.",
+          "priority": "HIGH-YIELD",
+          "src": "MEDSHUBH V65 original question; topic priority from supplied FMGE Boosters June 2026 list."
         }
       ],
       "topic_count": 18,
@@ -726,272 +1312,562 @@
         {
           "topic": "Growth and milestones",
           "pearl": "Development domains: gross motor, fine motor, language and personal-social; assess all four, not one milestone alone.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Growth and milestones",
           "pearl": "Red flags include loss of acquired skills, no social smile by ~3 months, no sitting by ~9 months and no independent walking by ~18 months (screening flags, not standalone diagnoses).",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Growth and milestones",
           "pearl": "Plot serial weight, length/height and head circumference on appropriate growth charts; trend matters more than one reading.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Neonatal resuscitation",
           "pearl": "Initial steps: warmth, position airway, clear secretions only if obstructing, dry and stimulate; assess breathing and heart rate.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "IMPORTANT",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Neonatal resuscitation",
           "pearl": "If apnoea/gasping or HR <100/min after initial steps, begin effective positive-pressure ventilation.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "IMPORTANT",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Neonatal resuscitation",
           "pearl": "If HR remains <60/min despite effective ventilation, start coordinated chest compressions and advanced resuscitation per NRP.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "IMPORTANT",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Neonatal jaundice",
           "pearl": "Jaundice in first 24 hours is pathological until proven otherwise.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "IMPORTANT",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Neonatal jaundice",
           "pearl": "Use age-in-hours, gestational age and risk factors to interpret bilirubin; do not rely on visual estimation alone.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "IMPORTANT",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Neonatal jaundice",
           "pearl": "Phototherapy/exchange thresholds are age- and risk-specific; acute bilirubin encephalopathy is an emergency.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "IMPORTANT",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Neonatal respiratory distress",
           "pearl": "RDS: prematurity + surfactant deficiency; CXR reticulogranular/ground-glass lungs with air bronchograms.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Neonatal respiratory distress",
           "pearl": "TTN: delayed fetal lung-fluid clearance, often after caesarean; hyperinflation and prominent perihilar markings.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Neonatal respiratory distress",
           "pearl": "Meconium aspiration: term/post-term infant, patchy infiltrates and air trapping; consider persistent pulmonary hypertension.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Neonatal sepsis and NEC",
           "pearl": "Early-onset sepsis is commonly linked to maternal/perinatal organisms; late-onset sources include hospital/community exposure.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Neonatal sepsis and NEC",
           "pearl": "NEC: preterm infant with feeding intolerance, distension and bloody stool; pneumatosis intestinalis is classic imaging clue.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Neonatal sepsis and NEC",
           "pearl": "NEC management includes bowel rest, gastric decompression, antibiotics and surgical review when perforation/necrosis suspected.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Immunisation",
           "pearl": "BCG is given intradermally, usually at birth; it mainly protects children against severe forms such as TB meningitis/miliary TB.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "IMPORTANT",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Immunisation",
           "pearl": "Live vaccines are generally avoided in severe immunodeficiency; know national schedule and contraindication exceptions.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "IMPORTANT",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Immunisation",
           "pearl": "After anaphylaxis to a vaccine/component, further doses require specialist assessment; mild fever/local pain is not a contraindication.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "IMPORTANT",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Nutrition and breastfeeding",
           "pearl": "Exclusive breastfeeding is recommended for the first 6 months; complementary feeding begins at 6 months with continued breastfeeding.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "IMPORTANT",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Nutrition and breastfeeding",
           "pearl": "Vitamin D deficiency → rickets; vitamin A deficiency → night blindness/Bitot spots; vitamin C deficiency → scurvy.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "IMPORTANT",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Nutrition and breastfeeding",
           "pearl": "Severe acute malnutrition: assess bilateral pitting oedema, weight-for-height/length and MUAC using age-appropriate criteria.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "IMPORTANT",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Dehydration and diarrhoea",
           "pearl": "Classify dehydration clinically; some dehydration is treated with ORS, continued feeding and zinc.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Dehydration and diarrhoea",
           "pearl": "ORS works through preserved sodium-glucose cotransport even during secretory diarrhoea.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Dehydration and diarrhoea",
           "pearl": "Avoid routine antibiotics/antidiarrhoeals in uncomplicated acute watery diarrhoea; identify dysentery/cholera/sepsis exceptions.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Infections and exanthems",
           "pearl": "Measles: cough, coryza, conjunctivitis and Koplik spots; rash spreads cephalocaudally.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Infections and exanthems",
           "pearl": "Diphtheria: adherent pseudomembrane and bull neck; avoid forceful membrane removal.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Infections and exanthems",
           "pearl": "Pertussis has catarrhal, paroxysmal and convalescent stages; infants may present with apnoea.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "TB and polio",
           "pearl": "BCG scar is not a reliable individual test of protection; interpret Mantoux by risk and context.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "TB and polio",
           "pearl": "Primary TB complex = Ghon focus plus draining lymphadenopathy; childhood TB may be paucibacillary.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "TB and polio",
           "pearl": "Acute flaccid paralysis requires urgent evaluation and public-health reporting under AFP surveillance.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Seizures",
           "pearl": "Febrile seizure: typically 6 months–5 years with fever and no CNS infection; simple events are generalised, <15 min, once in 24 h.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Seizures",
           "pearl": "West syndrome: infantile spasms + developmental regression/arrest + hypsarrhythmia; ACTH/vigabatrin are classic therapies depending on cause.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Seizures",
           "pearl": "Status epilepticus: stabilise ABC, check glucose, give benzodiazepine first-line, then second-line antiseizure medication.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Neurodevelopment",
           "pearl": "Cerebral palsy is a non-progressive brain injury disorder; motor manifestations change with growth.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "IMPORTANT",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Neurodevelopment",
           "pearl": "Spastic CP is common; periventricular leukomalacia is associated with spastic diplegia in preterm infants.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "IMPORTANT",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Neurodevelopment",
           "pearl": "Neural tube defects: folate before conception/early pregnancy reduces risk; anencephaly is incompatible with prolonged survival.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "IMPORTANT",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Congenital heart disease",
           "pearl": "VSD: common acyanotic CHD; harsh pansystolic murmur at left lower sternal border.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Congenital heart disease",
           "pearl": "PDA: continuous machinery murmur; indomethacin/ibuprofen may close in selected preterm infants; prostaglandin keeps ductus open when needed.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Congenital heart disease",
           "pearl": "TOF: cyanosis, boot-shaped heart and squatting; TGA may need prostaglandin E1 to maintain ductal mixing.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Respiratory disorders",
           "pearl": "Bronchiolitis: usually RSV, first episode of wheeze in infant; supportive care is mainstay.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Respiratory disorders",
           "pearl": "Croup: barking cough, hoarseness and steeple sign; dexamethasone, nebulised adrenaline for moderate/severe cases.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Respiratory disorders",
           "pearl": "Epiglottitis: drooling, toxic child, tripod posture and thumb sign; do not agitate or inspect throat outside airway-ready setting.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Renal disorders",
           "pearl": "Minimal-change disease is the commonest nephrotic syndrome in children; selective albuminuria and steroid responsiveness are typical.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Renal disorders",
           "pearl": "Post-streptococcal GN: cola urine, oedema, hypertension, low C3 after latent period.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Renal disorders",
           "pearl": "HUS triad: microangiopathic haemolytic anaemia, thrombocytopenia and AKI; diarrhoea-associated disease often follows Shiga toxin.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "GI and surgical conditions",
           "pearl": "Intussusception: episodic pain, vomiting and red-currant-jelly stool; ultrasound target sign.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "IMPORTANT",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "GI and surgical conditions",
           "pearl": "Hirschsprung: delayed meconium, distension and explosive stool after rectal exam; rectal suction biopsy confirms aganglionosis.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "IMPORTANT",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "GI and surgical conditions",
           "pearl": "NEC is predominantly a preterm neonatal disease; pneumatosis intestinalis is a key radiological clue.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "IMPORTANT",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Haematology and genetics",
           "pearl": "Iron deficiency: low MCV, low ferritin, raised RDW; thalassaemia trait often has relatively preserved/high RBC count.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Haematology and genetics",
           "pearl": "ALL is the commonest childhood malignancy; bone pain, pallor, fever and blasts may occur.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Haematology and genetics",
           "pearl": "Haemophilia: prolonged aPTT with normal PT; deep tissue/joint bleeding. ITP typically causes isolated thrombocytopenia.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Metabolic and chromosomal",
           "pearl": "PKU: phenylalanine hydroxylase deficiency; musty/mousy odour, developmental impairment; newborn screening is key.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "IMPORTANT",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Metabolic and chromosomal",
           "pearl": "MSUD: branched-chain ketoacid dehydrogenase deficiency; maple-syrup odour and neonatal encephalopathy.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "IMPORTANT",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         },
         {
           "topic": "Metabolic and chromosomal",
           "pearl": "Down = trisomy 21; Edwards = 18; Patau = 13. Turner = 45,X; Klinefelter = 47,XXY.",
-          "tag": "PYT-linked high-yield"
+          "tag": "PYT-linked high-yield",
+          "priority": "IMPORTANT",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
+        },
+        {
+          "topic": "Growth and milestones",
+          "pearl": "Developmental domains: gross motor, fine motor-adaptive, language and personal-social; always ask about regression, not just delayed acquisition.",
+          "tag": "PYT-linked concept pearl",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
+        },
+        {
+          "topic": "Growth and milestones",
+          "pearl": "A child who loses previously acquired milestones has developmental regression — a red flag requiring prompt evaluation.",
+          "tag": "PYT-linked concept pearl",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
+        },
+        {
+          "topic": "Infections and exanthems",
+          "pearl": "Measles: cough, coryza, conjunctivitis and Koplik spots precede a cephalocaudal maculopapular rash.",
+          "tag": "PYT-linked concept pearl",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
+        },
+        {
+          "topic": "Infections and exanthems",
+          "pearl": "Rubella congenital triad: sensorineural deafness, cataracts and PDA; remember “deafness is especially common”.",
+          "tag": "PYT-linked concept pearl",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
+        },
+        {
+          "topic": "Infections and exanthems",
+          "pearl": "Diphtheria: adherent grey pseudomembrane that bleeds on attempted removal; do not forcibly scrape it.",
+          "tag": "PYT-linked concept pearl",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
+        },
+        {
+          "topic": "TB and polio",
+          "pearl": "BCG is given intradermally and primarily protects young children against severe disseminated TB and TB meningitis.",
+          "tag": "PYT-linked concept pearl",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
+        },
+        {
+          "topic": "TB and polio",
+          "pearl": "Mantoux is read by induration, not erythema; interpret the cut-off according to risk category and immune status.",
+          "tag": "PYT-linked concept pearl",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
+        },
+        {
+          "topic": "Seizures",
+          "pearl": "West syndrome: infantile spasms + hypsarrhythmia on EEG + developmental arrest/regression; ACTH is a classic treatment association.",
+          "tag": "PYT-linked concept pearl",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
+        },
+        {
+          "topic": "Seizures",
+          "pearl": "Febrile seizure occurs in a child 6–60 months with fever and without CNS infection; complex features include focality, duration ≥15 min or recurrence within 24 h.",
+          "tag": "PYT-linked concept pearl",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
+        },
+        {
+          "topic": "Congenital heart disease",
+          "pearl": "VSD produces a harsh pansystolic murmur at the left lower sternal border; a small restrictive VSD may be louder than a large VSD.",
+          "tag": "PYT-linked concept pearl",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
+        },
+        {
+          "topic": "Congenital heart disease",
+          "pearl": "PDA gives a continuous “machinery” murmur; indomethacin/ibuprofen may close a haemodynamically significant PDA in selected preterm infants.",
+          "tag": "PYT-linked concept pearl",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
+        },
+        {
+          "topic": "Congenital heart disease",
+          "pearl": "TOF spells improve with squatting/knee-chest positioning because systemic vascular resistance rises and right-to-left shunting falls.",
+          "tag": "PYT-linked concept pearl",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
+        },
+        {
+          "topic": "Congenital heart disease",
+          "pearl": "TGA: parallel circulations; survival requires mixing through ASD, VSD or PDA. Prostaglandin E1 maintains ductal patency.",
+          "tag": "PYT-linked concept pearl",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
+        },
+        {
+          "topic": "Respiratory disorders",
+          "pearl": "Bronchiolitis is usually viral (classically RSV) in infants; supportive care and oxygen/hydration when indicated are the mainstays.",
+          "tag": "PYT-linked concept pearl",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
+        },
+        {
+          "topic": "Respiratory disorders",
+          "pearl": "Croup: barking cough, hoarseness and inspiratory stridor; steeple sign on AP neck radiograph is a classic association.",
+          "tag": "PYT-linked concept pearl",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
+        },
+        {
+          "topic": "Respiratory disorders",
+          "pearl": "Epiglottitis: toxic child, drooling, dysphagia, tripod posture; avoid upsetting the child or examining the throat outside a controlled airway setting.",
+          "tag": "PYT-linked concept pearl",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
+        },
+        {
+          "topic": "Respiratory disorders",
+          "pearl": "Pneumonia causes vary with age: neonatal pathogens differ from those in school-age children; age is a key clue in exam stems.",
+          "tag": "PYT-linked concept pearl",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
+        },
+        {
+          "topic": "Dehydration and diarrhoea",
+          "pearl": "ORS works because sodium-glucose cotransport remains functional in most infectious diarrhoeas, allowing water absorption.",
+          "tag": "PYT-linked concept pearl",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
+        },
+        {
+          "topic": "Dehydration and diarrhoea",
+          "pearl": "Give zinc with ORS for childhood acute diarrhoea according to local guideline age-based dosing; continue feeding and breastfeeding.",
+          "tag": "PYT-linked concept pearl",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
+        },
+        {
+          "topic": "Dehydration and diarrhoea",
+          "pearl": "Intussusception: episodic colicky pain, vomiting and sometimes red-currant-jelly stool; ultrasound target/doughnut sign.",
+          "tag": "PYT-linked concept pearl",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
+        },
+        {
+          "topic": "Haematology and genetics",
+          "pearl": "Iron deficiency: microcytosis, low ferritin and often increased RDW; ferritin can be falsely normal/high during inflammation.",
+          "tag": "PYT-linked concept pearl",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
+        },
+        {
+          "topic": "Haematology and genetics",
+          "pearl": "Thalassaemia trait often has marked microcytosis with relatively preserved/high RBC count; confirm with haemoglobin analysis.",
+          "tag": "PYT-linked concept pearl",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
+        },
+        {
+          "topic": "Renal disorders",
+          "pearl": "Minimal-change disease is the commonest cause of idiopathic nephrotic syndrome in children and usually responds to corticosteroids.",
+          "tag": "PYT-linked concept pearl",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
+        },
+        {
+          "topic": "Renal disorders",
+          "pearl": "Post-streptococcal GN: cola-coloured urine, oedema, hypertension, low C3 after a latent period following streptococcal infection.",
+          "tag": "PYT-linked concept pearl",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
+        },
+        {
+          "topic": "Neonatal respiratory distress",
+          "pearl": "Neonatal RDS is due to surfactant deficiency, especially in prematurity; CXR classically shows diffuse reticulogranular/ground-glass pattern with air bronchograms.",
+          "tag": "PYT-linked concept pearl",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
+        },
+        {
+          "topic": "Neonatal sepsis and NEC",
+          "pearl": "NEC: preterm infant with feeding intolerance, abdominal distension and bloody stools; pneumatosis intestinalis is a classic radiographic clue.",
+          "tag": "PYT-linked concept pearl",
+          "priority": "HIGH-YIELD",
+          "prioritySource": "FMGE Boosters June 2026 ranked topic list"
         }
       ],
       "questions": [
@@ -1010,12 +1886,13 @@
           "difficulty": "Moderate–Hard",
           "optionExplanations": [
             "Correct: Loss of acquired skills is a red flag and requires prompt developmental/neurological assessment.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern."
+            "Loss of acquired skills is a red flag and requires prompt developmental/neurological assessment.",
+            "Not the best answer in this vignette: Isolated fine motor delay does not match the key clue and decision point. The stem supports Developmental regression.",
+            "Not the best answer in this vignette: Normal stranger anxiety does not match the key clue and decision point. The stem supports Developmental regression."
           ],
           "basis": "Original PYT-style question based on recurring topic in FMGE Boosters June 2026 topic map; not a verbatim or verified recalled PYQ.",
-          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026."
+          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026.",
+          "priority": "HIGH-YIELD"
         },
         {
           "q": "A newborn is apnoeic after initial steps; HR is 80/min. Next action?",
@@ -1032,12 +1909,13 @@
           "difficulty": "Moderate–Hard",
           "optionExplanations": [
             "Correct: Apnoea/gasping or HR <100 after initial steps indicates PPV; effective ventilation is the key first intervention.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern."
+            "Apnoea/gasping or HR <100 after initial steps indicates PPV; effective ventilation is the key first intervention.",
+            "Not the best answer in this vignette: Adrenaline immediately does not match the key clue and decision point. The stem supports Positive-pressure ventilation.",
+            "Not the best answer in this vignette: Observe for 10 minutes does not match the key clue and decision point. The stem supports Positive-pressure ventilation."
           ],
           "basis": "Original PYT-style question based on recurring topic in FMGE Boosters June 2026 topic map; not a verbatim or verified recalled PYQ.",
-          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026."
+          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026.",
+          "priority": "IMPORTANT"
         },
         {
           "q": "A 12-hour-old neonate develops jaundice. Best interpretation?",
@@ -1054,12 +1932,13 @@
           "difficulty": "Moderate–Hard",
           "optionExplanations": [
             "Correct: Jaundice in the first 24 hours is pathological until proven otherwise; assess bilirubin and haemolysis/infection causes.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern."
+            "Jaundice in the first 24 hours is pathological until proven otherwise; assess bilirubin and haemolysis/infection causes.",
+            "Not the best answer in this vignette: Breast milk jaundice does not match the key clue and decision point. The stem supports Pathological jaundice until evaluated.",
+            "Not the best answer in this vignette: No evaluation needed does not match the key clue and decision point. The stem supports Pathological jaundice until evaluated."
           ],
           "basis": "Original PYT-style question based on recurring topic in FMGE Boosters June 2026 topic map; not a verbatim or verified recalled PYQ.",
-          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026."
+          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026.",
+          "priority": "IMPORTANT"
         },
         {
           "q": "A 30-week preterm neonate has grunting, retractions and diffuse ground-glass CXR with air bronchograms. Diagnosis?",
@@ -1076,12 +1955,13 @@
           "difficulty": "Moderate–Hard",
           "optionExplanations": [
             "Correct: Prematurity with ground-glass lungs and air bronchograms is classic neonatal RDS.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern."
+            "Prematurity with ground-glass lungs and air bronchograms is classic neonatal RDS.",
+            "Not the best answer in this vignette: Meconium aspiration does not match the key clue and decision point. The stem supports RDS due to surfactant deficiency.",
+            "Not the best answer in this vignette: Congenital diaphragmatic hernia does not match the key clue and decision point. The stem supports RDS due to surfactant deficiency."
           ],
           "basis": "Original PYT-style question based on recurring topic in FMGE Boosters June 2026 topic map; not a verbatim or verified recalled PYQ.",
-          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026."
+          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026.",
+          "priority": "IMPORTANT"
         },
         {
           "q": "A preterm infant develops abdominal distension, feeding intolerance and bloody stools. X-ray shows pneumatosis intestinalis. Diagnosis?",
@@ -1098,12 +1978,13 @@
           "difficulty": "Moderate–Hard",
           "optionExplanations": [
             "Correct: Pneumatosis intestinalis is a hallmark of NEC in a sick preterm infant.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern."
+            "Pneumatosis intestinalis is a hallmark of NEC in a sick preterm infant.",
+            "Not the best answer in this vignette: Intussusception does not match the key clue and decision point. The stem supports Necrotising enterocolitis.",
+            "Not the best answer in this vignette: Hirschsprung disease does not match the key clue and decision point. The stem supports Necrotising enterocolitis."
           ],
           "basis": "Original PYT-style question based on recurring topic in FMGE Boosters June 2026 topic map; not a verbatim or verified recalled PYQ.",
-          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026."
+          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026.",
+          "priority": "IMPORTANT"
         },
         {
           "q": "Which vaccine is classically given intradermally at birth and protects against severe childhood TB?",
@@ -1120,12 +2001,13 @@
           "difficulty": "Moderate–Hard",
           "optionExplanations": [
             "Correct: BCG is administered intradermally and protects particularly against severe childhood TB forms.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern."
+            "BCG is administered intradermally and protects particularly against severe childhood TB forms.",
+            "Not the best answer in this vignette: Hepatitis A does not match the key clue and decision point. The stem supports BCG.",
+            "Not the best answer in this vignette: DPT does not match the key clue and decision point. The stem supports BCG."
           ],
           "basis": "Original PYT-style question based on recurring topic in FMGE Boosters June 2026 topic map; not a verbatim or verified recalled PYQ.",
-          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026."
+          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026.",
+          "priority": "HIGH-YIELD"
         },
         {
           "q": "A 7-month-old has watery diarrhoea but is alert, drinks eagerly and has sunken eyes. Best initial treatment category?",
@@ -1141,13 +2023,14 @@
           "topic": "Diarrhoea",
           "difficulty": "Moderate–Hard",
           "optionExplanations": [
-            "Correct: Some dehydration is treated with ORS, continued feeding and zinc; reassess response.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern."
+            "Some dehydration is treated with ORS, continued feeding and zinc; reassess response.",
+            "Not the best answer in this vignette: No fluids does not match the key clue and decision point. The stem supports ORS plan for some dehydration.",
+            "Not the best answer in this vignette: Routine IV antibiotics does not match the key clue and decision point. The stem supports ORS plan for some dehydration.",
+            "Not the best answer in this vignette: Antidiarrhoeal drug does not match the key clue and decision point. The stem supports ORS plan for some dehydration."
           ],
           "basis": "Original PYT-style question based on recurring topic in FMGE Boosters June 2026 topic map; not a verbatim or verified recalled PYQ.",
-          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026."
+          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026.",
+          "priority": "IMPORTANT"
         },
         {
           "q": "A child has fever, cough, coryza, conjunctivitis and Koplik spots followed by a descending rash. Diagnosis?",
@@ -1164,12 +2047,13 @@
           "difficulty": "Moderate–Hard",
           "optionExplanations": [
             "Correct: The 3 Cs and Koplik spots are classic measles clues; rash spreads from head downward.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern."
+            "The 3 Cs and Koplik spots are classic measles clues; rash spreads from head downward.",
+            "Not the best answer in this vignette: Varicella does not match the key clue and decision point. The stem supports Measles.",
+            "Not the best answer in this vignette: Roseola does not match the key clue and decision point. The stem supports Measles."
           ],
           "basis": "Original PYT-style question based on recurring topic in FMGE Boosters June 2026 topic map; not a verbatim or verified recalled PYQ.",
-          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026."
+          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026.",
+          "priority": "IMPORTANT"
         },
         {
           "q": "A child has an adherent pharyngeal pseudomembrane and bull neck. Most likely organism?",
@@ -1185,13 +2069,14 @@
           "topic": "Infections",
           "difficulty": "Moderate–Hard",
           "optionExplanations": [
-            "Correct: Diphtheria toxin causes local necrosis and pseudomembrane; airway and cardiac complications are important.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern."
+            "Diphtheria toxin causes local necrosis and pseudomembrane; airway and cardiac complications are important.",
+            "Not the best answer in this vignette: Bordetella pertussis does not match the key clue and decision point. The stem supports Corynebacterium diphtheriae.",
+            "Not the best answer in this vignette: Streptococcus pyogenes does not match the key clue and decision point. The stem supports Corynebacterium diphtheriae.",
+            "Not the best answer in this vignette: Haemophilus influenzae does not match the key clue and decision point. The stem supports Corynebacterium diphtheriae."
           ],
           "basis": "Original PYT-style question based on recurring topic in FMGE Boosters June 2026 topic map; not a verbatim or verified recalled PYQ.",
-          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026."
+          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026.",
+          "priority": "IMPORTANT"
         },
         {
           "q": "A 7-month-old has clusters of brief flexor spasms and developmental regression. EEG shows hypsarrhythmia. Diagnosis?",
@@ -1208,12 +2093,13 @@
           "difficulty": "Moderate–Hard",
           "optionExplanations": [
             "Correct: West syndrome = infantile spasms, developmental arrest/regression and hypsarrhythmia.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern."
+            "West syndrome = infantile spasms, developmental arrest/regression and hypsarrhythmia.",
+            "Not the best answer in this vignette: Simple febrile seizure does not match the key clue and decision point. The stem supports West syndrome.",
+            "Not the best answer in this vignette: Benign neonatal sleep myoclonus does not match the key clue and decision point. The stem supports West syndrome."
           ],
           "basis": "Original PYT-style question based on recurring topic in FMGE Boosters June 2026 topic map; not a verbatim or verified recalled PYQ.",
-          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026."
+          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026.",
+          "priority": "HIGH-YIELD"
         },
         {
           "q": "A child has a harsh pansystolic murmur at the left lower sternal border. Common acyanotic CHD?",
@@ -1229,13 +2115,14 @@
           "topic": "CHD",
           "difficulty": "Moderate–Hard",
           "optionExplanations": [
-            "Correct: VSD classically causes a harsh pansystolic murmur at the left lower sternal border.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern."
+            "VSD classically causes a harsh pansystolic murmur at the left lower sternal border.",
+            "Not the best answer in this vignette: TOF does not match the key clue and decision point. The stem supports VSD.",
+            "Not the best answer in this vignette: TGA does not match the key clue and decision point. The stem supports VSD.",
+            "Not the best answer in this vignette: Tricuspid atresia does not match the key clue and decision point. The stem supports VSD."
           ],
           "basis": "Original PYT-style question based on recurring topic in FMGE Boosters June 2026 topic map; not a verbatim or verified recalled PYQ.",
-          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026."
+          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026.",
+          "priority": "IMPORTANT"
         },
         {
           "q": "A cyanotic child squats after exertion and has a boot-shaped heart. Diagnosis?",
@@ -1252,12 +2139,13 @@
           "difficulty": "Moderate–Hard",
           "optionExplanations": [
             "Correct: Squatting increases systemic vascular resistance, reducing right-to-left shunt in TOF.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern."
+            "Squatting increases systemic vascular resistance, reducing right-to-left shunt in TOF.",
+            "Not the best answer in this vignette: ASD does not match the key clue and decision point. The stem supports TOF.",
+            "Not the best answer in this vignette: TAPVC does not match the key clue and decision point. The stem supports TOF."
           ],
           "basis": "Original PYT-style question based on recurring topic in FMGE Boosters June 2026 topic map; not a verbatim or verified recalled PYQ.",
-          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026."
+          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026.",
+          "priority": "HIGH-YIELD"
         },
         {
           "q": "An infant has first episode of wheeze after coryza during RSV season. Most likely diagnosis?",
@@ -1273,13 +2161,14 @@
           "topic": "Respiratory",
           "difficulty": "Moderate–Hard",
           "optionExplanations": [
-            "Correct: Bronchiolitis commonly affects infants and is usually viral, especially RSV; management is mainly supportive.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern."
+            "Bronchiolitis commonly affects infants and is usually viral, especially RSV; management is mainly supportive.",
+            "Not the best answer in this vignette: Asthma by definition does not match the key clue and decision point. The stem supports Bronchiolitis.",
+            "Not the best answer in this vignette: Epiglottitis does not match the key clue and decision point. The stem supports Bronchiolitis.",
+            "Not the best answer in this vignette: Foreign body aspiration does not match the key clue and decision point. The stem supports Bronchiolitis."
           ],
           "basis": "Original PYT-style question based on recurring topic in FMGE Boosters June 2026 topic map; not a verbatim or verified recalled PYQ.",
-          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026."
+          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026.",
+          "priority": "IMPORTANT"
         },
         {
           "q": "A febrile child is drooling, toxic and sitting forward. Lateral neck X-ray shows thumb sign. Best next principle?",
@@ -1296,12 +2185,13 @@
           "difficulty": "Moderate–Hard",
           "optionExplanations": [
             "Correct: Epiglottitis can cause sudden airway obstruction; avoid agitation and prioritise controlled airway management.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern."
+            "Epiglottitis can cause sudden airway obstruction; avoid agitation and prioritise controlled airway management.",
+            "Not the best answer in this vignette: Send home with oral antihistamine does not match the key clue and decision point. The stem supports Secure airway in controlled setting.",
+            "Not the best answer in this vignette: Force oral fluids does not match the key clue and decision point. The stem supports Secure airway in controlled setting."
           ],
           "basis": "Original PYT-style question based on recurring topic in FMGE Boosters June 2026 topic map; not a verbatim or verified recalled PYQ.",
-          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026."
+          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026.",
+          "priority": "IMPORTANT"
         },
         {
           "q": "A 4-year-old has periorbital oedema, heavy proteinuria, hypoalbuminaemia and normal complement. Most likely pathology?",
@@ -1317,13 +2207,14 @@
           "topic": "Renal",
           "difficulty": "Moderate–Hard",
           "optionExplanations": [
-            "Correct: Minimal-change disease is the commonest childhood nephrotic syndrome and often responds to steroids.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern."
+            "Minimal-change disease is the commonest childhood nephrotic syndrome and often responds to steroids.",
+            "Not the best answer in this vignette: Post-streptococcal GN does not match the key clue and decision point. The stem supports Minimal change disease.",
+            "Not the best answer in this vignette: Alport syndrome does not match the key clue and decision point. The stem supports Minimal change disease.",
+            "Not the best answer in this vignette: HUS does not match the key clue and decision point. The stem supports Minimal change disease."
           ],
           "basis": "Original PYT-style question based on recurring topic in FMGE Boosters June 2026 topic map; not a verbatim or verified recalled PYQ.",
-          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026."
+          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026.",
+          "priority": "IMPORTANT"
         },
         {
           "q": "A child develops cola-coloured urine, oedema and hypertension 2 weeks after sore throat; C3 is low. Diagnosis?",
@@ -1340,12 +2231,13 @@
           "difficulty": "Moderate–Hard",
           "optionExplanations": [
             "Correct: Post-streptococcal GN follows infection after a latent period and commonly has low C3.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern."
+            "Post-streptococcal GN follows infection after a latent period and commonly has low C3.",
+            "Not the best answer in this vignette: IgA nephropathy only does not match the key clue and decision point. The stem supports Post-streptococcal GN.",
+            "Not the best answer in this vignette: Diabetes does not match the key clue and decision point. The stem supports Post-streptococcal GN."
           ],
           "basis": "Original PYT-style question based on recurring topic in FMGE Boosters June 2026 topic map; not a verbatim or verified recalled PYQ.",
-          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026."
+          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026.",
+          "priority": "IMPORTANT"
         },
         {
           "q": "A toddler has episodic severe crying, draws knees up and later passes red-currant-jelly stool. Ultrasound target sign. Diagnosis?",
@@ -1362,12 +2254,13 @@
           "difficulty": "Moderate–Hard",
           "optionExplanations": [
             "Correct: Intussusception causes intermittent colicky pain; ultrasound target/doughnut sign is classic.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern."
+            "Intussusception causes intermittent colicky pain; ultrasound target/doughnut sign is classic.",
+            "Not the best answer in this vignette: Pyloric stenosis does not match the key clue and decision point. The stem supports Intussusception.",
+            "Not the best answer in this vignette: Meckel diverticulum does not match the key clue and decision point. The stem supports Intussusception."
           ],
           "basis": "Original PYT-style question based on recurring topic in FMGE Boosters June 2026 topic map; not a verbatim or verified recalled PYQ.",
-          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026."
+          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026.",
+          "priority": "IMPORTANT"
         },
         {
           "q": "A newborn has not passed meconium by 48 hours, abdominal distension and explosive stool after rectal examination. Confirmatory test?",
@@ -1384,12 +2277,13 @@
           "difficulty": "Moderate–Hard",
           "optionExplanations": [
             "Correct: Hirschsprung disease is confirmed by rectal biopsy showing absent ganglion cells.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern."
+            "Hirschsprung disease is confirmed by rectal biopsy showing absent ganglion cells.",
+            "Not the best answer in this vignette: Serum amylase does not match the key clue and decision point. The stem supports Rectal suction biopsy.",
+            "Not the best answer in this vignette: Sweat chloride does not match the key clue and decision point. The stem supports Rectal suction biopsy."
           ],
           "basis": "Original PYT-style question based on recurring topic in FMGE Boosters June 2026 topic map; not a verbatim or verified recalled PYQ.",
-          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026."
+          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026.",
+          "priority": "IMPORTANT"
         },
         {
           "q": "A child has microcytic anaemia, low ferritin and increased RDW. Most likely diagnosis?",
@@ -1405,13 +2299,14 @@
           "topic": "Haematology",
           "difficulty": "Moderate–Hard",
           "optionExplanations": [
-            "Correct: Low ferritin supports iron deficiency; RDW is commonly increased due to anisocytosis.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern."
+            "Low ferritin supports iron deficiency; RDW is commonly increased due to anisocytosis.",
+            "Not the best answer in this vignette: Thalassaemia trait does not match the key clue and decision point. The stem supports Iron deficiency anaemia.",
+            "Not the best answer in this vignette: Aplastic anaemia does not match the key clue and decision point. The stem supports Iron deficiency anaemia.",
+            "Not the best answer in this vignette: Hereditary spherocytosis does not match the key clue and decision point. The stem supports Iron deficiency anaemia."
           ],
           "basis": "Original PYT-style question based on recurring topic in FMGE Boosters June 2026 topic map; not a verbatim or verified recalled PYQ.",
-          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026."
+          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026.",
+          "priority": "IMPORTANT"
         },
         {
           "q": "A boy has recurrent haemarthroses, prolonged aPTT and normal PT. Likely disorder?",
@@ -1428,17 +2323,294 @@
           "difficulty": "Moderate–Hard",
           "optionExplanations": [
             "Correct: Factor VIII/IX deficiency causes deep tissue and joint bleeding with prolonged aPTT and normal PT.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern.",
-            "Incorrect: this option does not fit the defining clinical pattern."
+            "Factor VIII/IX deficiency causes deep tissue and joint bleeding with prolonged aPTT and normal PT.",
+            "Not the best answer in this vignette: Iron deficiency does not match the key clue and decision point. The stem supports Haemophilia.",
+            "Not the best answer in this vignette: DIC does not match the key clue and decision point. The stem supports Haemophilia."
           ],
           "basis": "Original PYT-style question based on recurring topic in FMGE Boosters June 2026 topic map; not a verbatim or verified recalled PYQ.",
-          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026."
+          "src": "MEDSHUBH V64 original practice item; source topic map: FMGE Boosters June 2026.",
+          "priority": "IMPORTANT"
+        },
+        {
+          "q": "A 10-month-old has clusters of brief flexor spasms on awakening. EEG shows hypsarrhythmia. Diagnosis?",
+          "o": [
+            "Absence epilepsy",
+            "West syndrome",
+            "Febrile seizure",
+            "Lennox-Gastaut syndrome"
+          ],
+          "a": 1,
+          "e": "Infantile spasms with hypsarrhythmia and developmental arrest/regression define West syndrome.",
+          "b": "Correct: classic triad.",
+          "topic": "Seizures",
+          "difficulty": "Hard • Clinical",
+          "optionExplanations": [
+            "Incorrect: absence seizures are brief staring spells, usually in older children.",
+            "Infantile spasms with hypsarrhythmia and developmental arrest/regression define West syndrome.",
+            "Incorrect: febrile seizures are fever-associated and do not produce hypsarrhythmia.",
+            "Incorrect: LGS typically has multiple seizure types and slow spike-wave EEG."
+          ],
+          "basis": "Original PYT-based practice; prioritised from FMGE Boosters June 2026 topic list. Not a verbatim or verified recalled PYQ.",
+          "priority": "HIGH-YIELD",
+          "src": "MEDSHUBH V65 original question; topic priority from supplied FMGE Boosters June 2026 list."
+        },
+        {
+          "q": "A 2-year-old has barking cough, hoarseness and inspiratory stridor. Most likely radiographic sign?",
+          "o": [
+            "Thumb sign",
+            "Steeple sign",
+            "Ground-glass lungs",
+            "Boot-shaped heart"
+          ],
+          "a": 1,
+          "e": "Croup causes subglottic narrowing producing a steeple sign on AP neck radiograph.",
+          "b": "Correct: classic croup association.",
+          "topic": "Respiratory disorders",
+          "difficulty": "Hard • Clinical",
+          "optionExplanations": [
+            "Incorrect: thumb sign suggests epiglottitis.",
+            "Croup causes subglottic narrowing producing a steeple sign on AP neck radiograph.",
+            "Incorrect: ground-glass lungs suggest neonatal RDS.",
+            "Incorrect: boot-shaped heart is associated with TOF."
+          ],
+          "basis": "Original PYT-based practice; prioritised from FMGE Boosters June 2026 topic list. Not a verbatim or verified recalled PYQ.",
+          "priority": "HIGH-YIELD",
+          "src": "MEDSHUBH V65 original question; topic priority from supplied FMGE Boosters June 2026 list."
+        },
+        {
+          "q": "A toxic 4-year-old is drooling, sitting forward and has high fever with stridor. Best action?",
+          "o": [
+            "Examine throat with tongue depressor immediately",
+            "Keep child calm and secure controlled airway with expert team",
+            "Send for lateral neck X-ray before airway assessment",
+            "Give oral fluids"
+          ],
+          "a": 1,
+          "e": "Suspected epiglottitis is an airway emergency; avoid upsetting the child and secure airway in a controlled setting.",
+          "b": "Correct: controlled airway management is priority.",
+          "topic": "Respiratory disorders",
+          "difficulty": "Hard • Clinical",
+          "optionExplanations": [
+            "Incorrect: may precipitate complete airway obstruction.",
+            "Suspected epiglottitis is an airway emergency; avoid upsetting the child and secure airway in a controlled setting.",
+            "Incorrect: imaging must not delay airway care or distress the child.",
+            "Incorrect: aspiration risk and airway compromise."
+          ],
+          "basis": "Original PYT-based practice; prioritised from FMGE Boosters June 2026 topic list. Not a verbatim or verified recalled PYQ.",
+          "priority": "HIGH-YIELD",
+          "src": "MEDSHUBH V65 original question; topic priority from supplied FMGE Boosters June 2026 list."
+        },
+        {
+          "q": "A 6-month-old with diarrhoea is lethargic, has sunken eyes and a very slow skin pinch. Priority?",
+          "o": [
+            "No dehydration; home advice only",
+            "Assess and treat severe dehydration urgently using appropriate IV/rehydration protocol",
+            "Stop breastfeeding",
+            "Give antidiarrhoeal drugs"
+          ],
+          "a": 1,
+          "e": "Lethargy and very slow skin pinch indicate severe dehydration; initiate urgent rehydration and reassessment.",
+          "b": "Correct: urgent rehydration according to IMNCI/local protocol.",
+          "topic": "Dehydration and diarrhoea",
+          "difficulty": "Hard • Clinical",
+          "optionExplanations": [
+            "Incorrect: signs indicate severe dehydration.",
+            "Lethargy and very slow skin pinch indicate severe dehydration; initiate urgent rehydration and reassessment.",
+            "Incorrect: continue breastfeeding/feeding.",
+            "Incorrect: antimotility drugs are not recommended in young children."
+          ],
+          "basis": "Original PYT-based practice; prioritised from FMGE Boosters June 2026 topic list. Not a verbatim or verified recalled PYQ.",
+          "priority": "HIGH-YIELD",
+          "src": "MEDSHUBH V65 original question; topic priority from supplied FMGE Boosters June 2026 list."
+        },
+        {
+          "q": "A 7-year-old develops cola-coloured urine, periorbital oedema and hypertension 2 weeks after sore throat. Likely lab finding?",
+          "o": [
+            "Low C3",
+            "High C3",
+            "Massive isolated glycosuria",
+            "Normal complement is obligatory"
+          ],
+          "a": 0,
+          "e": "Post-streptococcal glomerulonephritis commonly causes transient low C3.",
+          "b": "Correct: complement consumption causes low C3.",
+          "topic": "Renal disorders",
+          "difficulty": "Hard • Clinical",
+          "optionExplanations": [
+            "Post-streptococcal glomerulonephritis commonly causes transient low C3.",
+            "Incorrect: C3 is typically reduced initially.",
+            "Incorrect: glycosuria is not the defining finding.",
+            "Incorrect: low C3 is a classic clue."
+          ],
+          "basis": "Original PYT-based practice; prioritised from FMGE Boosters June 2026 topic list. Not a verbatim or verified recalled PYQ.",
+          "priority": "HIGH-YIELD",
+          "src": "MEDSHUBH V65 original question; topic priority from supplied FMGE Boosters June 2026 list."
+        },
+        {
+          "q": "A child with nephrotic syndrome has oedema, heavy proteinuria and hypoalbuminaemia. Most common histology in children?",
+          "o": [
+            "Membranous nephropathy",
+            "Minimal change disease",
+            "Rapidly progressive GN",
+            "IgA nephropathy"
+          ],
+          "a": 1,
+          "e": "Minimal change disease is the commonest cause of idiopathic nephrotic syndrome in children.",
+          "b": "Correct: commonest paediatric cause and usually steroid-responsive.",
+          "topic": "Renal disorders",
+          "difficulty": "Hard • Clinical",
+          "optionExplanations": [
+            "Incorrect: more typical in adults.",
+            "Minimal change disease is the commonest cause of idiopathic nephrotic syndrome in children.",
+            "Incorrect: causes nephritic/RPGN picture.",
+            "Incorrect: classically causes episodic haematuria."
+          ],
+          "basis": "Original PYT-based practice; prioritised from FMGE Boosters June 2026 topic list. Not a verbatim or verified recalled PYQ.",
+          "priority": "HIGH-YIELD",
+          "src": "MEDSHUBH V65 original question; topic priority from supplied FMGE Boosters June 2026 list."
+        },
+        {
+          "q": "A preterm infant develops abdominal distension, feeding intolerance and bloody stools. X-ray shows pneumatosis intestinalis. Diagnosis?",
+          "o": [
+            "Hirschsprung disease",
+            "Necrotising enterocolitis",
+            "Pyloric stenosis",
+            "Meconium ileus"
+          ],
+          "a": 1,
+          "e": "Pneumatosis intestinalis in a sick preterm infant is a hallmark of NEC.",
+          "b": "Correct: classic NEC presentation and radiology.",
+          "topic": "Neonatal sepsis and NEC",
+          "difficulty": "Hard • Clinical",
+          "optionExplanations": [
+            "Incorrect: delayed meconium/obstruction; biopsy confirms aganglionosis.",
+            "Pneumatosis intestinalis in a sick preterm infant is a hallmark of NEC.",
+            "Incorrect: projectile non-bilious vomiting and olive mass.",
+            "Incorrect: obstruction related to thick meconium, often CF association."
+          ],
+          "basis": "Original PYT-based practice; prioritised from FMGE Boosters June 2026 topic list. Not a verbatim or verified recalled PYQ.",
+          "priority": "HIGH-YIELD",
+          "src": "MEDSHUBH V65 original question; topic priority from supplied FMGE Boosters June 2026 list."
+        },
+        {
+          "q": "A child with episodic severe abdominal pain draws knees to chest and later passes red-currant-jelly stool. Ultrasound shows target sign. Diagnosis?",
+          "o": [
+            "Volvulus",
+            "Intussusception",
+            "Appendicitis",
+            "Pyloric stenosis"
+          ],
+          "a": 1,
+          "e": "Intussusception causes telescoping bowel; ultrasound target/doughnut sign.",
+          "b": "Correct: classic triad clue and ultrasound.",
+          "topic": "Dehydration and diarrhoea",
+          "difficulty": "Hard • Clinical",
+          "optionExplanations": [
+            "Incorrect: volvulus often causes bilious vomiting and acute obstruction.",
+            "Intussusception causes telescoping bowel; ultrasound target/doughnut sign.",
+            "Incorrect: usually progressive right lower quadrant pain.",
+            "Incorrect: non-bilious projectile vomiting in young infant."
+          ],
+          "basis": "Original PYT-based practice; prioritised from FMGE Boosters June 2026 topic list. Not a verbatim or verified recalled PYQ.",
+          "priority": "HIGH-YIELD",
+          "src": "MEDSHUBH V65 original question; topic priority from supplied FMGE Boosters June 2026 list."
+        },
+        {
+          "q": "A child with cyanotic congenital heart disease squats after exertion. Why does this relieve symptoms in TOF?",
+          "o": [
+            "Decreases systemic vascular resistance",
+            "Increases systemic vascular resistance and reduces right-to-left shunt",
+            "Closes the VSD",
+            "Increases pulmonary vascular resistance"
+          ],
+          "a": 1,
+          "e": "Squatting raises SVR, reducing right-to-left shunting across VSD and improving pulmonary blood flow.",
+          "b": "Correct: mechanism of relief in hypercyanotic spells.",
+          "topic": "Congenital heart disease",
+          "difficulty": "Hard • Clinical",
+          "optionExplanations": [
+            "Incorrect: squatting raises SVR.",
+            "Squatting raises SVR, reducing right-to-left shunting across VSD and improving pulmonary blood flow.",
+            "Incorrect: VSD does not close.",
+            "Incorrect: increased PVR would worsen shunting."
+          ],
+          "basis": "Original PYT-based practice; prioritised from FMGE Boosters June 2026 topic list. Not a verbatim or verified recalled PYQ.",
+          "priority": "HIGH-YIELD",
+          "src": "MEDSHUBH V65 original question; topic priority from supplied FMGE Boosters June 2026 list."
+        },
+        {
+          "q": "A 3-year-old has pallor, fatigue, microcytosis, low ferritin and raised RDW. Most likely?",
+          "o": [
+            "Iron deficiency anaemia",
+            "Beta-thalassaemia trait",
+            "Aplastic anaemia",
+            "Hereditary spherocytosis"
+          ],
+          "a": 0,
+          "e": "Low ferritin supports iron deficiency; RDW is often increased due to anisocytosis.",
+          "b": "Correct: classic iron deficiency profile.",
+          "topic": "Haematology and genetics",
+          "difficulty": "Hard • Clinical",
+          "optionExplanations": [
+            "Low ferritin supports iron deficiency; RDW is often increased due to anisocytosis.",
+            "Incorrect: thalassaemia trait often has normal/high RBC count and relatively normal RDW; confirm Hb analysis.",
+            "Incorrect: usually pancytopenia, not isolated microcytosis.",
+            "Incorrect: haemolysis with spherocytes, usually normocytic."
+          ],
+          "basis": "Original PYT-based practice; prioritised from FMGE Boosters June 2026 topic list. Not a verbatim or verified recalled PYQ.",
+          "priority": "HIGH-YIELD",
+          "src": "MEDSHUBH V65 original question; topic priority from supplied FMGE Boosters June 2026 list."
+        },
+        {
+          "q": "A newborn of a diabetic mother develops respiratory distress shortly after birth. Which mechanism contributes to RDS risk?",
+          "o": [
+            "Accelerated surfactant production",
+            "Delayed surfactant maturation due to fetal hyperinsulinaemia",
+            "Excess pulmonary lymphatic drainage",
+            "Congenital absence of diaphragm"
+          ],
+          "a": 1,
+          "e": "Maternal diabetes can delay surfactant maturation; prematurity adds risk.",
+          "b": "Correct: fetal hyperinsulinaemia antagonises cortisol-mediated maturation.",
+          "topic": "Neonatal respiratory distress",
+          "difficulty": "Hard • Clinical",
+          "optionExplanations": [
+            "Incorrect: surfactant may be deficient, not accelerated.",
+            "Maternal diabetes can delay surfactant maturation; prematurity adds risk.",
+            "Incorrect: not the mechanism.",
+            "Incorrect: CDH is a separate cause of respiratory distress."
+          ],
+          "basis": "Original PYT-based practice; prioritised from FMGE Boosters June 2026 topic list. Not a verbatim or verified recalled PYQ.",
+          "priority": "HIGH-YIELD",
+          "src": "MEDSHUBH V65 original question; topic priority from supplied FMGE Boosters June 2026 list."
+        },
+        {
+          "q": "A child has fever, cough, coryza, conjunctivitis and Koplik spots, followed by a descending rash. Diagnosis?",
+          "o": [
+            "Rubella",
+            "Measles",
+            "Varicella",
+            "Scarlet fever"
+          ],
+          "a": 1,
+          "e": "The 3 Cs + Koplik spots and cephalocaudal rash are classic measles.",
+          "b": "Correct: classic measles pattern.",
+          "topic": "Infections and exanthems",
+          "difficulty": "Hard • Clinical",
+          "optionExplanations": [
+            "Incorrect: rubella usually has milder illness and postauricular lymphadenopathy.",
+            "The 3 Cs + Koplik spots and cephalocaudal rash are classic measles.",
+            "Incorrect: varicella lesions occur in crops with different stages.",
+            "Incorrect: sandpaper rash with streptococcal pharyngitis."
+          ],
+          "basis": "Original PYT-based practice; prioritised from FMGE Boosters June 2026 topic list. Not a verbatim or verified recalled PYQ.",
+          "priority": "HIGH-YIELD",
+          "src": "MEDSHUBH V65 original question; topic priority from supplied FMGE Boosters June 2026 list."
         }
       ],
       "topic_count": 18,
       "question_count": 20
     }
   },
-  "note": "Use current national/local clinical protocols for real patient care. Exam thresholds and schedules can vary by guideline."
+  "note": "V66 audit patch: 80 pearls and 32 original PYT-based practice questions per subject. Booster PDF is a ranked topic list, not a recalled-question archive. Distractor notes are contextual elimination cues; verify against current standard references during final editorial review."
 }
