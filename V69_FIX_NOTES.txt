@@ -1,0 +1,7 @@
+MEDSHUBH V69 targeted fixes based on V68 source
+
+1. Fixed Study Plan initialization: moved 19-subject syllabus seeding after local data initialization. Existing localStorage progress is preserved; seeding only adds missing syllabus topics.
+2. Fixed Pearls bottom navigation: route now opens the existing openPearls() library and navigation allow-list preserves Pearls panels.
+3. Bumped service-worker cache name to medshubh-v69 to prevent stale V68 assets.
+
+Deploy the complete extracted project folder to the test branch first. Do not upload the ZIP itself as a website file.
