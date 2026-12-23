@@ -1,0 +1,18 @@
+MEDSHUBH V70 — PEARLS SCOPE CLARITY
+
+Pearls is a THEORY-ONLY area. No MCQs, options, answer keys, quizzes or practice questions are added to Pearls. All question practice remains in Q Bank.
+
+Each full topic Pearl is intended to cover:
+1. Definition, classification and core concepts
+2. Mechanism / pathophysiology
+3. Causes, risk factors and associations
+4. Clinical features and key presentations
+5. Diagnostic criteria, investigations and interpretation
+6. Management, indications, contraindications and complications
+7. Important differentiations and commonly confused entities
+8. PYQ/PYT-derived recurring concepts, buzzwords and exam traps (concepts only)
+9. Rapid-revision flowchart / tables
+
+The existing topic catalogue contains 19 subjects. Existing published Pearls remain available. Topics without a completed Pearl are explicitly labelled as build queue / roadmap, not falsely marked complete. This V70 update clarifies scope and status; it does NOT claim all 19 subjects' full theory content has been authored yet.
+
+Preserves the V69 application files and existing QBank, OBG/Pediatrics datasets, study plan and local progress logic. Service-worker cache bumped to medshubh-v70.
