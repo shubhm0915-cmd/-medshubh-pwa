@@ -1,17 +1,10 @@
-MEDSHUBH V38 — OBG Master Question Bank
+MEDSHUBH V66 — OBG + Pediatrics audited update
 
-Contents
-- MEDSHUBH_V38_OBG_Master.html: updated app based on the latest V37 Library project file, preserving existing app features and adding OBG questions.
-- MEDSHUBH_V38_OBG_QuestionBank.json: portable question-bank data for the OBG expansion.
+Includes: 80 topic-linked pearls and 32 original PYT-based practice questions per subject (160 pearls; 64 questions total). The supplied FMGE Boosters PDF is a ranked topic-priority list, not a source of verbatim recalled MCQs. All questions are therefore labelled original PYT-based practice; none are represented as verified actual PYQs.
 
-OBG expansion added
-- 65 original clinical case questions
-- 12 original image-based questions with embedded original schematic illustrations
+Audit fixes from V65: corrected a stray character in an answer option; replaced repeated generic distractor text with question-anchored elimination cues; made the Pearls navigation open the dedicated OBG/Pediatrics section directly; removed the repeating launcher poll; retained existing app content and legacy OBG assets.
 
-Question labels
-- Clinical cases and image questions are PYQ/PYT-based original practice; they are not represented as verbatim past exam questions.
-- Existing recalled PYQs remain in the separate PYQ archive with their source/provenance labels.
+Important limitation: this is an expanded first build, not a claim of exhaustive syllabus/PYQ coverage. The 18 topic groups per subject are a prioritised first pass. Topic-by-topic coverage still needs a full audit and additional questions.
 
-Each added MCQ has four options, a correct answer, explanation, buzzword and option-wise distractor explanations.
-
-Deployment note: this package contains the updated HTML and the question-bank JSON. If the hosted PWA uses separate manifest/service-worker/icon files, keep the existing project assets alongside the updated HTML. Deploy/test Development only; do not publish to Production without explicit approval.
+Upload: extract ZIP. Replace index.html and sw.js. Keep MEDSHUBH_OBG_PEDIA_V64.js and MEDSHUBH_OBG_PEDIA_PYT_MASTER.json in the same directory as index.html. Existing OBG assets are included in this package. Deploy to the Development/test branch only.
+\nV67 UPDATE: All 19 subjects now have a preloaded topic-wise revision schedule. Each topic independently tracks Revision 1, Revision 2, Revision 3, PYQ completion and PYT completion. Existing Study Command Centre data is preserved; new syllabus topics are seeded only when missing.\n\nV68 UPDATE — OBG + Pediatrics PYQ/PYT Master Exam Coverage. Included 278 archived recalled PYQ reconstructions (OBG 180, Pediatrics 98), 64 original PYT MCQs, 160 concept/buzzword Pearls, and 48 ranked topic-map entries. PYQ reconstructions are not official NBEMS papers; PYTs are not predictions or guarantees. Open Study Hub → OBG + Pediatrics PYQ/PYT Master.\n
