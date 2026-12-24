@@ -1,0 +1,9 @@
+MEDSHUBH V71 — Navigation and QBank organisation
+
+1. Replaced the stacked legacy navigation wrappers with one final exclusive-screen router. Main tabs now close unrelated screens before opening the selected area.
+2. Home, Q Bank, Test, Study Plan, Pearls, Videos and Medical Search each have a dedicated active view. Pearls opens its existing concept-only library.
+3. Q Bank now follows Subject → Topic → Subtopic → Questions for the existing tagged PYT bank. OBG retains its dedicated subject workspace.
+4. Existing question content, datasets, study plan and localStorage progress are preserved.
+5. Service-worker cache updated to medshubh-v71.
+
+Note: topic/subtopic labels use the existing V61 metadata classifier and explicit topic tags already present in the data. Any question still labelled “Unclassified — review needed” needs manual content review; it is not silently dropped.
